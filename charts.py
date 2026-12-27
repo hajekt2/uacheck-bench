@@ -69,15 +69,16 @@ def table(head, lines):
 
 def main():
     summary = json.loads((RESULTS / "summary.json").read_text())
-    blind = json.loads((RESULTS / "blind.json").read_text())["sets"]["blind-a"]
+    halves = json.loads((RESULTS / "blind.json").read_text())["sets"]
     sets, tools = summary["sets"], list(VERSIONS)
-    kinds = [name for name in blind["uacheck"]["groups"] if name != "good"]
-    unseen = {tool: noticed(blind[tool]["groups"], kinds) for tool in tools}
-    alarms = {tool: (blind[tool]["healthy"]["alarms"], blind[tool]["healthy"]["files"]) for tool in tools}
+    kinds = [name for name in halves["blind-b"]["uacheck"]["groups"] if name != "good"]
+    seen = lambda half: {tool: noticed(halves[half][tool]["groups"], kinds) for tool in tools}
+    alarm = lambda half: {tool: (halves[half][tool]["healthy"]["alarms"], halves[half][tool]["healthy"]["files"]) for tool in tools}
+    unseen, alarms = seen("blind-b"), alarm("blind-b")
     mutants = {tool: noticed(sets["mutants"][tool]["groups"], SEMANTIC) for tool in tools}
     chart("broken-for-readers", "Documents that look fine but read wrong", "Text that a screen reader reads in the wrong order, twice, or not at all.", [
-        ("Blind set: broken files noticed", "More is better. Made without access to any checker, and kept secret from the developers of uacheck.", bars(unseen), unseen["uacheck"][1]),
-        ("Blind set: healthy files with a false alarm", "Less is better.", bars(alarms, False), alarms["uacheck"][1]),
+        ("Blind set, half B: broken files noticed", "More is better. Made without access to any checker, and first used after the last change to uacheck.", bars(unseen), unseen["uacheck"][1]),
+        ("Blind set, half B: healthy files with a false alarm", "Less is better.", bars(alarms, False), alarms["uacheck"][1]),
         ("PDFa11yMut: broken files noticed", "More is better. A published set of an independent study.", bars(mutants), mutants["uacheck"][1])])
     caught = {tool: failed(sets["conformance"][tool]["groups"], "bad") for tool in tools}
     wrong = {tool: failed(sets["conformance"][tool]["groups"], "good") for tool in tools}
@@ -96,8 +97,10 @@ def main():
 
     cell = lambda pair: f"{pair[0]} / {pair[1]}"
     table(["", *map(label, tools)], [
-        ["**Blind set**: broken files noticed", *(cell(unseen[tool]) for tool in tools)],
-        ["Blind set: healthy files with a false alarm", *(cell(alarms[tool]) for tool in tools)],
+        ["**Blind set, half B**: broken files noticed", *(cell(unseen[tool]) for tool in tools)],
+        ["Blind set, half B: healthy files with a false alarm", *(cell(alarms[tool]) for tool in tools)],
+        ["Blind set, half A: broken files noticed", *(cell(seen("blind-a")[tool]) for tool in tools)],
+        ["Blind set, half A: healthy files with a false alarm", *(cell(alarm("blind-a")[tool]) for tool in tools)],
         ["**PDFa11yMut**: files broken for readers noticed", *(cell(mutants[tool]) for tool in tools)],
         ["PDFa11yMut: files with a rule defect noticed", *(cell(noticed(sets["mutants"][tool]["groups"], ("M03", "M07", "M08", "M09", "M10"))) for tool in tools)],
         ["**veraPDF corpus**: broken files failed", *(cell(caught[tool]) for tool in tools)],
@@ -113,7 +116,8 @@ def main():
         ["Memory for one real file, median", *(f"{sets['real'][tool]['mb_median']} MB" for tool in tools)]])
     names = {"a": "Blocks in the wrong order", "b": "Visible content missing from the tags", "c": "Two tags point at each other's content", "d": "Parts of one paragraph in the wrong order",
              "e": "Same element read twice", "f": "Body text marked as decoration", "g": "False text alternative"}
-    table(["Blind set, by kind of defect", *map(label, tools)], [[names[kind], *(cell(noticed(blind[tool]["groups"], (kind,))) for tool in tools)] for kind in kinds])
+    both = lambda tool, kind: tuple(map(sum, zip(*(noticed(halves[half][tool]["groups"], (kind,)) for half in halves))))
+    table(["Blind set, both halves, by kind of defect", *map(label, tools)], [[names[kind], *(cell(both(tool, kind)) for tool in tools)] for kind in kinds])
 
 
 if __name__ == "__main__":

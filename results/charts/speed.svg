@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="652" viewBox="0 0 860 652" role="img" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
-<title>Speed. 1 core: page 0.14.1 5.4 s, pdfa11y 0.0.15 7.4 s, Horn 0.4.0 9.3 s, veraPDF 1.30.4 37.4 s, outloud 0.2.1 40.1 s, uacheck 0.1.0 71.8 s. 8 cores: page 0.14.1 1.9 s, pdfa11y 0.0.15 6.6 s, Horn 0.4.0 13.5 s, uacheck 0.1.0 15.4 s, veraPDF 1.30.4 17.9 s, outloud 0.2.1 39.9 s</title>
+<title>Speed. 1 core: page 0.14.1 5.4 s, pdfa11y 0.0.15 7.4 s, Horn 0.4.0 9.3 s, veraPDF 1.30.4 37.4 s, outloud 0.2.1 40.1 s, uacheck 0.2.0 76.8 s. 8 cores: page 0.14.1 1.9 s, pdfa11y 0.0.15 6.6 s, Horn 0.4.0 13.5 s, uacheck 0.2.0 16.2 s, veraPDF 1.30.4 17.9 s, outloud 0.2.1 39.9 s</title>
 <rect x="0.5" y="0.5" width="859" height="651" rx="12" fill="#ffffff" stroke="#d5dde6"/>
 <text x="32" y="44" font-size="22" fill="#0f172a" font-weight="700">Speed</text>
 <text x="32" y="68" font-size="14" fill="#475569" >Whole run with all files. The tools do not check the same things: uacheck also draws pages to measure contrast.</text>
@@ -7,28 +7,28 @@
 <text x="32" y="132" font-size="13" fill="#475569" >Seconds for 100 real documents with 1066 pages. Less is better.</text>
 <text x="32" y="165" font-size="14" fill="#0f172a" >page 0.14.1</text>
 <rect x="180" y="150" width="520" height="20" rx="4" fill="#e8edf3"/>
-<rect x="180" y="150" width="39.0" height="20" rx="4" fill="#64748b"/>
+<rect x="180" y="150" width="36.4" height="20" rx="4" fill="#64748b"/>
 <text x="714" y="165" font-size="14" fill="#0f172a" >5.4 s</text>
 <text x="32" y="199" font-size="14" fill="#0f172a" >pdfa11y 0.0.15</text>
 <rect x="180" y="184" width="520" height="20" rx="4" fill="#e8edf3"/>
-<rect x="180" y="184" width="53.5" height="20" rx="4" fill="#64748b"/>
+<rect x="180" y="184" width="50.0" height="20" rx="4" fill="#64748b"/>
 <text x="714" y="199" font-size="14" fill="#0f172a" >7.4 s</text>
 <text x="32" y="233" font-size="14" fill="#0f172a" >Horn 0.4.0</text>
 <rect x="180" y="218" width="520" height="20" rx="4" fill="#e8edf3"/>
-<rect x="180" y="218" width="67.1" height="20" rx="4" fill="#64748b"/>
+<rect x="180" y="218" width="62.8" height="20" rx="4" fill="#64748b"/>
 <text x="714" y="233" font-size="14" fill="#0f172a" >9.3 s</text>
 <text x="32" y="267" font-size="14" fill="#0f172a" >veraPDF 1.30.4</text>
 <rect x="180" y="252" width="520" height="20" rx="4" fill="#e8edf3"/>
-<rect x="180" y="252" width="271.1" height="20" rx="4" fill="#64748b"/>
+<rect x="180" y="252" width="253.6" height="20" rx="4" fill="#64748b"/>
 <text x="714" y="267" font-size="14" fill="#0f172a" >37.4 s</text>
 <text x="32" y="301" font-size="14" fill="#0f172a" >outloud 0.2.1</text>
 <rect x="180" y="286" width="520" height="20" rx="4" fill="#e8edf3"/>
-<rect x="180" y="286" width="290.6" height="20" rx="4" fill="#64748b"/>
+<rect x="180" y="286" width="271.8" height="20" rx="4" fill="#64748b"/>
 <text x="714" y="301" font-size="14" fill="#0f172a" >40.1 s</text>
-<text x="32" y="335" font-size="14" fill="#0f172a" font-weight="700">uacheck 0.1.0</text>
+<text x="32" y="335" font-size="14" fill="#0f172a" font-weight="700">uacheck 0.2.0</text>
 <rect x="180" y="320" width="520" height="20" rx="4" fill="#e8edf3"/>
 <rect x="180" y="320" width="520.0" height="20" rx="4" fill="#0f766e"/>
-<text x="714" y="335" font-size="14" fill="#0f172a" font-weight="700">71.8 s</text>
+<text x="714" y="335" font-size="14" fill="#0f172a" font-weight="700">76.8 s</text>
 <text x="32" y="388" font-size="16" fill="#0f172a" font-weight="600">8 cores</text>
 <text x="32" y="408" font-size="13" fill="#475569" >Seconds for 100 real documents with 1066 pages. Less is better.</text>
 <text x="32" y="441" font-size="14" fill="#0f172a" >page 0.14.1</text>
@@ -43,10 +43,10 @@
 <rect x="180" y="494" width="520" height="20" rx="4" fill="#e8edf3"/>
 <rect x="180" y="494" width="175.4" height="20" rx="4" fill="#64748b"/>
 <text x="714" y="509" font-size="14" fill="#0f172a" >13.5 s</text>
-<text x="32" y="543" font-size="14" fill="#0f172a" font-weight="700">uacheck 0.1.0</text>
+<text x="32" y="543" font-size="14" fill="#0f172a" font-weight="700">uacheck 0.2.0</text>
 <rect x="180" y="528" width="520" height="20" rx="4" fill="#e8edf3"/>
-<rect x="180" y="528" width="201.2" height="20" rx="4" fill="#0f766e"/>
-<text x="714" y="543" font-size="14" fill="#0f172a" font-weight="700">15.4 s</text>
+<rect x="180" y="528" width="211.5" height="20" rx="4" fill="#0f766e"/>
+<text x="714" y="543" font-size="14" fill="#0f172a" font-weight="700">16.2 s</text>
 <text x="32" y="577" font-size="14" fill="#0f172a" >veraPDF 1.30.4</text>
 <rect x="180" y="562" width="520" height="20" rx="4" fill="#e8edf3"/>
 <rect x="180" y="562" width="233.0" height="20" rx="4" fill="#64748b"/>

@@ -1,9 +1,9 @@
 {
   "uacheck": {
-    "version": "v0.1.0", "licence": "Apache-2.0", "home": "https://github.com/hajekt2/uacheck",
-    "url": "https://github.com/hajekt2/uacheck/releases/download/v0.1.0/uacheck_v0.1.0_linux_amd64.tar.gz",
-    "sha256": "35ea925ec57ee5bd774be0ebe2143a9d2855dc79827657ec0b2a1d283a9ece97",
-    "bin": "uacheck_v0.1.0_linux_amd64/uacheck"
+    "version": "v0.2.0", "licence": "Apache-2.0", "home": "https://github.com/hajekt2/uacheck",
+    "url": "https://github.com/hajekt2/uacheck/releases/download/v0.2.0/uacheck_v0.2.0_linux_amd64.tar.gz",
+    "sha256": "757265645004c15b240b246b0ac77970062f4494d249e3d08842f57c67276d3e",
+    "bin": "uacheck_v0.2.0_linux_amd64/uacheck"
   },
   "verapdf": {
     "version": "1.30.4", "licence": "GPL-3.0 or MPL-2.0", "home": "https://verapdf.org",

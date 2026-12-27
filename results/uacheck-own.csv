@@ -51,13 +51,13 @@ horn,base-letter.pdf,good,,silent,
 outloud,base-letter.pdf,good,,silent,
 page,base-letter.pdf,good,,silent,
 pdfa11y,base-letter.pdf,good,,fail,UA-14-001 UA-15-005
-uacheck,base-letter.pdf,good,,silent,
+uacheck,base-letter.pdf,good,,advice,lines-read-top-down
 verapdf,base-letter.pdf,good,,silent,
 horn,base-manual.pdf,good,,silent,
 outloud,base-manual.pdf,good,,advice,NOTE-003
 page,base-manual.pdf,good,,silent,
 pdfa11y,base-manual.pdf,good,,advice,UA-16-003
-uacheck,base-manual.pdf,good,,advice,note-element-placement note-label note-referring-link toc-entry-contains-one-link
+uacheck,base-manual.pdf,good,,advice,blocks-read-top-down note-element-placement note-label note-referring-link toc-entry-contains-one-link
 verapdf,base-manual.pdf,good,,silent,
 horn,base-mixed.pdf,good,,fail,09-007
 outloud,base-mixed.pdf,good,,advice,NOTE-003
@@ -81,7 +81,7 @@ horn,base-secure.pdf,good,,fail,26-x01
 outloud,base-secure.pdf,good,,silent,
 page,base-secure.pdf,good,,silent,
 pdfa11y,base-secure.pdf,good,,fail,UA-11-003 UA-14-001 UA-15-005
-uacheck,base-secure.pdf,good,,silent,
+uacheck,base-secure.pdf,good,,advice,lines-read-top-down
 verapdf,base-secure.pdf,good,,silent,
 horn,doc-displaydoctitle-false.pdf,bad,,fail,07-001 07-002
 outloud,doc-displaydoctitle-false.pdf,bad,,fail,DOC-011
@@ -729,7 +729,7 @@ horn,ok-element-over-pages.pdf,good,,silent,
 outloud,ok-element-over-pages.pdf,good,,silent,
 page,ok-element-over-pages.pdf,good,,silent,
 pdfa11y,ok-element-over-pages.pdf,good,,silent,
-uacheck,ok-element-over-pages.pdf,good,,silent,
+uacheck,ok-element-over-pages.pdf,good,,advice,blocks-read-top-down
 verapdf,ok-element-over-pages.pdf,good,,silent,
 horn,ok-empty-elements.pdf,good,,silent,
 outloud,ok-empty-elements.pdf,good,,advice,TAG-020
@@ -915,7 +915,7 @@ horn,ok-link-two-annots.pdf,good,,silent,
 outloud,ok-link-two-annots.pdf,good,,silent,
 page,ok-link-two-annots.pdf,good,,silent,
 pdfa11y,ok-link-two-annots.pdf,good,,silent,
-uacheck,ok-link-two-annots.pdf,good,,silent,
+uacheck,ok-link-two-annots.pdf,good,,advice,lines-read-top-down
 verapdf,ok-link-two-annots.pdf,good,,silent,
 horn,ok-list-label-only.pdf,good,,silent,
 outloud,ok-list-label-only.pdf,good,,advice,LST-002

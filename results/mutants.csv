@@ -117,7 +117,7 @@ horn,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
 outloud,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
 page,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,advice,body-text-not-artifact
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,fail,content-tagged-or-artifact
 verapdf,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,fail,HDG-002
@@ -129,19 +129,19 @@ horn,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
 outloud,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
 page,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
 pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
-uacheck,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,advice,blocks-read-top-down parent-tree-matches-pages
 verapdf,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
 horn,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
 page,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
 pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
-uacheck,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,advice,lines-read-top-down
 verapdf,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
 horn,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,FIG-001
@@ -165,7 +165,7 @@ horn,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
 outloud,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
 page,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,advice,headings-present
+uacheck,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,fail,content-tagged-or-artifact
 verapdf,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,fail,HDG-002
@@ -201,13 +201,13 @@ horn,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
 page,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
 pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
-uacheck,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,advice,blocks-read-top-down
 verapdf,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
 horn,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
 page,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,fail,content-tagged-or-artifact
 verapdf,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,fail,HDG-002
@@ -219,7 +219,7 @@ horn,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
 page,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
 pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
-uacheck,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,advice,blocks-read-top-down parent-tree-matches-pages
 verapdf,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
 horn,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
@@ -231,7 +231,7 @@ horn,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,11-003 11-004 11-006
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,DOC-013
@@ -249,7 +249,7 @@ horn,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,28-011
 outloud,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,LNK-001
 page,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,link-annotation-tagged-link
+uacheck,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,content-tagged-or-artifact link-annotation-tagged-link
 verapdf,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,fail,HDG-002
@@ -273,7 +273,7 @@ horn,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,FIG-001
@@ -297,13 +297,13 @@ horn,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
 outloud,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
 page,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
 pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
-uacheck,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,advice,blocks-read-top-down
 verapdf,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
 horn,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,28-011
 outloud,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,LNK-001
 page,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,link-annotation-tagged-link
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,content-tagged-or-artifact link-annotation-tagged-link
 verapdf,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,fail,HDG-002
@@ -327,7 +327,7 @@ horn,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,FIG-001
@@ -357,13 +357,13 @@ horn,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
 page,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
 pdfa11y,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
-uacheck,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,advice,blocks-read-top-down
 verapdf,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
 horn,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
 page,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,fail,content-tagged-or-artifact
 verapdf,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,fail,HDG-002
@@ -375,7 +375,7 @@ horn,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
 page,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
 pdfa11y,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
-uacheck,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+uacheck,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,advice,blocks-read-top-down parent-tree-matches-pages
 verapdf,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
 horn,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
@@ -387,7 +387,7 @@ horn,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,FIG-001
@@ -411,7 +411,7 @@ horn,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,28-011
 outloud,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,HDG-002 LNK-001
 page,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,ISO 14289-1:2014:7.4.2:1
 pdfa11y,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,UA-02-003 UA-14-003
-uacheck,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,first-numbered-heading-h1 link-annotation-tagged-link
+uacheck,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,content-tagged-or-artifact first-numbered-heading-h1 link-annotation-tagged-link
 verapdf,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,7.4.2-1
 horn,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,fail,HDG-002
@@ -423,7 +423,7 @@ horn,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
 outloud,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
 page,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
 pdfa11y,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
-uacheck,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+uacheck,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,advice,blocks-read-top-down parent-tree-matches-pages
 verapdf,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
 horn,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
@@ -435,7 +435,7 @@ horn,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,FIG-001
@@ -465,7 +465,7 @@ horn,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,advice,14-002
 outloud,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,HDG-002
 page,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,ISO 14289-1:2014:7.4.2:1
 pdfa11y,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,UA-02-003 UA-14-003
-uacheck,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,first-numbered-heading-h1
+uacheck,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,content-tagged-or-artifact first-numbered-heading-h1
 verapdf,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,7.4.2-1
 horn,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,advice,14-002
 outloud,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,fail,HDG-002
@@ -477,7 +477,7 @@ horn,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
 outloud,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
 page,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
 pdfa11y,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
-uacheck,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+uacheck,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,advice,blocks-read-top-down parent-tree-matches-pages
 verapdf,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
 horn,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
@@ -489,7 +489,7 @@ horn,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
 page,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
 pdfa11y,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
-uacheck,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,advice,structure-elements-listed-once
 verapdf,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
 horn,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,FIG-001
@@ -507,13 +507,13 @@ horn,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
 outloud,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
 page,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
 pdfa11y,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
-uacheck,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,advice,blocks-read-top-down
 verapdf,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
 horn,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,28-010
 outloud,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,FRM-003
 page,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,silent,
 pdfa11y,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,UA-02-003
-uacheck,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,widget-annotation-tagged-form
+uacheck,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,content-tagged-or-artifact widget-annotation-tagged-form
 verapdf,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,silent,
 horn,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,11-006
 outloud,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,DOC-013

@@ -8,5 +8,6 @@ RUN apt-get update \
 
 COPY docker/tools.json docker/auto-install.xml docker/install.py /setup/
 RUN python3 /setup/install.py
+COPY docker/tools.json /bench/docker/tools.json
 COPY bench /bench/bench
 WORKDIR /bench

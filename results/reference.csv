@@ -3,7 +3,7 @@ horn,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,silent,
 outloud,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,fail,TAG-002 TXT-003
 page,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,fail,ISO 14289-1:2014:7.18.5:1 ISO 14289-1:2014:7.1:3
 pdfa11y,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,advice,UA-16-003
-uacheck,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,advice,body-text-not-artifact
+uacheck,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,advice,blocks-read-top-down body-text-not-artifact
 verapdf,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,silent,
 horn,PDFUA-Ref-2-02_Invoice.pdf,good,,silent,
 outloud,PDFUA-Ref-2-02_Invoice.pdf,good,,advice,LNK-010
@@ -45,7 +45,7 @@ horn,PDFUA-Ref-2-08_BookChapter.pdf,good,,silent,
 outloud,PDFUA-Ref-2-08_BookChapter.pdf,good,,advice,LNK-004
 page,PDFUA-Ref-2-08_BookChapter.pdf,good,,fail,ISO 14289-1:2014:7.18.5:1 ISO 14289-1:2014:7.1:3
 pdfa11y,PDFUA-Ref-2-08_BookChapter.pdf,good,,fail,UA-10-001
-uacheck,PDFUA-Ref-2-08_BookChapter.pdf,good,,advice,body-text-not-artifact
+uacheck,PDFUA-Ref-2-08_BookChapter.pdf,good,,advice,blocks-read-top-down body-text-not-artifact
 verapdf,PDFUA-Ref-2-08_BookChapter.pdf,good,,silent,
 horn,PDFUA-Ref-2-09_Scanned.pdf,good,,silent,
 outloud,PDFUA-Ref-2-09_Scanned.pdf,good,,fail,TBL-010

@@ -12,10 +12,13 @@ tool's own decision:
   outloud   findings with the severity error; warning is advice
 """
 import json
+import pathlib
 from collections import Counter
 from dataclasses import dataclass, field
 
 ROOT = "/opt/tools"
+SETUP = pathlib.Path(__file__).resolve().parent.parent / "docker/tools.json"
+BIN = {name: f"{ROOT}/{name}/{tool.get('bin', f'bin/{name}')}" for name, tool in json.loads(SETUP.read_text()).items()}
 
 
 @dataclass
@@ -110,14 +113,14 @@ class Tool:
 
 TOOLS = {
     "uacheck": Tool(
-        [f"{ROOT}/uacheck/uacheck_v0.1.0_linux_amd64/uacheck", "check", "-format", "json", "-rules", "-limit", "0"],
+        [BIN["uacheck"], "check", "-format", "json", "-rules", "-limit", "0"],
         read_uacheck, "directory", lambda cores: ["-format", "jsonl", "-jobs", str(cores)]),
     "verapdf": Tool(
-        [f"{ROOT}/verapdf/verapdf", "--flavour", "ua1", "--format", "json"], read_verapdf, "files"),
+        [BIN["verapdf"], "--flavour", "ua1", "--format", "json"], read_verapdf, "files"),
     "page": Tool(
-        [f"{ROOT}/page/page_cli-x86_64-unknown-linux-gnu/page", "--profile", "ua1", "--format", "json"], read_page, "one"),
-    "horn": Tool([f"{ROOT}/horn/horn-linux-x86_64", "validate", "--format", "json"], read_horn, "files"),
+        [BIN["page"], "--profile", "ua1", "--format", "json"], read_page, "one"),
+    "horn": Tool([BIN["horn"], "validate", "--format", "json"], read_horn, "files"),
     "pdfa11y": Tool(
-        [f"{ROOT}/pdfa11y/pdfa11y-linux-amd64/pdfa11y", "--spec", "pdfua1", "--format", "jsonl"], read_pdfa11y, "files"),
-    "outloud": Tool([f"{ROOT}/outloud/bin/outloud", "--json", "-", "-q"], read_outloud, "files"),
+        [BIN["pdfa11y"], "--spec", "pdfua1", "--format", "jsonl"], read_pdfa11y, "files"),
+    "outloud": Tool([BIN["outloud"], "--json", "-", "-q"], read_outloud, "files"),
 }
