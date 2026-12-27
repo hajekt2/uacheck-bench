@@ -1,0 +1,1783 @@
+tool,file,expect,type,result,rules
+horn,5-t01-fail-a.pdf,bad,,fail,06-002
+outloud,5-t01-fail-a.pdf,bad,,fail,DOC-012
+page,5-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:5:1
+pdfa11y,5-t01-fail-a.pdf,bad,,fail,UA-06-003
+uacheck,5-t01-fail-a.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,5-t01-fail-a.pdf,bad,,fail,5-1
+horn,5-t01-pass-a.pdf,good,,silent,
+outloud,5-t01-pass-a.pdf,good,,silent,
+page,5-t01-pass-a.pdf,good,,silent,
+pdfa11y,5-t01-pass-a.pdf,good,,silent,
+uacheck,5-t01-pass-a.pdf,good,,silent,
+verapdf,5-t01-pass-a.pdf,good,,silent,
+horn,5-t02-fail-a.pdf,bad,,fail,06-002 ua2:5-5 ua2:8.2.5.2-2 ua2:8.8-1 ua2:8.8-2
+outloud,5-t02-fail-a.pdf,bad,,silent,
+page,5-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:5:2
+pdfa11y,5-t02-fail-a.pdf,bad,,silent,
+uacheck,5-t02-fail-a.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,5-t02-fail-a.pdf,bad,,fail,5-2
+horn,5-t02-pass-a.pdf,good,,silent,
+outloud,5-t02-pass-a.pdf,good,,silent,
+page,5-t02-pass-a.pdf,good,,silent,
+pdfa11y,5-t02-pass-a.pdf,good,,silent,
+uacheck,5-t02-pass-a.pdf,good,,silent,
+verapdf,5-t02-pass-a.pdf,good,,silent,
+horn,5-t03-fail-a.pdf,bad,,fail,06-002
+outloud,5-t03-fail-a.pdf,bad,,advice,DOC-015
+page,5-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:5:3
+pdfa11y,5-t03-fail-a.pdf,bad,,fail,UA-06-003
+uacheck,5-t03-fail-a.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,5-t03-fail-a.pdf,bad,,fail,5-3
+horn,5-t03-pass-a.pdf,good,,silent,
+outloud,5-t03-pass-a.pdf,good,,silent,
+page,5-t03-pass-a.pdf,good,,silent,
+pdfa11y,5-t03-pass-a.pdf,good,,silent,
+uacheck,5-t03-pass-a.pdf,good,,silent,
+verapdf,5-t03-pass-a.pdf,good,,silent,
+horn,5-t04-fail-a.pdf,bad,,fail,06-002
+outloud,5-t04-fail-a.pdf,bad,,advice,DOC-015
+page,5-t04-fail-a.pdf,bad,,fail,ISO 14289-1:2014:5:4
+pdfa11y,5-t04-fail-a.pdf,bad,,advice,UA-06-005
+uacheck,5-t04-fail-a.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,5-t04-fail-a.pdf,bad,,fail,5-4
+horn,5-t04-pass-a.pdf,good,,silent,
+outloud,5-t04-pass-a.pdf,good,,silent,
+page,5-t04-pass-a.pdf,good,,silent,
+pdfa11y,5-t04-pass-a.pdf,good,,silent,
+uacheck,5-t04-pass-a.pdf,good,,silent,
+verapdf,5-t04-pass-a.pdf,good,,silent,
+horn,5-t05-fail-a.pdf,bad,,fail,06-002
+outloud,5-t05-fail-a.pdf,bad,,advice,DOC-015
+page,5-t05-fail-a.pdf,bad,,fail,ISO 14289-1:2014:5:5
+pdfa11y,5-t05-fail-a.pdf,bad,,advice,UA-06-005
+uacheck,5-t05-fail-a.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,5-t05-fail-a.pdf,bad,,fail,5-5
+horn,5-t05-pass-a.pdf,good,,silent,
+outloud,5-t05-pass-a.pdf,good,,silent,
+page,5-t05-pass-a.pdf,good,,silent,
+pdfa11y,5-t05-pass-a.pdf,good,,silent,
+uacheck,5-t05-pass-a.pdf,good,,silent,
+verapdf,5-t05-pass-a.pdf,good,,silent,
+horn,7-18.3-t01-pass-a.pdf,good,,silent,
+outloud,7-18.3-t01-pass-a.pdf,good,,advice,LNK-004 ORD-001
+page,7-18.3-t01-pass-a.pdf,good,,silent,
+pdfa11y,7-18.3-t01-pass-a.pdf,good,,silent,
+uacheck,7-18.3-t01-pass-a.pdf,good,,silent,
+verapdf,7-18.3-t01-pass-a.pdf,good,,silent,
+horn,7.1-t01-fail-a.pdf,bad,,fail,01-003
+outloud,7.1-t01-fail-a.pdf,bad,,fail,TAG-004
+page,7.1-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:1
+pdfa11y,7.1-t01-fail-a.pdf,bad,,fail,UA-14-010
+uacheck,7.1-t01-fail-a.pdf,bad,,fail,tagged-content-not-artifact
+verapdf,7.1-t01-fail-a.pdf,bad,,fail,7.1-1 7.1-2
+horn,7.1-t01-pass-a.pdf,good,,silent,
+outloud,7.1-t01-pass-a.pdf,good,,advice,DOC-040
+page,7.1-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t01-pass-a.pdf,good,,silent,
+uacheck,7.1-t01-pass-a.pdf,good,,silent,
+verapdf,7.1-t01-pass-a.pdf,good,,silent,
+horn,7.1-t01-pass-b.pdf,good,,silent,
+outloud,7.1-t01-pass-b.pdf,good,,fail,TAG-002
+page,7.1-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.1-t01-pass-b.pdf,good,,fail,UA-02-003
+uacheck,7.1-t01-pass-b.pdf,good,,advice,headings-present tagged-text-not-only-whitespace
+verapdf,7.1-t01-pass-b.pdf,good,,silent,
+horn,7.1-t02-fail-a.pdf,bad,,fail,01-004
+outloud,7.1-t02-fail-a.pdf,bad,,fail,TAG-002 TAG-004
+page,7.1-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:2
+pdfa11y,7.1-t02-fail-a.pdf,bad,,fail,UA-14-010
+uacheck,7.1-t02-fail-a.pdf,bad,,fail,artifact-content-not-tagged
+verapdf,7.1-t02-fail-a.pdf,bad,,fail,7.1-2
+horn,7.1-t02-pass-a.pdf,good,,silent,
+outloud,7.1-t02-pass-a.pdf,good,,advice,DOC-040 ORD-001
+page,7.1-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t02-pass-a.pdf,good,,silent,
+uacheck,7.1-t02-pass-a.pdf,good,,silent,
+verapdf,7.1-t02-pass-a.pdf,good,,silent,
+horn,7.1-t02-pass-b.pdf,good,,silent,
+outloud,7.1-t02-pass-b.pdf,good,,silent,
+page,7.1-t02-pass-b.pdf,good,,silent,
+pdfa11y,7.1-t02-pass-b.pdf,good,,silent,
+uacheck,7.1-t02-pass-b.pdf,good,,advice,headings-present
+verapdf,7.1-t02-pass-b.pdf,good,,silent,
+horn,7.1-t03-fail-a.pdf,bad,,fail,01-005
+outloud,7.1-t03-fail-a.pdf,bad,,fail,TAG-001
+page,7.1-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,7.1-t03-fail-a.pdf,bad,,fail,UA-14-001
+uacheck,7.1-t03-fail-a.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,7.1-t03-fail-a.pdf,bad,,fail,7.1-3
+horn,7.1-t03-fail-b.pdf,bad,,fail,01-005
+outloud,7.1-t03-fail-b.pdf,bad,,fail,TAG-001
+page,7.1-t03-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,7.1-t03-fail-b.pdf,bad,,fail,UA-14-001
+uacheck,7.1-t03-fail-b.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,7.1-t03-fail-b.pdf,bad,,fail,7.1-3
+horn,7.1-t03-pass-a.pdf,good,,silent,
+outloud,7.1-t03-pass-a.pdf,good,,silent,
+page,7.1-t03-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t03-pass-a.pdf,good,,silent,
+uacheck,7.1-t03-pass-a.pdf,good,,advice,headings-present
+verapdf,7.1-t03-pass-a.pdf,good,,silent,
+horn,7.1-t03-pass-b.pdf,good,,silent,
+outloud,7.1-t03-pass-b.pdf,good,,silent,
+page,7.1-t03-pass-b.pdf,good,,silent,
+pdfa11y,7.1-t03-pass-b.pdf,good,,silent,
+uacheck,7.1-t03-pass-b.pdf,good,,advice,headings-present
+verapdf,7.1-t03-pass-b.pdf,good,,silent,
+horn,7.1-t04-fail-a.pdf,bad,,fail,01-007
+outloud,7.1-t04-fail-a.pdf,bad,,fail,DOC-003
+page,7.1-t04-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:4
+pdfa11y,7.1-t04-fail-a.pdf,bad,,fail,UA-01-016
+uacheck,7.1-t04-fail-a.pdf,bad,,fail,no-suspect-content-flagged
+verapdf,7.1-t04-fail-a.pdf,bad,,fail,7.1-4
+horn,7.1-t04-pass-a.pdf,good,,silent,
+outloud,7.1-t04-pass-a.pdf,good,,advice,ORD-001
+page,7.1-t04-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t04-pass-a.pdf,good,,silent,
+uacheck,7.1-t04-pass-a.pdf,good,,silent,
+verapdf,7.1-t04-pass-a.pdf,good,,silent,
+horn,7.1-t05-fail-a.pdf,bad,,fail,02-001
+outloud,7.1-t05-fail-a.pdf,bad,,fail,TAG-010
+page,7.1-t05-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,7.1-t05-fail-a.pdf,bad,,fail,UA-31-008
+uacheck,7.1-t05-fail-a.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,7.1-t05-fail-a.pdf,bad,,fail,7.1-5
+horn,7.1-t05-fail-b.pdf,bad,,fail,02-001
+outloud,7.1-t05-fail-b.pdf,bad,,fail,TAG-010
+page,7.1-t05-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,7.1-t05-fail-b.pdf,bad,,fail,UA-31-008
+uacheck,7.1-t05-fail-b.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,7.1-t05-fail-b.pdf,bad,,fail,7.1-5
+horn,7.1-t05-fail-c.pdf,bad,,fail,02-001
+outloud,7.1-t05-fail-c.pdf,bad,,fail,TAG-010
+page,7.1-t05-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,7.1-t05-fail-c.pdf,bad,,fail,UA-31-008
+uacheck,7.1-t05-fail-c.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,7.1-t05-fail-c.pdf,bad,,fail,7.1-5
+horn,7.1-t05-fail-d.pdf,bad,,fail,02-003
+outloud,7.1-t05-fail-d.pdf,bad,,fail,TAG-011
+page,7.1-t05-fail-d.pdf,bad,,fail,ISO 14289-1:2014:7.1:6
+pdfa11y,7.1-t05-fail-d.pdf,bad,,fail,UA-31-008 UA-31-009
+uacheck,7.1-t05-fail-d.pdf,bad,,fail,custom-roles-reach-standard-type role-map-no-loop
+verapdf,7.1-t05-fail-d.pdf,bad,,fail,7.1-6
+horn,7.1-t05-pass-a.pdf,good,,silent,
+outloud,7.1-t05-pass-a.pdf,good,,silent,
+page,7.1-t05-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t05-pass-a.pdf,good,,silent,
+uacheck,7.1-t05-pass-a.pdf,good,,silent,
+verapdf,7.1-t05-pass-a.pdf,good,,silent,
+horn,7.1-t05-pass-b.pdf,good,,silent,
+outloud,7.1-t05-pass-b.pdf,good,,silent,
+page,7.1-t05-pass-b.pdf,good,,silent,
+pdfa11y,7.1-t05-pass-b.pdf,good,,silent,
+uacheck,7.1-t05-pass-b.pdf,good,,silent,
+verapdf,7.1-t05-pass-b.pdf,good,,silent,
+horn,7.1-t06-fail-a.pdf,bad,,fail,02-004
+outloud,7.1-t06-fail-a.pdf,bad,,silent,
+page,7.1-t06-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:6
+pdfa11y,7.1-t06-fail-a.pdf,bad,,fail,UA-31-009
+uacheck,7.1-t06-fail-a.pdf,bad,,fail,role-map-no-loop standard-roles-not-remapped
+verapdf,7.1-t06-fail-a.pdf,bad,,fail,7.1-6
+horn,7.1-t06-pass-a.pdf,good,,silent,
+outloud,7.1-t06-pass-a.pdf,good,,silent,
+page,7.1-t06-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t06-pass-a.pdf,good,,silent,
+uacheck,7.1-t06-pass-a.pdf,good,,silent,
+verapdf,7.1-t06-pass-a.pdf,good,,silent,
+horn,7.1-t07-fail-a.pdf,bad,,fail,02-004
+outloud,7.1-t07-fail-a.pdf,bad,,fail,TAG-012
+page,7.1-t07-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:7
+pdfa11y,7.1-t07-fail-a.pdf,bad,,fail,UA-31-010
+uacheck,7.1-t07-fail-a.pdf,bad,,fail,custom-roles-reach-standard-type standard-roles-not-remapped
+verapdf,7.1-t07-fail-a.pdf,bad,,fail,7.1-7
+horn,7.1-t07-pass-a.pdf,good,,silent,
+outloud,7.1-t07-pass-a.pdf,good,,advice,DOC-040
+page,7.1-t07-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t07-pass-a.pdf,good,,silent,
+uacheck,7.1-t07-pass-a.pdf,good,,silent,
+verapdf,7.1-t07-pass-a.pdf,good,,silent,
+horn,7.1-t08-fail-a.pdf,bad,,fail,06-001 06-002
+outloud,7.1-t08-fail-a.pdf,bad,,fail,DOC-010 DOC-012
+page,7.1-t08-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:8
+pdfa11y,7.1-t08-fail-a.pdf,bad,,fail,UA-06-003 UA-06-004
+uacheck,7.1-t08-fail-a.pdf,bad,,fail,document-title-metadata metadata-stream-present pdf-ua-version-identifier-present
+verapdf,7.1-t08-fail-a.pdf,bad,,fail,7.1-8
+horn,7.1-t08-pass-a.pdf,good,,silent,
+outloud,7.1-t08-pass-a.pdf,good,,silent,
+page,7.1-t08-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t08-pass-a.pdf,good,,silent,
+uacheck,7.1-t08-pass-a.pdf,good,,silent,
+verapdf,7.1-t08-pass-a.pdf,good,,silent,
+horn,7.1-t09-fail-a.pdf,bad,,fail,06-003
+outloud,7.1-t09-fail-a.pdf,bad,,fail,DOC-010
+page,7.1-t09-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:9
+pdfa11y,7.1-t09-fail-a.pdf,bad,,fail,UA-06-004
+uacheck,7.1-t09-fail-a.pdf,bad,,fail,document-title-metadata
+verapdf,7.1-t09-fail-a.pdf,bad,,fail,7.1-9
+horn,7.1-t09-pass-a.pdf,good,,silent,
+outloud,7.1-t09-pass-a.pdf,good,,silent,
+page,7.1-t09-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t09-pass-a.pdf,good,,silent,
+uacheck,7.1-t09-pass-a.pdf,good,,silent,
+verapdf,7.1-t09-pass-a.pdf,good,,silent,
+horn,7.1-t10-fail-a.pdf,bad,,fail,07-001
+outloud,7.1-t10-fail-a.pdf,bad,,fail,DOC-011
+page,7.1-t10-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:10
+pdfa11y,7.1-t10-fail-a.pdf,bad,,fail,UA-07-001
+uacheck,7.1-t10-fail-a.pdf,bad,,fail,display-document-title-preference
+verapdf,7.1-t10-fail-a.pdf,bad,,fail,7.1-10
+horn,7.1-t10-fail-b.pdf,bad,,fail,07-001 07-002
+outloud,7.1-t10-fail-b.pdf,bad,,fail,DOC-011
+page,7.1-t10-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.1:10
+pdfa11y,7.1-t10-fail-b.pdf,bad,,fail,UA-07-001
+uacheck,7.1-t10-fail-b.pdf,bad,,fail,display-document-title-preference
+verapdf,7.1-t10-fail-b.pdf,bad,,fail,7.1-10
+horn,7.1-t10-pass-a.pdf,good,,silent,
+outloud,7.1-t10-pass-a.pdf,good,,silent,
+page,7.1-t10-pass-a.pdf,good,,silent,
+pdfa11y,7.1-t10-pass-a.pdf,good,,silent,
+uacheck,7.1-t10-pass-a.pdf,good,,silent,
+verapdf,7.1-t10-pass-a.pdf,good,,silent,
+horn,7.1-t11-fail-a.pdf,bad,,fail,01-x02
+outloud,7.1-t11-fail-a.pdf,bad,,fail,DOC-002
+page,7.1-t11-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.1:11
+pdfa11y,7.1-t11-fail-a.pdf,bad,,fail,UA-01-005
+uacheck,7.1-t11-fail-a.pdf,bad,,fail,document-marked-tagged
+verapdf,7.1-t11-fail-a.pdf,bad,,fail,7.1-11
+horn,7.10-t01-fail-a.pdf,bad,,fail,20-002
+outloud,7.10-t01-fail-a.pdf,bad,,fail,DOC-030
+page,7.10-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,7.10-t01-fail-a.pdf,bad,,fail,UA-20-003
+uacheck,7.10-t01-fail-a.pdf,bad,,advice,headings-present
+verapdf,7.10-t01-fail-a.pdf,bad,,fail,7.10-1
+horn,7.10-t01-fail-b.pdf,bad,,fail,20-002
+outloud,7.10-t01-fail-b.pdf,bad,,fail,DOC-030
+page,7.10-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,7.10-t01-fail-b.pdf,bad,,fail,UA-20-003
+uacheck,7.10-t01-fail-b.pdf,bad,,advice,headings-present
+verapdf,7.10-t01-fail-b.pdf,bad,,fail,7.10-1
+horn,7.10-t01-pass-a.pdf,good,,silent,
+outloud,7.10-t01-pass-a.pdf,good,,advice,DOC-040
+page,7.10-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.10-t01-pass-a.pdf,good,,silent,
+uacheck,7.10-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.10-t01-pass-a.pdf,good,,silent,
+horn,7.10-t02-fail-a.pdf,bad,,fail,20-003
+outloud,7.10-t02-fail-a.pdf,bad,,fail,DOC-030
+page,7.10-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.10:2
+pdfa11y,7.10-t02-fail-a.pdf,bad,,fail,UA-20-002
+uacheck,7.10-t02-fail-a.pdf,bad,,fail,optional-content-declares-no-usage-state
+verapdf,7.10-t02-fail-a.pdf,bad,,fail,7.10-2
+horn,7.10-t02-pass-a.pdf,good,,silent,
+outloud,7.10-t02-pass-a.pdf,good,,silent,
+page,7.10-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.10-t02-pass-a.pdf,good,,silent,
+uacheck,7.10-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.10-t02-pass-a.pdf,good,,silent,
+horn,7.11-t01-fail-a.pdf,bad,,fail,21-001
+outloud,7.11-t01-fail-a.pdf,bad,,advice,DOC-031 LNK-004
+page,7.11-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,7.11-t01-fail-a.pdf,bad,,fail,UA-12-003
+uacheck,7.11-t01-fail-a.pdf,bad,,fail,embedded-file-carries-names
+verapdf,7.11-t01-fail-a.pdf,bad,,fail,7.11-1
+horn,7.11-t01-fail-b.pdf,bad,,fail,21-001
+outloud,7.11-t01-fail-b.pdf,bad,,advice,DOC-031 LNK-004
+page,7.11-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,7.11-t01-fail-b.pdf,bad,,fail,UA-12-003
+uacheck,7.11-t01-fail-b.pdf,bad,,fail,embedded-file-carries-names
+verapdf,7.11-t01-fail-b.pdf,bad,,fail,7.11-1
+horn,7.11-t01-pass-a.pdf,good,,silent,
+outloud,7.11-t01-pass-a.pdf,good,,advice,LNK-004
+page,7.11-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.11-t01-pass-a.pdf,good,,silent,
+uacheck,7.11-t01-pass-a.pdf,good,,silent,
+verapdf,7.11-t01-pass-a.pdf,good,,silent,
+horn,7.15-t01-fail-a.pdf,bad,,fail,25-001 31-009
+outloud,7.15-t01-fail-a.pdf,bad,,fail,DOC-021
+page,7.15-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.15:1
+pdfa11y,7.15-t01-fail-a.pdf,bad,,fail,UA-02-003 UA-28-028
+uacheck,7.15-t01-fail-a.pdf,bad,,fail,form-not-dynamic-xfa
+verapdf,7.15-t01-fail-a.pdf,bad,,fail,7.15-1
+horn,7.16-t01-fail-a.pdf,bad,,fail,26-002 26-x01
+outloud,7.16-t01-fail-a.pdf,bad,,fail,DOC-020
+page,7.16-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.16:1
+pdfa11y,7.16-t01-fail-a.pdf,bad,,fail,UA-11-003 UA-26-001
+uacheck,7.16-t01-fail-a.pdf,bad,,fail,encryption-allows-accessibility
+verapdf,7.16-t01-fail-a.pdf,bad,,fail,7.16-1
+horn,7.16-t01-pass-a.pdf,good,,silent,
+outloud,7.16-t01-pass-a.pdf,good,,silent,
+page,7.16-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.16-t01-pass-a.pdf,good,,silent,
+uacheck,7.16-t01-pass-a.pdf,good,,silent,
+verapdf,7.16-t01-pass-a.pdf,good,,silent,
+horn,7.18.1-t01-fail-a.pdf,bad,,fail,28-002
+outloud,7.18.1-t01-fail-a.pdf,bad,,fail,LNK-006
+page,7.18.1-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:1
+pdfa11y,7.18.1-t01-fail-a.pdf,bad,,silent,
+uacheck,7.18.1-t01-fail-a.pdf,bad,,fail,annotation-tagged-annot
+verapdf,7.18.1-t01-fail-a.pdf,bad,,fail,7.18.1-1
+horn,7.18.1-t01-pass-a.pdf,good,,silent,
+outloud,7.18.1-t01-pass-a.pdf,good,,advice,LNK-004
+page,7.18.1-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.18.1-t01-pass-a.pdf,good,,silent,
+uacheck,7.18.1-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.18.1-t01-pass-a.pdf,good,,silent,
+horn,7.18.1-t01-pass-b.pdf,good,,silent,
+outloud,7.18.1-t01-pass-b.pdf,good,,silent,
+page,7.18.1-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.18.1-t01-pass-b.pdf,good,,silent,
+uacheck,7.18.1-t01-pass-b.pdf,good,,advice,headings-present
+verapdf,7.18.1-t01-pass-b.pdf,good,,silent,
+horn,7.18.1-t01-pass-c.pdf,good,,silent,
+outloud,7.18.1-t01-pass-c.pdf,good,,silent,
+page,7.18.1-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.18.1-t01-pass-c.pdf,good,,silent,
+uacheck,7.18.1-t01-pass-c.pdf,good,,advice,headings-present
+verapdf,7.18.1-t01-pass-c.pdf,good,,silent,
+horn,7.18.1-t02-fail-a.pdf,bad,,fail,28-004
+outloud,7.18.1-t02-fail-a.pdf,bad,,fail,LNK-002
+page,7.18.1-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2
+pdfa11y,7.18.1-t02-fail-a.pdf,bad,,fail,UA-28-025
+uacheck,7.18.1-t02-fail-a.pdf,bad,,fail,annotation-alternative-description
+verapdf,7.18.1-t02-fail-a.pdf,bad,,fail,7.18.1-2
+horn,7.18.1-t02-fail-b.pdf,bad,,fail,28-004
+outloud,7.18.1-t02-fail-b.pdf,bad,,fail,LNK-002
+page,7.18.1-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2
+pdfa11y,7.18.1-t02-fail-b.pdf,bad,,fail,UA-28-025
+uacheck,7.18.1-t02-fail-b.pdf,bad,,fail,annotation-alternative-description
+verapdf,7.18.1-t02-fail-b.pdf,bad,,fail,7.18.1-2
+horn,7.18.1-t02-fail-c.pdf,bad,,fail,28-004
+outloud,7.18.1-t02-fail-c.pdf,bad,,fail,LNK-002
+page,7.18.1-t02-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2
+pdfa11y,7.18.1-t02-fail-c.pdf,bad,,fail,UA-28-025
+uacheck,7.18.1-t02-fail-c.pdf,bad,,fail,annotation-alternative-description
+verapdf,7.18.1-t02-fail-c.pdf,bad,,fail,7.18.1-2
+horn,7.18.1-t02-pass-a.pdf,good,,silent,
+outloud,7.18.1-t02-pass-a.pdf,good,,advice,DOC-040
+page,7.18.1-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-a.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-a.pdf,good,,silent,
+horn,7.18.1-t02-pass-b.pdf,good,,silent,
+outloud,7.18.1-t02-pass-b.pdf,good,,advice,DOC-040
+page,7.18.1-t02-pass-b.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-b.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-b.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-b.pdf,good,,silent,
+horn,7.18.1-t02-pass-c.pdf,good,,silent,
+outloud,7.18.1-t02-pass-c.pdf,good,,silent,
+page,7.18.1-t02-pass-c.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-c.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-c.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-c.pdf,good,,silent,
+horn,7.18.1-t02-pass-d.pdf,good,,silent,
+outloud,7.18.1-t02-pass-d.pdf,good,,fail,LNK-002
+page,7.18.1-t02-pass-d.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-d.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-d.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-d.pdf,good,,silent,
+horn,7.18.1-t02-pass-e.pdf,good,,silent,
+outloud,7.18.1-t02-pass-e.pdf,good,,silent,
+page,7.18.1-t02-pass-e.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-e.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-e.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-e.pdf,good,,silent,
+horn,7.18.1-t02-pass-f.pdf,good,,silent,
+outloud,7.18.1-t02-pass-f.pdf,good,,silent,
+page,7.18.1-t02-pass-f.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-f.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-f.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-f.pdf,good,,silent,
+horn,7.18.1-t02-pass-g.pdf,good,,silent,
+outloud,7.18.1-t02-pass-g.pdf,good,,silent,
+page,7.18.1-t02-pass-g.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-g.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-g.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-g.pdf,good,,silent,
+horn,7.18.1-t02-pass-h.pdf,good,,silent,
+outloud,7.18.1-t02-pass-h.pdf,good,,fail,LNK-002
+page,7.18.1-t02-pass-h.pdf,good,,silent,
+pdfa11y,7.18.1-t02-pass-h.pdf,good,,silent,
+uacheck,7.18.1-t02-pass-h.pdf,good,,advice,headings-present
+verapdf,7.18.1-t02-pass-h.pdf,good,,silent,
+horn,7.18.1-t03-fail-a.pdf,bad,,fail,28-005
+outloud,7.18.1-t03-fail-a.pdf,bad,,fail,FRM-001
+page,7.18.1-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,7.18.1-t03-fail-a.pdf,bad,,fail,UA-28-003 UA-28-026
+uacheck,7.18.1-t03-fail-a.pdf,bad,,fail,form-field-alternative-description
+verapdf,7.18.1-t03-fail-a.pdf,bad,,fail,7.18.1-3
+horn,7.18.1-t03-fail-b.pdf,bad,,fail,28-005
+outloud,7.18.1-t03-fail-b.pdf,bad,,fail,FRM-001
+page,7.18.1-t03-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,7.18.1-t03-fail-b.pdf,bad,,fail,UA-28-003 UA-28-026
+uacheck,7.18.1-t03-fail-b.pdf,bad,,fail,form-field-alternative-description
+verapdf,7.18.1-t03-fail-b.pdf,bad,,fail,7.18.1-3
+horn,7.18.1-t03-fail-c.pdf,bad,,fail,28-005
+outloud,7.18.1-t03-fail-c.pdf,bad,,fail,FRM-001
+page,7.18.1-t03-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,7.18.1-t03-fail-c.pdf,bad,,fail,UA-28-003 UA-28-026
+uacheck,7.18.1-t03-fail-c.pdf,bad,,fail,form-field-alternative-description
+verapdf,7.18.1-t03-fail-c.pdf,bad,,fail,7.18.1-3
+horn,7.18.1-t03-fail-d.pdf,bad,,fail,28-005
+outloud,7.18.1-t03-fail-d.pdf,bad,,silent,
+page,7.18.1-t03-fail-d.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,7.18.1-t03-fail-d.pdf,bad,,fail,UA-28-026
+uacheck,7.18.1-t03-fail-d.pdf,bad,,fail,form-field-alternative-description
+verapdf,7.18.1-t03-fail-d.pdf,bad,,fail,7.18.1-3
+horn,7.18.1-t03-pass-a.pdf,good,,silent,
+outloud,7.18.1-t03-pass-a.pdf,good,,silent,
+page,7.18.1-t03-pass-a.pdf,good,,silent,
+pdfa11y,7.18.1-t03-pass-a.pdf,good,,silent,
+uacheck,7.18.1-t03-pass-a.pdf,good,,silent,
+verapdf,7.18.1-t03-pass-a.pdf,good,,silent,
+horn,7.18.1-t03-pass-b.pdf,good,,silent,
+outloud,7.18.1-t03-pass-b.pdf,good,,fail,FRM-001
+page,7.18.1-t03-pass-b.pdf,good,,silent,
+pdfa11y,7.18.1-t03-pass-b.pdf,good,,fail,UA-28-003
+uacheck,7.18.1-t03-pass-b.pdf,good,,silent,
+verapdf,7.18.1-t03-pass-b.pdf,good,,silent,
+horn,7.18.1-t03-pass-c.pdf,good,,silent,
+outloud,7.18.1-t03-pass-c.pdf,good,,silent,
+page,7.18.1-t03-pass-c.pdf,good,,silent,
+pdfa11y,7.18.1-t03-pass-c.pdf,good,,silent,
+uacheck,7.18.1-t03-pass-c.pdf,good,,silent,
+verapdf,7.18.1-t03-pass-c.pdf,good,,silent,
+horn,7.18.1-t03-pass-d.pdf,good,,silent,
+outloud,7.18.1-t03-pass-d.pdf,good,,fail,FRM-001
+page,7.18.1-t03-pass-d.pdf,good,,silent,
+pdfa11y,7.18.1-t03-pass-d.pdf,good,,fail,UA-28-003
+uacheck,7.18.1-t03-pass-d.pdf,good,,silent,
+verapdf,7.18.1-t03-pass-d.pdf,good,,silent,
+horn,7.18.1-t03-pass-e.pdf,good,,silent,
+outloud,7.18.1-t03-pass-e.pdf,good,,advice,FRM-002
+page,7.18.1-t03-pass-e.pdf,good,,silent,
+pdfa11y,7.18.1-t03-pass-e.pdf,good,,silent,
+uacheck,7.18.1-t03-pass-e.pdf,good,,advice,headings-present
+verapdf,7.18.1-t03-pass-e.pdf,good,,silent,
+horn,7.18.1-t03-pass-f.pdf,good,,silent,
+outloud,7.18.1-t03-pass-f.pdf,good,,advice,DOC-040 FRM-002 TAG-003
+page,7.18.1-t03-pass-f.pdf,good,,silent,
+pdfa11y,7.18.1-t03-pass-f.pdf,good,,silent,
+uacheck,7.18.1-t03-pass-f.pdf,good,,advice,headings-present tagged-text-not-only-whitespace
+verapdf,7.18.1-t03-pass-f.pdf,good,,silent,
+horn,7.18.2-t01-fail-a.pdf,bad,,fail,28-007
+outloud,7.18.2-t01-fail-a.pdf,bad,,advice,LNK-004
+page,7.18.2-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.2:1
+pdfa11y,7.18.2-t01-fail-a.pdf,bad,,fail,UA-28-006 UA-28-012
+uacheck,7.18.2-t01-fail-a.pdf,bad,,fail,no-trapnet-annotations
+verapdf,7.18.2-t01-fail-a.pdf,bad,,fail,7.18.2-1
+horn,7.18.3-t01-fail-a.pdf,bad,,fail,28-008
+outloud,7.18.3-t01-fail-a.pdf,bad,,fail,LNK-005
+page,7.18.3-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.3:1
+pdfa11y,7.18.3-t01-fail-a.pdf,bad,,fail,UA-08-001
+uacheck,7.18.3-t01-fail-a.pdf,bad,,fail,page-tab-order-follows-structure
+verapdf,7.18.3-t01-fail-a.pdf,bad,,fail,7.18.3-1
+horn,7.18.3-t01-fail-b.pdf,bad,,fail,28-009
+outloud,7.18.3-t01-fail-b.pdf,bad,,fail,LNK-005
+page,7.18.3-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.18.3:1
+pdfa11y,7.18.3-t01-fail-b.pdf,bad,,fail,UA-08-001
+uacheck,7.18.3-t01-fail-b.pdf,bad,,fail,page-tab-order-follows-structure
+verapdf,7.18.3-t01-fail-b.pdf,bad,,fail,7.18.3-1
+horn,7.18.4-t01-fail-a.pdf,bad,,fail,28-010
+outloud,7.18.4-t01-fail-a.pdf,bad,,fail,FRM-003
+page,7.18.4-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.4:1
+pdfa11y,7.18.4-t01-fail-a.pdf,bad,,fail,UA-28-014
+uacheck,7.18.4-t01-fail-a.pdf,bad,,fail,widget-annotation-tagged-form
+verapdf,7.18.4-t01-fail-a.pdf,bad,,fail,7.18.4-1
+horn,7.18.4-t01-pass-a.pdf,good,,silent,
+outloud,7.18.4-t01-pass-a.pdf,good,,silent,
+page,7.18.4-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.18.4-t01-pass-a.pdf,good,,silent,
+uacheck,7.18.4-t01-pass-a.pdf,good,,silent,
+verapdf,7.18.4-t01-pass-a.pdf,good,,silent,
+horn,7.18.5-t01-fail-a.pdf,bad,,fail,28-011
+outloud,7.18.5-t01-fail-a.pdf,bad,,fail,LNK-001
+page,7.18.5-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.5:1
+pdfa11y,7.18.5-t01-fail-a.pdf,bad,,fail,UA-28-013
+uacheck,7.18.5-t01-fail-a.pdf,bad,,fail,link-annotation-tagged-link
+verapdf,7.18.5-t01-fail-a.pdf,bad,,fail,7.18.5-1
+horn,7.18.5-t01-pass-a.pdf,good,,silent,
+outloud,7.18.5-t01-pass-a.pdf,good,,advice,LNK-004 ORD-001
+page,7.18.5-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.18.5-t01-pass-a.pdf,good,,silent,
+uacheck,7.18.5-t01-pass-a.pdf,good,,silent,
+verapdf,7.18.5-t01-pass-a.pdf,good,,silent,
+horn,7.18.5-t01-pass-b.pdf,good,,silent,
+outloud,7.18.5-t01-pass-b.pdf,good,,fail,LNK-003
+page,7.18.5-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.18.5-t01-pass-b.pdf,good,,silent,
+uacheck,7.18.5-t01-pass-b.pdf,good,,advice,headings-present
+verapdf,7.18.5-t01-pass-b.pdf,good,,silent,
+horn,7.18.5-t02-fail-a.pdf,bad,,fail,28-012
+outloud,7.18.5-t02-fail-a.pdf,bad,,fail,LNK-002
+page,7.18.5-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2 ISO 14289-1:2014:7.18.5:2
+pdfa11y,7.18.5-t02-fail-a.pdf,bad,,fail,UA-28-001 UA-28-025
+uacheck,7.18.5-t02-fail-a.pdf,bad,,fail,link-annotation-contents
+verapdf,7.18.5-t02-fail-a.pdf,bad,,fail,7.18.1-2 7.18.5-2
+horn,7.18.5-t02-fail-b.pdf,bad,,fail,28-012
+outloud,7.18.5-t02-fail-b.pdf,bad,,fail,LNK-002
+page,7.18.5-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2 ISO 14289-1:2014:7.18.5:2
+pdfa11y,7.18.5-t02-fail-b.pdf,bad,,fail,UA-28-001 UA-28-025
+uacheck,7.18.5-t02-fail-b.pdf,bad,,fail,link-annotation-contents
+verapdf,7.18.5-t02-fail-b.pdf,bad,,fail,7.18.1-2 7.18.5-2
+horn,7.18.5-t02-pass-a.pdf,good,,silent,
+outloud,7.18.5-t02-pass-a.pdf,good,,advice,LNK-004 ORD-001
+page,7.18.5-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.18.5-t02-pass-a.pdf,good,,silent,
+uacheck,7.18.5-t02-pass-a.pdf,good,,silent,
+verapdf,7.18.5-t02-pass-a.pdf,good,,silent,
+horn,7.18.6.2-t01-fail-a.pdf,bad,,fail,28-014
+outloud,7.18.6.2-t01-fail-a.pdf,bad,,advice,LNK-004
+page,7.18.6.2-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.6.2:1
+pdfa11y,7.18.6.2-t01-fail-a.pdf,bad,,fail,UA-28-022
+uacheck,7.18.6.2-t01-fail-a.pdf,bad,,fail,media-clip-has-content-type
+verapdf,7.18.6.2-t01-fail-a.pdf,bad,,fail,7.18.6.2-1
+horn,7.18.6.2-t01-pass-a.pdf,good,,silent,
+outloud,7.18.6.2-t01-pass-a.pdf,good,,advice,LNK-004
+page,7.18.6.2-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.18.6.2-t01-pass-a.pdf,good,,fail,UA-28-023
+uacheck,7.18.6.2-t01-pass-a.pdf,good,,silent,
+verapdf,7.18.6.2-t01-pass-a.pdf,good,,silent,
+horn,7.18.6.2-t02-fail-a.pdf,bad,,fail,28-015
+outloud,7.18.6.2-t02-fail-a.pdf,bad,,advice,LNK-004
+page,7.18.6.2-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.6.2:2
+pdfa11y,7.18.6.2-t02-fail-a.pdf,bad,,fail,UA-28-023
+uacheck,7.18.6.2-t02-fail-a.pdf,bad,,fail,media-clip-has-alt-text
+verapdf,7.18.6.2-t02-fail-a.pdf,bad,,fail,7.18.6.2-2
+horn,7.18.6.2-t02-fail-b.pdf,bad,,fail,28-015
+outloud,7.18.6.2-t02-fail-b.pdf,bad,,advice,LNK-004
+page,7.18.6.2-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.18.6.2:2
+pdfa11y,7.18.6.2-t02-fail-b.pdf,bad,,fail,UA-28-023
+uacheck,7.18.6.2-t02-fail-b.pdf,bad,,fail,media-clip-has-alt-text
+verapdf,7.18.6.2-t02-fail-b.pdf,bad,,fail,7.18.6.2-2
+horn,7.18.6.2-t02-pass-a.pdf,good,,silent,
+outloud,7.18.6.2-t02-pass-a.pdf,good,,advice,LNK-004
+page,7.18.6.2-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.18.6.2-t02-pass-a.pdf,good,,silent,
+uacheck,7.18.6.2-t02-pass-a.pdf,good,,silent,
+verapdf,7.18.6.2-t02-pass-a.pdf,good,,silent,
+horn,7.18.7-t01-fail-a.pdf,bad,,fail,28-016
+outloud,7.18.7-t01-fail-a.pdf,bad,,silent,
+page,7.18.7-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,7.18.7-t01-fail-a.pdf,bad,,silent,
+uacheck,7.18.7-t01-fail-a.pdf,bad,,fail,embedded-file-carries-names
+verapdf,7.18.7-t01-fail-a.pdf,bad,,fail,7.11-1
+horn,7.18.7-t01-fail-b.pdf,bad,,fail,28-016
+outloud,7.18.7-t01-fail-b.pdf,bad,,silent,
+page,7.18.7-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,7.18.7-t01-fail-b.pdf,bad,,silent,
+uacheck,7.18.7-t01-fail-b.pdf,bad,,fail,embedded-file-carries-names
+verapdf,7.18.7-t01-fail-b.pdf,bad,,fail,7.11-1
+horn,7.18.7-t01-fail-c.pdf,bad,,fail,28-016
+outloud,7.18.7-t01-fail-c.pdf,bad,,silent,
+page,7.18.7-t01-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.11:1 ISO 14289-1:2014:7.21.5:1
+pdfa11y,7.18.7-t01-fail-c.pdf,bad,,silent,
+uacheck,7.18.7-t01-fail-c.pdf,bad,,fail,embedded-file-carries-names
+verapdf,7.18.7-t01-fail-c.pdf,bad,,fail,7.11-1
+horn,7.18.7-t01-fail-d.pdf,bad,,fail,28-016
+outloud,7.18.7-t01-fail-d.pdf,bad,,silent,
+page,7.18.7-t01-fail-d.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,7.18.7-t01-fail-d.pdf,bad,,silent,
+uacheck,7.18.7-t01-fail-d.pdf,bad,,fail,embedded-file-carries-names
+verapdf,7.18.7-t01-fail-d.pdf,bad,,fail,7.11-1
+horn,7.18.7-t01-pass-a.pdf,good,,silent,
+outloud,7.18.7-t01-pass-a.pdf,good,,silent,
+page,7.18.7-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.18.7-t01-pass-a.pdf,good,,silent,
+uacheck,7.18.7-t01-pass-a.pdf,good,,silent,
+verapdf,7.18.7-t01-pass-a.pdf,good,,silent,
+horn,7.18.8-t01-fail-a.pdf,bad,,fail,28-017 28-018
+outloud,7.18.8-t01-fail-a.pdf,bad,,silent,
+page,7.18.8-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.18.8:1
+pdfa11y,7.18.8-t01-fail-a.pdf,bad,,fail,UA-28-006
+uacheck,7.18.8-t01-fail-a.pdf,bad,,fail,printermark-annotation-not-tagged
+verapdf,7.18.8-t01-fail-a.pdf,bad,,fail,7.18.8-1
+horn,7.2-t02-fail-a.pdf,bad,,fail,11-003
+outloud,7.2-t02-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2
+pdfa11y,7.2-t02-fail-a.pdf,bad,,fail,UA-11-006
+uacheck,7.2-t02-fail-a.pdf,bad,,fail,outline-text-declares-language
+verapdf,7.2-t02-fail-a.pdf,bad,,fail,7.2-2
+horn,7.2-t02-pass-a.pdf,good,,silent,
+outloud,7.2-t02-pass-a.pdf,good,,advice,ORD-001
+page,7.2-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t02-pass-a.pdf,good,,silent,
+uacheck,7.2-t02-pass-a.pdf,good,,silent,
+verapdf,7.2-t02-pass-a.pdf,good,,silent,
+horn,7.2-t03-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t03-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:3
+pdfa11y,7.2-t03-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t03-fail-a.pdf,bad,,fail,table-element-placement
+verapdf,7.2-t03-fail-a.pdf,bad,,fail,7.2-3
+horn,7.2-t03-fail-b.pdf,bad,,fail,09-004
+outloud,7.2-t03-fail-b.pdf,bad,,fail,TBL-005
+page,7.2-t03-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.2:39
+pdfa11y,7.2-t03-fail-b.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t03-fail-b.pdf,bad,,fail,caption-element-placement
+verapdf,7.2-t03-fail-b.pdf,bad,,fail,7.2-39
+horn,7.2-t03-fail-c.pdf,bad,,fail,09-004
+outloud,7.2-t03-fail-c.pdf,bad,,fail,TBL-005
+page,7.2-t03-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.2:16
+pdfa11y,7.2-t03-fail-c.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t03-fail-c.pdf,bad,,fail,caption-element-placement
+verapdf,7.2-t03-fail-c.pdf,bad,,fail,7.2-16
+horn,7.2-t03-pass-a.pdf,good,,silent,
+outloud,7.2-t03-pass-a.pdf,good,,silent,
+page,7.2-t03-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t03-pass-a.pdf,good,,silent,
+uacheck,7.2-t03-pass-a.pdf,good,,advice,headings-present
+verapdf,7.2-t03-pass-a.pdf,good,,silent,
+horn,7.2-t03-pass-b.pdf,good,,silent,
+outloud,7.2-t03-pass-b.pdf,good,,silent,
+page,7.2-t03-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t03-pass-b.pdf,good,,silent,
+uacheck,7.2-t03-pass-b.pdf,good,,advice,headings-present
+verapdf,7.2-t03-pass-b.pdf,good,,silent,
+horn,7.2-t03-pass-c.pdf,good,,silent,
+outloud,7.2-t03-pass-c.pdf,good,,silent,
+page,7.2-t03-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t03-pass-c.pdf,good,,silent,
+uacheck,7.2-t03-pass-c.pdf,good,,advice,headings-present
+verapdf,7.2-t03-pass-c.pdf,good,,silent,
+horn,7.2-t04-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t04-fail-a.pdf,bad,,fail,TBL-003
+page,7.2-t04-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:4
+pdfa11y,7.2-t04-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t04-fail-a.pdf,bad,,fail,tr-element-placement
+verapdf,7.2-t04-fail-a.pdf,bad,,fail,7.2-4
+horn,7.2-t05-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t05-fail-a.pdf,bad,,silent,
+page,7.2-t05-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:5
+pdfa11y,7.2-t05-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t05-fail-a.pdf,bad,,fail,thead-element-placement
+verapdf,7.2-t05-fail-a.pdf,bad,,fail,7.2-5
+horn,7.2-t06-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t06-fail-a.pdf,bad,,silent,
+page,7.2-t06-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:6
+pdfa11y,7.2-t06-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t06-fail-a.pdf,bad,,fail,tbody-element-placement
+verapdf,7.2-t06-fail-a.pdf,bad,,fail,7.2-6
+horn,7.2-t07-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t07-fail-a.pdf,bad,,silent,
+page,7.2-t07-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:7
+pdfa11y,7.2-t07-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t07-fail-a.pdf,bad,,fail,tfoot-element-placement
+verapdf,7.2-t07-fail-a.pdf,bad,,fail,7.2-7
+horn,7.2-t08-fail-a.pdf,bad,,fail,09-004 15-x01
+outloud,7.2-t08-fail-a.pdf,bad,,fail,TBL-001 TBL-003 TBL-005
+page,7.2-t08-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:36 ISO 14289-1:2014:7.2:8
+pdfa11y,7.2-t08-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t08-fail-a.pdf,bad,,fail,th-element-placement
+verapdf,7.2-t08-fail-a.pdf,bad,,fail,7.2-36 7.2-8
+horn,7.2-t09-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t09-fail-a.pdf,bad,,fail,TBL-003 TBL-005
+page,7.2-t09-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:37 ISO 14289-1:2014:7.2:9
+pdfa11y,7.2-t09-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t09-fail-a.pdf,bad,,fail,td-element-placement
+verapdf,7.2-t09-fail-a.pdf,bad,,fail,7.2-37 7.2-9
+horn,7.2-t10-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t10-fail-a.pdf,bad,,advice,TAG-020
+page,7.2-t10-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:10
+pdfa11y,7.2-t10-fail-a.pdf,bad,,fail,UA-15-004
+uacheck,7.2-t10-fail-a.pdf,bad,,fail,tr-element-placement
+verapdf,7.2-t10-fail-a.pdf,bad,,fail,7.2-10
+horn,7.2-t11-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t11-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t11-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:11
+pdfa11y,7.2-t11-fail-a.pdf,bad,,fail,UA-15-009
+uacheck,7.2-t11-fail-a.pdf,bad,,fail,thead-element-placement
+verapdf,7.2-t11-fail-a.pdf,bad,,fail,7.2-11
+horn,7.2-t12-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t12-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t12-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:12
+pdfa11y,7.2-t12-fail-a.pdf,bad,,fail,UA-15-009
+uacheck,7.2-t12-fail-a.pdf,bad,,fail,tfoot-element-placement
+verapdf,7.2-t12-fail-a.pdf,bad,,fail,7.2-12
+horn,7.2-t13-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t13-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t13-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:13
+pdfa11y,7.2-t13-fail-a.pdf,bad,,fail,UA-15-009
+uacheck,7.2-t13-fail-a.pdf,bad,,fail,tr-element-placement
+verapdf,7.2-t13-fail-a.pdf,bad,,fail,7.2-13
+horn,7.2-t14-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t14-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t14-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:14
+pdfa11y,7.2-t14-fail-a.pdf,bad,,fail,UA-15-009
+uacheck,7.2-t14-fail-a.pdf,bad,,fail,tr-element-placement
+verapdf,7.2-t14-fail-a.pdf,bad,,fail,7.2-14
+horn,7.2-t15-pass-a.pdf,good,,silent,
+outloud,7.2-t15-pass-a.pdf,good,,silent,
+page,7.2-t15-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t15-pass-a.pdf,good,,silent,
+uacheck,7.2-t15-pass-a.pdf,good,,advice,headings-present
+verapdf,7.2-t15-pass-a.pdf,good,,silent,
+horn,7.2-t15-pass-b.pdf,good,,silent,
+outloud,7.2-t15-pass-b.pdf,good,,fail,TBL-010
+page,7.2-t15-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t15-pass-b.pdf,good,,silent,
+uacheck,7.2-t15-pass-b.pdf,good,,silent,
+verapdf,7.2-t15-pass-b.pdf,good,,silent,
+horn,7.2-t17-fail-a.pdf,bad,,fail,09-005
+outloud,7.2-t17-fail-a.pdf,bad,,fail,LST-001
+page,7.2-t17-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:17
+pdfa11y,7.2-t17-fail-a.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t17-fail-a.pdf,bad,,fail,li-element-placement
+verapdf,7.2-t17-fail-a.pdf,bad,,fail,7.2-17
+horn,7.2-t17-pass-a.pdf,good,,silent,
+outloud,7.2-t17-pass-a.pdf,good,,silent,
+page,7.2-t17-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-a.pdf,good,,silent,
+uacheck,7.2-t17-pass-a.pdf,good,,advice,headings-present
+verapdf,7.2-t17-pass-a.pdf,good,,silent,
+horn,7.2-t17-pass-b.pdf,good,,silent,
+outloud,7.2-t17-pass-b.pdf,good,,advice,LST-002
+page,7.2-t17-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-b.pdf,good,,silent,
+uacheck,7.2-t17-pass-b.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t17-pass-b.pdf,good,,silent,
+horn,7.2-t17-pass-c.pdf,good,,silent,
+outloud,7.2-t17-pass-c.pdf,good,,advice,LST-002
+page,7.2-t17-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-c.pdf,good,,advice,UA-16-003
+uacheck,7.2-t17-pass-c.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t17-pass-c.pdf,good,,silent,
+horn,7.2-t17-pass-d.pdf,good,,silent,
+outloud,7.2-t17-pass-d.pdf,good,,silent,
+page,7.2-t17-pass-d.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-d.pdf,good,,advice,UA-16-003
+uacheck,7.2-t17-pass-d.pdf,good,,advice,headings-present
+verapdf,7.2-t17-pass-d.pdf,good,,silent,
+horn,7.2-t17-pass-e.pdf,good,,silent,
+outloud,7.2-t17-pass-e.pdf,good,,silent,
+page,7.2-t17-pass-e.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-e.pdf,good,,silent,
+uacheck,7.2-t17-pass-e.pdf,good,,advice,headings-present
+verapdf,7.2-t17-pass-e.pdf,good,,silent,
+horn,7.2-t17-pass-f.pdf,good,,silent,
+outloud,7.2-t17-pass-f.pdf,good,,advice,TAG-020
+page,7.2-t17-pass-f.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-f.pdf,good,,silent,
+uacheck,7.2-t17-pass-f.pdf,good,,advice,headings-present tagged-text-not-only-whitespace
+verapdf,7.2-t17-pass-f.pdf,good,,silent,
+horn,7.2-t17-pass-g.pdf,good,,silent,
+outloud,7.2-t17-pass-g.pdf,good,,silent,
+page,7.2-t17-pass-g.pdf,good,,silent,
+pdfa11y,7.2-t17-pass-g.pdf,good,,silent,
+uacheck,7.2-t17-pass-g.pdf,good,,silent,
+verapdf,7.2-t17-pass-g.pdf,good,,silent,
+horn,7.2-t18-fail-a.pdf,bad,,fail,09-005
+outloud,7.2-t18-fail-a.pdf,bad,,advice,LST-002
+page,7.2-t18-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:18
+pdfa11y,7.2-t18-fail-a.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t18-fail-a.pdf,bad,,fail,lbody-element-placement
+verapdf,7.2-t18-fail-a.pdf,bad,,fail,7.2-18
+horn,7.2-t19-fail-a.pdf,bad,,fail,09-005
+outloud,7.2-t19-fail-a.pdf,bad,,silent,
+page,7.2-t19-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:40
+pdfa11y,7.2-t19-fail-a.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t19-fail-a.pdf,bad,,fail,caption-element-placement
+verapdf,7.2-t19-fail-a.pdf,bad,,fail,7.2-40
+horn,7.2-t19-fail-b.pdf,bad,,fail,09-005
+outloud,7.2-t19-fail-b.pdf,bad,,fail,LST-003
+page,7.2-t19-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.2:19
+pdfa11y,7.2-t19-fail-b.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t19-fail-b.pdf,bad,,advice,headings-present span-element-placement
+verapdf,7.2-t19-fail-b.pdf,bad,,fail,7.2-19
+horn,7.2-t19-fail-c.pdf,bad,,fail,09-005
+outloud,7.2-t19-fail-c.pdf,bad,,advice,TAG-020
+page,7.2-t19-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.2:40
+pdfa11y,7.2-t19-fail-c.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t19-fail-c.pdf,bad,,fail,caption-element-placement
+verapdf,7.2-t19-fail-c.pdf,bad,,fail,7.2-40
+horn,7.2-t20-fail-a.pdf,bad,,fail,09-005
+outloud,7.2-t20-fail-a.pdf,bad,,silent,
+page,7.2-t20-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:20
+pdfa11y,7.2-t20-fail-a.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t20-fail-a.pdf,bad,,fail,li-element-placement
+verapdf,7.2-t20-fail-a.pdf,bad,,fail,7.2-20
+horn,7.2-t20-fail-b.pdf,bad,,fail,09-005
+outloud,7.2-t20-fail-b.pdf,bad,,advice,LST-002 LST-004
+page,7.2-t20-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.2:20
+pdfa11y,7.2-t20-fail-b.pdf,bad,,fail,UA-16-004
+uacheck,7.2-t20-fail-b.pdf,bad,,fail,li-element-placement
+verapdf,7.2-t20-fail-b.pdf,bad,,fail,7.2-20
+horn,7.2-t21-fail-a.pdf,bad,,fail,11-002 11-003
+outloud,7.2-t21-fail-a.pdf,bad,,fail,DOC-013 TAG-032
+page,7.2-t21-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:21 ISO 14289-1:2014:7.2:34
+pdfa11y,7.2-t21-fail-a.pdf,bad,,fail,UA-11-002 UA-11-004 UA-11-006 UA-11-007
+uacheck,7.2-t21-fail-a.pdf,bad,,fail,actualtext-declares-language outline-text-declares-language
+verapdf,7.2-t21-fail-a.pdf,bad,,fail,7.2-2 7.2-21 7.2-34
+horn,7.2-t21-pass-a.pdf,good,,silent,
+outloud,7.2-t21-pass-a.pdf,good,,fail,TAG-032
+page,7.2-t21-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t21-pass-a.pdf,good,,silent,
+uacheck,7.2-t21-pass-a.pdf,good,,silent,
+verapdf,7.2-t21-pass-a.pdf,good,,silent,
+horn,7.2-t21-pass-b.pdf,good,,silent,
+outloud,7.2-t21-pass-b.pdf,good,,fail,DOC-013 TAG-032
+page,7.2-t21-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t21-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t21-pass-b.pdf,good,,advice,list-item-one-body
+verapdf,7.2-t21-pass-b.pdf,good,,silent,
+horn,7.2-t21-pass-c.pdf,good,,silent,
+outloud,7.2-t21-pass-c.pdf,good,,fail,DOC-013 TAG-032
+page,7.2-t21-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t21-pass-c.pdf,good,,fail,UA-11-007
+uacheck,7.2-t21-pass-c.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t21-pass-c.pdf,good,,silent,
+horn,7.2-t22-fail-a.pdf,bad,,fail,11-002 11-003
+outloud,7.2-t22-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t22-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:22
+pdfa11y,7.2-t22-fail-a.pdf,bad,,fail,UA-11-004 UA-11-006 UA-11-007
+uacheck,7.2-t22-fail-a.pdf,bad,,fail,alternative-text-declares-language outline-text-declares-language
+verapdf,7.2-t22-fail-a.pdf,bad,,fail,7.2-2 7.2-22
+horn,7.2-t22-pass-a.pdf,good,,silent,
+outloud,7.2-t22-pass-a.pdf,good,,silent,
+page,7.2-t22-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t22-pass-a.pdf,good,,silent,
+uacheck,7.2-t22-pass-a.pdf,good,,silent,
+verapdf,7.2-t22-pass-a.pdf,good,,silent,
+horn,7.2-t22-pass-b.pdf,good,,silent,
+outloud,7.2-t22-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t22-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t22-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t22-pass-b.pdf,good,,advice,list-item-one-body
+verapdf,7.2-t22-pass-b.pdf,good,,silent,
+horn,7.2-t22-pass-c.pdf,good,,silent,
+outloud,7.2-t22-pass-c.pdf,good,,fail,DOC-013
+page,7.2-t22-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t22-pass-c.pdf,good,,fail,UA-11-007
+uacheck,7.2-t22-pass-c.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t22-pass-c.pdf,good,,silent,
+horn,7.2-t23-fail-a.pdf,bad,,fail,11-002 11-003
+outloud,7.2-t23-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t23-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:23 ISO 14289-1:2014:7.2:34
+pdfa11y,7.2-t23-fail-a.pdf,bad,,fail,UA-11-002 UA-11-004 UA-11-006 UA-11-007
+uacheck,7.2-t23-fail-a.pdf,bad,,fail,expansion-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,7.2-t23-fail-a.pdf,bad,,fail,7.2-2 7.2-23 7.2-34
+horn,7.2-t23-pass-a.pdf,good,,silent,
+outloud,7.2-t23-pass-a.pdf,good,,silent,
+page,7.2-t23-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t23-pass-a.pdf,good,,silent,
+uacheck,7.2-t23-pass-a.pdf,good,,silent,
+verapdf,7.2-t23-pass-a.pdf,good,,silent,
+horn,7.2-t23-pass-b.pdf,good,,silent,
+outloud,7.2-t23-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t23-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t23-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t23-pass-b.pdf,good,,advice,list-item-one-body
+verapdf,7.2-t23-pass-b.pdf,good,,silent,
+horn,7.2-t23-pass-c.pdf,good,,silent,
+outloud,7.2-t23-pass-c.pdf,good,,fail,DOC-013
+page,7.2-t23-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t23-pass-c.pdf,good,,fail,UA-11-007
+uacheck,7.2-t23-pass-c.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t23-pass-c.pdf,good,,silent,
+horn,7.2-t24-fail-a.pdf,bad,,fail,11-003 11-004
+outloud,7.2-t24-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t24-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:24
+pdfa11y,7.2-t24-fail-a.pdf,bad,,fail,UA-11-005 UA-11-006
+uacheck,7.2-t24-fail-a.pdf,bad,,fail,annotation-text-declares-language outline-text-declares-language
+verapdf,7.2-t24-fail-a.pdf,bad,,fail,7.2-2 7.2-24
+horn,7.2-t24-pass-a.pdf,good,,silent,
+outloud,7.2-t24-pass-a.pdf,good,,advice,LNK-004
+page,7.2-t24-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t24-pass-a.pdf,good,,silent,
+uacheck,7.2-t24-pass-a.pdf,good,,silent,
+verapdf,7.2-t24-pass-a.pdf,good,,silent,
+horn,7.2-t24-pass-b.pdf,good,,silent,
+outloud,7.2-t24-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t24-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t24-pass-b.pdf,good,,advice,UA-11-001 UA-16-003
+uacheck,7.2-t24-pass-b.pdf,good,,advice,list-item-one-body
+verapdf,7.2-t24-pass-b.pdf,good,,silent,
+horn,7.2-t25-fail-a.pdf,bad,,fail,11-003
+outloud,7.2-t25-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t25-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:25
+pdfa11y,7.2-t25-fail-a.pdf,bad,,fail,UA-11-006 UA-11-009
+uacheck,7.2-t25-fail-a.pdf,bad,,fail,outline-text-declares-language
+verapdf,7.2-t25-fail-a.pdf,bad,,fail,7.2-2 7.2-25
+horn,7.2-t25-pass-a.pdf,good,,silent,
+outloud,7.2-t25-pass-a.pdf,good,,silent,
+page,7.2-t25-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t25-pass-a.pdf,good,,silent,
+uacheck,7.2-t25-pass-a.pdf,good,,silent,
+verapdf,7.2-t25-pass-a.pdf,good,,silent,
+horn,7.2-t25-pass-b.pdf,good,,silent,
+outloud,7.2-t25-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t25-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t25-pass-b.pdf,good,,fail,UA-11-002 UA-11-007
+uacheck,7.2-t25-pass-b.pdf,good,,advice,list-item-one-body
+verapdf,7.2-t25-pass-b.pdf,good,,silent,
+horn,7.2-t26-fail-a.pdf,bad,,fail,09-006
+outloud,7.2-t26-fail-a.pdf,bad,,advice,LNK-004
+page,7.2-t26-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:26
+pdfa11y,7.2-t26-fail-a.pdf,bad,,fail,UA-27-002
+uacheck,7.2-t26-fail-a.pdf,bad,,fail,toci-element-placement
+verapdf,7.2-t26-fail-a.pdf,bad,,fail,7.2-26
+horn,7.2-t26-pass-a.pdf,good,,silent,
+outloud,7.2-t26-pass-a.pdf,good,,advice,LNK-004
+page,7.2-t26-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t26-pass-a.pdf,good,,silent,
+uacheck,7.2-t26-pass-a.pdf,good,,silent,
+verapdf,7.2-t26-pass-a.pdf,good,,silent,
+horn,7.2-t27-fail-a.pdf,bad,,fail,09-006
+outloud,7.2-t27-fail-a.pdf,bad,,advice,LNK-004 TAG-020
+page,7.2-t27-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:28
+pdfa11y,7.2-t27-fail-a.pdf,bad,,fail,UA-27-002
+uacheck,7.2-t27-fail-a.pdf,bad,,fail,caption-element-placement toci-element-placement
+verapdf,7.2-t27-fail-a.pdf,bad,,fail,7.2-28
+horn,7.2-t27-fail-b.pdf,bad,,fail,09-006
+outloud,7.2-t27-fail-b.pdf,bad,,advice,LNK-004 TAG-020
+page,7.2-t27-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.2:28
+pdfa11y,7.2-t27-fail-b.pdf,bad,,fail,UA-27-002
+uacheck,7.2-t27-fail-b.pdf,bad,,fail,caption-element-placement
+verapdf,7.2-t27-fail-b.pdf,bad,,fail,7.2-28
+horn,7.2-t27-fail-c.pdf,bad,,fail,09-006
+outloud,7.2-t27-fail-c.pdf,bad,,advice,LNK-004
+page,7.2-t27-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.2:27
+pdfa11y,7.2-t27-fail-c.pdf,bad,,fail,UA-27-002
+uacheck,7.2-t27-fail-c.pdf,bad,,fail,toc-element-placement
+verapdf,7.2-t27-fail-c.pdf,bad,,fail,7.2-27
+horn,7.2-t27-pass-a.pdf,good,,silent,
+outloud,7.2-t27-pass-a.pdf,good,,advice,LNK-004
+page,7.2-t27-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t27-pass-a.pdf,good,,silent,
+uacheck,7.2-t27-pass-a.pdf,good,,silent,
+verapdf,7.2-t27-pass-a.pdf,good,,silent,
+horn,7.2-t29-fail-a.pdf,bad,,fail,11-001
+outloud,7.2-t29-fail-a.pdf,bad,,advice,DOC-014
+page,7.2-t29-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-a.pdf,bad,,fail,UA-11-003
+uacheck,7.2-t29-fail-a.pdf,bad,,fail,document-language-well-formed
+verapdf,7.2-t29-fail-a.pdf,bad,,fail,7.2-29
+horn,7.2-t29-fail-b.pdf,bad,,fail,11-001
+outloud,7.2-t29-fail-b.pdf,bad,,advice,DOC-014
+page,7.2-t29-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-b.pdf,bad,,fail,UA-11-003
+uacheck,7.2-t29-fail-b.pdf,bad,,fail,document-language-well-formed
+verapdf,7.2-t29-fail-b.pdf,bad,,fail,7.2-29
+horn,7.2-t29-fail-c.pdf,bad,,fail,11-001
+outloud,7.2-t29-fail-c.pdf,bad,,advice,DOC-014
+page,7.2-t29-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-c.pdf,bad,,fail,UA-11-003
+uacheck,7.2-t29-fail-c.pdf,bad,,fail,document-language-well-formed
+verapdf,7.2-t29-fail-c.pdf,bad,,fail,7.2-29
+horn,7.2-t29-fail-d.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-d.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-d.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-d.pdf,bad,,fail,UA-11-003 UA-11-006
+uacheck,7.2-t29-fail-d.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-d.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-e.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-e.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-e.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-e.pdf,bad,,fail,UA-11-003 UA-11-006
+uacheck,7.2-t29-fail-e.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-e.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-f.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-f.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-f.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-f.pdf,bad,,fail,UA-11-003 UA-11-006
+uacheck,7.2-t29-fail-f.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-f.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-g.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-g.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-g.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-g.pdf,bad,,fail,UA-11-002 UA-11-006
+uacheck,7.2-t29-fail-g.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-g.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-h.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-h.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-h.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-h.pdf,bad,,fail,UA-11-002 UA-11-006
+uacheck,7.2-t29-fail-h.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-h.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-i.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-i.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-i.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-i.pdf,bad,,fail,UA-11-002 UA-11-006
+uacheck,7.2-t29-fail-i.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-i.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-j.pdf,bad,,fail,11-001
+outloud,7.2-t29-fail-j.pdf,bad,,advice,DOC-014
+page,7.2-t29-fail-j.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-j.pdf,bad,,fail,UA-11-003
+uacheck,7.2-t29-fail-j.pdf,bad,,fail,document-language-well-formed
+verapdf,7.2-t29-fail-j.pdf,bad,,fail,7.2-29
+horn,7.2-t29-fail-k.pdf,bad,,fail,11-001
+outloud,7.2-t29-fail-k.pdf,bad,,advice,DOC-014
+page,7.2-t29-fail-k.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-k.pdf,bad,,fail,UA-11-003
+uacheck,7.2-t29-fail-k.pdf,bad,,fail,document-language-well-formed
+verapdf,7.2-t29-fail-k.pdf,bad,,fail,7.2-29
+horn,7.2-t29-fail-l.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-l.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-l.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-l.pdf,bad,,fail,UA-11-003 UA-11-006
+uacheck,7.2-t29-fail-l.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-l.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-m.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-m.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-m.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-m.pdf,bad,,fail,UA-11-003 UA-11-006
+uacheck,7.2-t29-fail-m.pdf,bad,,fail,document-language-well-formed outline-text-declares-language
+verapdf,7.2-t29-fail-m.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-n.pdf,bad,,fail,11-001 11-003 11-006
+outloud,7.2-t29-fail-n.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-n.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-n.pdf,bad,,fail,UA-11-003 UA-11-006 UA-11-007
+uacheck,7.2-t29-fail-n.pdf,bad,,fail,metadata-text-declares-language outline-text-declares-language
+verapdf,7.2-t29-fail-n.pdf,bad,,fail,7.2-29
+horn,7.2-t29-fail-o.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-o.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-o.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-o.pdf,bad,,fail,UA-11-002 UA-11-003 UA-11-006
+uacheck,7.2-t29-fail-o.pdf,bad,,fail,outline-text-declares-language text-runs-declare-their-language
+verapdf,7.2-t29-fail-o.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-fail-p.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t29-fail-p.pdf,bad,,fail,DOC-013
+page,7.2-t29-fail-p.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:29
+pdfa11y,7.2-t29-fail-p.pdf,bad,,fail,UA-11-002 UA-11-006
+uacheck,7.2-t29-fail-p.pdf,bad,,fail,outline-text-declares-language text-runs-declare-their-language
+verapdf,7.2-t29-fail-p.pdf,bad,,fail,7.2-2 7.2-29
+horn,7.2-t29-pass-a.pdf,good,,silent,
+outloud,7.2-t29-pass-a.pdf,good,,advice,DOC-014
+page,7.2-t29-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-a.pdf,good,,silent,
+uacheck,7.2-t29-pass-a.pdf,good,,advice,document-language-names-known-language headings-present
+verapdf,7.2-t29-pass-a.pdf,good,,silent,
+horn,7.2-t29-pass-b.pdf,good,,silent,
+outloud,7.2-t29-pass-b.pdf,good,,advice,DOC-014
+page,7.2-t29-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-b.pdf,good,,silent,
+uacheck,7.2-t29-pass-b.pdf,good,,advice,document-language-names-known-language headings-present
+verapdf,7.2-t29-pass-b.pdf,good,,silent,
+horn,7.2-t29-pass-c.pdf,good,,silent,
+outloud,7.2-t29-pass-c.pdf,good,,advice,DOC-014
+page,7.2-t29-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-c.pdf,good,,silent,
+uacheck,7.2-t29-pass-c.pdf,good,,advice,document-language-names-known-language headings-present
+verapdf,7.2-t29-pass-c.pdf,good,,silent,
+horn,7.2-t29-pass-d.pdf,good,,silent,
+outloud,7.2-t29-pass-d.pdf,good,,advice,DOC-014
+page,7.2-t29-pass-d.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-d.pdf,good,,silent,
+uacheck,7.2-t29-pass-d.pdf,good,,advice,document-language-names-known-language headings-present
+verapdf,7.2-t29-pass-d.pdf,good,,silent,
+horn,7.2-t29-pass-e.pdf,good,,silent,
+outloud,7.2-t29-pass-e.pdf,good,,advice,DOC-014
+page,7.2-t29-pass-e.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-e.pdf,good,,silent,
+uacheck,7.2-t29-pass-e.pdf,good,,advice,document-language-names-known-language headings-present
+verapdf,7.2-t29-pass-e.pdf,good,,silent,
+horn,7.2-t29-pass-f.pdf,good,,silent,
+outloud,7.2-t29-pass-f.pdf,good,,advice,DOC-014
+page,7.2-t29-pass-f.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-f.pdf,good,,silent,
+uacheck,7.2-t29-pass-f.pdf,good,,advice,document-language-names-known-language headings-present
+verapdf,7.2-t29-pass-f.pdf,good,,silent,
+horn,7.2-t29-pass-g.pdf,good,,silent,
+outloud,7.2-t29-pass-g.pdf,good,,silent,
+page,7.2-t29-pass-g.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-g.pdf,good,,silent,
+uacheck,7.2-t29-pass-g.pdf,good,,advice,headings-present
+verapdf,7.2-t29-pass-g.pdf,good,,silent,
+horn,7.2-t29-pass-h.pdf,good,,silent,
+outloud,7.2-t29-pass-h.pdf,good,,silent,
+page,7.2-t29-pass-h.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-h.pdf,good,,silent,
+uacheck,7.2-t29-pass-h.pdf,good,,advice,headings-present
+verapdf,7.2-t29-pass-h.pdf,good,,silent,
+horn,7.2-t29-pass-i.pdf,good,,silent,
+outloud,7.2-t29-pass-i.pdf,good,,silent,
+page,7.2-t29-pass-i.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-i.pdf,good,,silent,
+uacheck,7.2-t29-pass-i.pdf,good,,advice,headings-present
+verapdf,7.2-t29-pass-i.pdf,good,,silent,
+horn,7.2-t29-pass-j.pdf,good,,silent,
+outloud,7.2-t29-pass-j.pdf,good,,silent,
+page,7.2-t29-pass-j.pdf,good,,silent,
+pdfa11y,7.2-t29-pass-j.pdf,good,,silent,
+uacheck,7.2-t29-pass-j.pdf,good,,advice,headings-present
+verapdf,7.2-t29-pass-j.pdf,good,,silent,
+horn,7.2-t30-fail-a.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t30-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t30-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:30 ISO 14289-1:2014:7.2:34
+pdfa11y,7.2-t30-fail-a.pdf,bad,,fail,UA-11-002 UA-11-006 UA-11-007 UA-11-008
+uacheck,7.2-t30-fail-a.pdf,bad,,fail,actualtext-declares-language outline-text-declares-language
+verapdf,7.2-t30-fail-a.pdf,bad,,fail,7.2-2 7.2-30 7.2-34
+horn,7.2-t30-pass-a.pdf,good,,silent,
+outloud,7.2-t30-pass-a.pdf,good,,fail,DOC-013
+page,7.2-t30-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t30-pass-a.pdf,good,,fail,UA-11-002 UA-11-007
+uacheck,7.2-t30-pass-a.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t30-pass-a.pdf,good,,silent,
+horn,7.2-t30-pass-b.pdf,good,,silent,
+outloud,7.2-t30-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t30-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t30-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t30-pass-b.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t30-pass-b.pdf,good,,silent,
+horn,7.2-t31-fail-a.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t31-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t31-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:31 ISO 14289-1:2014:7.2:34
+pdfa11y,7.2-t31-fail-a.pdf,bad,,fail,UA-11-002 UA-11-006 UA-11-007 UA-11-008
+uacheck,7.2-t31-fail-a.pdf,bad,,fail,alternative-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,7.2-t31-fail-a.pdf,bad,,fail,7.2-2 7.2-31 7.2-34
+horn,7.2-t31-pass-a.pdf,good,,silent,
+outloud,7.2-t31-pass-a.pdf,good,,fail,DOC-013
+page,7.2-t31-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t31-pass-a.pdf,good,,fail,UA-11-002 UA-11-007
+uacheck,7.2-t31-pass-a.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t31-pass-a.pdf,good,,silent,
+horn,7.2-t31-pass-b.pdf,good,,silent,
+outloud,7.2-t31-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t31-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t31-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t31-pass-b.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t31-pass-b.pdf,good,,silent,
+horn,7.2-t32-fail-a.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t32-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t32-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:32 ISO 14289-1:2014:7.2:34
+pdfa11y,7.2-t32-fail-a.pdf,bad,,fail,UA-11-002 UA-11-006 UA-11-007 UA-11-008
+uacheck,7.2-t32-fail-a.pdf,bad,,fail,expansion-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,7.2-t32-fail-a.pdf,bad,,fail,7.2-2 7.2-32 7.2-34
+horn,7.2-t32-pass-a.pdf,good,,silent,
+outloud,7.2-t32-pass-a.pdf,good,,fail,DOC-013
+page,7.2-t32-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t32-pass-a.pdf,good,,fail,UA-11-002 UA-11-007
+uacheck,7.2-t32-pass-a.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t32-pass-a.pdf,good,,silent,
+horn,7.2-t32-pass-b.pdf,good,,silent,
+outloud,7.2-t32-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t32-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t32-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t32-pass-b.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t32-pass-b.pdf,good,,silent,
+horn,7.2-t33-fail-a.pdf,bad,,fail,11-003 11-006
+outloud,7.2-t33-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t33-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:33
+pdfa11y,7.2-t33-fail-a.pdf,bad,,fail,UA-11-006 UA-11-007
+uacheck,7.2-t33-fail-a.pdf,bad,,fail,metadata-text-declares-language outline-text-declares-language
+verapdf,7.2-t33-fail-a.pdf,bad,,fail,7.2-2 7.2-33
+horn,7.2-t33-pass-a.pdf,good,,silent,
+outloud,7.2-t33-pass-a.pdf,good,,silent,
+page,7.2-t33-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t33-pass-a.pdf,good,,silent,
+uacheck,7.2-t33-pass-a.pdf,good,,advice,headings-present
+verapdf,7.2-t33-pass-a.pdf,good,,silent,
+horn,7.2-t33-pass-b.pdf,good,,silent,
+outloud,7.2-t33-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t33-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t33-pass-b.pdf,good,,advice,UA-11-001 UA-16-003
+uacheck,7.2-t33-pass-b.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t33-pass-b.pdf,good,,silent,
+horn,7.2-t34-fail-a.pdf,bad,,fail,11-001 11-003
+outloud,7.2-t34-fail-a.pdf,bad,,fail,DOC-013
+page,7.2-t34-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:34
+pdfa11y,7.2-t34-fail-a.pdf,bad,,fail,UA-11-002 UA-11-006 UA-11-007
+uacheck,7.2-t34-fail-a.pdf,bad,,fail,outline-text-declares-language text-runs-declare-their-language
+verapdf,7.2-t34-fail-a.pdf,bad,,fail,7.2-2 7.2-34
+horn,7.2-t34-pass-a.pdf,good,,silent,
+outloud,7.2-t34-pass-a.pdf,good,,silent,
+page,7.2-t34-pass-a.pdf,good,,silent,
+pdfa11y,7.2-t34-pass-a.pdf,good,,silent,
+uacheck,7.2-t34-pass-a.pdf,good,,silent,
+verapdf,7.2-t34-pass-a.pdf,good,,silent,
+horn,7.2-t34-pass-b.pdf,good,,silent,
+outloud,7.2-t34-pass-b.pdf,good,,fail,DOC-013
+page,7.2-t34-pass-b.pdf,good,,silent,
+pdfa11y,7.2-t34-pass-b.pdf,good,,fail,UA-11-007
+uacheck,7.2-t34-pass-b.pdf,good,,advice,list-item-one-body
+verapdf,7.2-t34-pass-b.pdf,good,,silent,
+horn,7.2-t34-pass-c.pdf,good,,silent,
+outloud,7.2-t34-pass-c.pdf,good,,fail,DOC-013
+page,7.2-t34-pass-c.pdf,good,,silent,
+pdfa11y,7.2-t34-pass-c.pdf,good,,fail,UA-11-002 UA-11-007
+uacheck,7.2-t34-pass-c.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t34-pass-c.pdf,good,,silent,
+horn,7.2-t34-pass-d.pdf,good,,silent,
+outloud,7.2-t34-pass-d.pdf,good,,fail,DOC-013
+page,7.2-t34-pass-d.pdf,good,,silent,
+pdfa11y,7.2-t34-pass-d.pdf,good,,fail,UA-11-007
+uacheck,7.2-t34-pass-d.pdf,good,,advice,headings-present list-item-one-body
+verapdf,7.2-t34-pass-d.pdf,good,,silent,
+horn,7.2-t36-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t36-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t36-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:36
+pdfa11y,7.2-t36-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t36-fail-a.pdf,bad,,fail,thead-element-placement
+verapdf,7.2-t36-fail-a.pdf,bad,,fail,7.2-36
+horn,7.2-t37-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t37-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t37-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:37
+pdfa11y,7.2-t37-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t37-fail-a.pdf,bad,,fail,tbody-element-placement
+verapdf,7.2-t37-fail-a.pdf,bad,,fail,7.2-37
+horn,7.2-t38-fail-a.pdf,bad,,fail,09-004
+outloud,7.2-t38-fail-a.pdf,bad,,fail,TBL-005
+page,7.2-t38-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:38
+pdfa11y,7.2-t38-fail-a.pdf,bad,,fail,UA-15-008
+uacheck,7.2-t38-fail-a.pdf,bad,,fail,tfoot-element-placement
+verapdf,7.2-t38-fail-a.pdf,bad,,fail,7.2-38
+horn,7.2-t41-fail-a.pdf,bad,,fail,15-003 15-x03 15-x04
+outloud,7.2-t41-fail-a.pdf,bad,,fail,TBL-002 TBL-004
+page,7.2-t41-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:41 ISO 14289-1:2014:7.2:42
+pdfa11y,7.2-t41-fail-a.pdf,bad,,fail,UA-15-005 UA-15-006
+uacheck,7.2-t41-fail-a.pdf,bad,,fail,table-header-association
+verapdf,7.2-t41-fail-a.pdf,bad,,fail,7.2-42
+horn,7.2-t42-fail-a.pdf,bad,,fail,15-x04
+outloud,7.2-t42-fail-a.pdf,bad,,fail,TBL-004
+page,7.2-t42-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:42
+pdfa11y,7.2-t42-fail-a.pdf,bad,,fail,UA-15-006
+uacheck,7.2-t42-fail-a.pdf,bad,,advice,headings-present table-rows-regular
+verapdf,7.2-t42-fail-a.pdf,bad,,fail,7.2-42
+horn,7.2-t43-fail-a.pdf,bad,,fail,15-x04
+outloud,7.2-t43-fail-a.pdf,bad,,fail,TBL-004
+page,7.2-t43-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.2:43
+pdfa11y,7.2-t43-fail-a.pdf,bad,,fail,UA-15-006
+uacheck,7.2-t43-fail-a.pdf,bad,,advice,headings-present table-rows-regular
+verapdf,7.2-t43-fail-a.pdf,bad,,fail,7.2-43
+horn,7.2-t43-fail-b.pdf,bad,,fail,15-x04
+outloud,7.2-t43-fail-b.pdf,bad,,fail,TBL-004 TBL-010
+page,7.2-t43-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.2:43
+pdfa11y,7.2-t43-fail-b.pdf,bad,,fail,UA-15-006
+uacheck,7.2-t43-fail-b.pdf,bad,,advice,table-rows-regular
+verapdf,7.2-t43-fail-b.pdf,bad,,fail,7.2-43
+horn,7.2-t43-fail-c.pdf,bad,,fail,15-x04
+outloud,7.2-t43-fail-c.pdf,bad,,fail,TBL-004 TBL-010
+page,7.2-t43-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.2:43
+pdfa11y,7.2-t43-fail-c.pdf,bad,,fail,UA-15-006
+uacheck,7.2-t43-fail-c.pdf,bad,,advice,table-rows-regular
+verapdf,7.2-t43-fail-c.pdf,bad,,fail,7.2-43
+horn,7.20-t01-fail-a.pdf,bad,,fail,30-001
+outloud,7.20-t01-fail-a.pdf,bad,,fail,TAG-040
+page,7.20-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.20:1
+pdfa11y,7.20-t01-fail-a.pdf,bad,,fail,UA-30-001
+uacheck,7.20-t01-fail-a.pdf,bad,,fail,no-reference-xobjects
+verapdf,7.20-t01-fail-a.pdf,bad,,fail,7.20-1
+horn,7.20-t01-pass-a.pdf,good,,silent,
+outloud,7.20-t01-pass-a.pdf,good,,silent,
+page,7.20-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.20-t01-pass-a.pdf,good,,silent,
+uacheck,7.20-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.20-t01-pass-a.pdf,good,,silent,
+horn,7.20-t02-fail-a.pdf,bad,,fail,01-x03 30-002
+outloud,7.20-t02-fail-a.pdf,bad,,fail,TAG-022
+page,7.20-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.20:2
+pdfa11y,7.20-t02-fail-a.pdf,bad,,fail,UA-02-003 UA-14-001 UA-30-002
+uacheck,7.20-t02-fail-a.pdf,bad,,fail,no-reused-mcid-form-xobjects
+verapdf,7.20-t02-fail-a.pdf,bad,,fail,7.20-2
+horn,7.20-t02-pass-a.pdf,good,,silent,
+outloud,7.20-t02-pass-a.pdf,good,,silent,
+page,7.20-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.20-t02-pass-a.pdf,good,,fail,UA-02-003 UA-14-001
+uacheck,7.20-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.20-t02-pass-a.pdf,good,,silent,
+horn,7.21.3.1-t01-fail-a.pdf,bad,,fail,31-001
+outloud,7.21.3.1-t01-fail-a.pdf,bad,,silent,
+page,7.21.3.1-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1 ISO 14289-1:2014:7.21.7:2
+pdfa11y,7.21.3.1-t01-fail-a.pdf,bad,,silent,
+uacheck,7.21.3.1-t01-fail-a.pdf,bad,,fail,composite-font-registry-matches
+verapdf,7.21.3.1-t01-fail-a.pdf,bad,,fail,7.21.3.1-1
+horn,7.21.3.1-t01-fail-b.pdf,bad,,fail,31-002
+outloud,7.21.3.1-t01-fail-b.pdf,bad,,silent,
+page,7.21.3.1-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1 ISO 14289-1:2014:7.21.7:2
+pdfa11y,7.21.3.1-t01-fail-b.pdf,bad,,silent,
+uacheck,7.21.3.1-t01-fail-b.pdf,bad,,fail,composite-font-ordering-matches
+verapdf,7.21.3.1-t01-fail-b.pdf,bad,,fail,7.21.3.1-1
+horn,7.21.3.1-t01-fail-c.pdf,bad,,fail,31-003
+outloud,7.21.3.1-t01-fail-c.pdf,bad,,silent,
+page,7.21.3.1-t01-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1
+pdfa11y,7.21.3.1-t01-fail-c.pdf,bad,,silent,
+uacheck,7.21.3.1-t01-fail-c.pdf,bad,,advice,headings-present
+verapdf,7.21.3.1-t01-fail-c.pdf,bad,,fail,7.21.3.1-1
+horn,7.21.3.1-t01-pass-a.pdf,good,,silent,
+outloud,7.21.3.1-t01-pass-a.pdf,good,,silent,
+page,7.21.3.1-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.3.1-t01-pass-a.pdf,good,,silent,
+uacheck,7.21.3.1-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.3.1-t01-pass-a.pdf,good,,silent,
+horn,7.21.3.1-t01-pass-b.pdf,good,,silent,
+outloud,7.21.3.1-t01-pass-b.pdf,good,,silent,
+page,7.21.3.1-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.21.3.1-t01-pass-b.pdf,good,,silent,
+uacheck,7.21.3.1-t01-pass-b.pdf,good,,advice,headings-present
+verapdf,7.21.3.1-t01-pass-b.pdf,good,,silent,
+horn,7.21.3.1-t01-pass-c.pdf,good,,silent,
+outloud,7.21.3.1-t01-pass-c.pdf,good,,silent,
+page,7.21.3.1-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.21.3.1-t01-pass-c.pdf,good,,silent,
+uacheck,7.21.3.1-t01-pass-c.pdf,good,,advice,headings-present
+verapdf,7.21.3.1-t01-pass-c.pdf,good,,silent,
+horn,7.21.3.1-t01-pass-d.pdf,good,,silent,
+outloud,7.21.3.1-t01-pass-d.pdf,good,,silent,
+page,7.21.3.1-t01-pass-d.pdf,good,,silent,
+pdfa11y,7.21.3.1-t01-pass-d.pdf,good,,silent,
+uacheck,7.21.3.1-t01-pass-d.pdf,good,,fail,composite-font-supplement-not-lower
+verapdf,7.21.3.1-t01-pass-d.pdf,good,,silent,
+horn,7.21.3.2-t01-fail-a.pdf,bad,,fail,31-004
+outloud,7.21.3.2-t01-fail-a.pdf,bad,,silent,
+page,7.21.3.2-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.2:1
+pdfa11y,7.21.3.2-t01-fail-a.pdf,bad,,fail,UA-31-001
+uacheck,7.21.3.2-t01-fail-a.pdf,bad,,fail,cidtogidmap-entry-present
+verapdf,7.21.3.2-t01-fail-a.pdf,bad,,fail,7.21.3.2-1
+horn,7.21.3.2-t01-fail-b.pdf,bad,,fail,31-005
+outloud,7.21.3.2-t01-fail-b.pdf,bad,,fail,TXT-007
+page,7.21.3.2-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.2:1
+pdfa11y,7.21.3.2-t01-fail-b.pdf,bad,,silent,
+uacheck,7.21.3.2-t01-fail-b.pdf,bad,,fail,cidtogidmap-entry-present
+verapdf,7.21.3.2-t01-fail-b.pdf,bad,,fail,7.21.3.2-1
+horn,7.21.3.2-t01-fail-c.pdf,bad,,fail,31-004
+outloud,7.21.3.2-t01-fail-c.pdf,bad,,silent,
+page,7.21.3.2-t01-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.2:1
+pdfa11y,7.21.3.2-t01-fail-c.pdf,bad,,silent,
+uacheck,7.21.3.2-t01-fail-c.pdf,bad,,fail,cidtogidmap-entry-present
+verapdf,7.21.3.2-t01-fail-c.pdf,bad,,fail,7.21.3.2-1
+horn,7.21.3.2-t01-pass-a.pdf,good,,silent,
+outloud,7.21.3.2-t01-pass-a.pdf,good,,silent,
+page,7.21.3.2-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.3.2-t01-pass-a.pdf,good,,silent,
+uacheck,7.21.3.2-t01-pass-a.pdf,good,,silent,
+verapdf,7.21.3.2-t01-pass-a.pdf,good,,silent,
+horn,7.21.3.3-t01-fail-a.pdf,bad,,fail,31-006
+outloud,7.21.3.3-t01-fail-a.pdf,bad,,silent,
+page,7.21.3.3-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1 ISO 14289-1:2014:7.21.3.3:1
+pdfa11y,7.21.3.3-t01-fail-a.pdf,bad,,silent,
+uacheck,7.21.3.3-t01-fail-a.pdf,bad,,fail,cmap-predefined-or-embedded
+verapdf,7.21.3.3-t01-fail-a.pdf,bad,,fail,7.21.3.1-1 7.21.3.3-1
+horn,7.21.3.3-t01-pass-a.pdf,good,,silent,
+outloud,7.21.3.3-t01-pass-a.pdf,good,,silent,
+page,7.21.3.3-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.3.3-t01-pass-a.pdf,good,,silent,
+uacheck,7.21.3.3-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.3.3-t01-pass-a.pdf,good,,silent,
+horn,7.21.3.3-t02-fail-a.pdf,bad,,fail,31-007
+outloud,7.21.3.3-t02-fail-a.pdf,bad,,silent,
+page,7.21.3.3-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.3:2
+pdfa11y,7.21.3.3-t02-fail-a.pdf,bad,,silent,
+uacheck,7.21.3.3-t02-fail-a.pdf,bad,,fail,cmap-writing-mode-consistent
+verapdf,7.21.3.3-t02-fail-a.pdf,bad,,fail,7.21.3.3-2
+horn,7.21.3.3-t02-fail-b.pdf,bad,,fail,31-007
+outloud,7.21.3.3-t02-fail-b.pdf,bad,,silent,
+page,7.21.3.3-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.3:2
+pdfa11y,7.21.3.3-t02-fail-b.pdf,bad,,silent,
+uacheck,7.21.3.3-t02-fail-b.pdf,bad,,fail,cmap-writing-mode-consistent
+verapdf,7.21.3.3-t02-fail-b.pdf,bad,,fail,7.21.3.3-2
+horn,7.21.3.3-t02-pass-a.pdf,good,,silent,
+outloud,7.21.3.3-t02-pass-a.pdf,good,,silent,
+page,7.21.3.3-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.21.3.3-t02-pass-a.pdf,good,,silent,
+uacheck,7.21.3.3-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.3.3-t02-pass-a.pdf,good,,silent,
+horn,7.21.3.3-t03-fail-a.pdf,bad,,fail,31-008
+outloud,7.21.3.3-t03-fail-a.pdf,bad,,silent,
+page,7.21.3.3-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.3:1 ISO 14289-1:2014:7.21.3.3:3
+pdfa11y,7.21.3.3-t03-fail-a.pdf,bad,,silent,
+uacheck,7.21.3.3-t03-fail-a.pdf,bad,,fail,cmap-predefined-or-embedded cmap-references-only-predefined-cmaps
+verapdf,7.21.3.3-t03-fail-a.pdf,bad,,fail,7.21.3.3-1 7.21.3.3-3
+horn,7.21.3.3-t03-pass-a.pdf,good,,silent,
+outloud,7.21.3.3-t03-pass-a.pdf,good,,silent,
+page,7.21.3.3-t03-pass-a.pdf,good,,silent,
+pdfa11y,7.21.3.3-t03-pass-a.pdf,good,,silent,
+uacheck,7.21.3.3-t03-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.3.3-t03-pass-a.pdf,good,,silent,
+horn,7.21.4.1-t01-fail-a.pdf,bad,,fail,31-009
+outloud,7.21.4.1-t01-fail-a.pdf,bad,,fail,TXT-001
+page,7.21.4.1-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:1
+pdfa11y,7.21.4.1-t01-fail-a.pdf,bad,,fail,UA-10-001
+uacheck,7.21.4.1-t01-fail-a.pdf,bad,,fail,fonts-embedded
+verapdf,7.21.4.1-t01-fail-a.pdf,bad,,fail,7.21.4.1-1
+horn,7.21.4.1-t01-pass-a.pdf,good,,silent,
+outloud,7.21.4.1-t01-pass-a.pdf,good,,silent,
+page,7.21.4.1-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.4.1-t01-pass-a.pdf,good,,silent,
+uacheck,7.21.4.1-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.4.1-t01-pass-a.pdf,good,,silent,
+horn,7.21.4.2-t01-fail-a.pdf,bad,,fail,31-012
+outloud,7.21.4.2-t01-fail-a.pdf,bad,,silent,
+page,7.21.4.2-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.2:1
+pdfa11y,7.21.4.2-t01-fail-a.pdf,bad,,silent,
+uacheck,7.21.4.2-t01-fail-a.pdf,bad,,fail,font-subset-charset-matches
+verapdf,7.21.4.2-t01-fail-a.pdf,bad,,fail,7.21.4.2-1
+horn,7.21.4.2-t01-fail-b.pdf,bad,,fail,31-013
+outloud,7.21.4.2-t01-fail-b.pdf,bad,,silent,
+page,7.21.4.2-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.2:1
+pdfa11y,7.21.4.2-t01-fail-b.pdf,bad,,silent,
+uacheck,7.21.4.2-t01-fail-b.pdf,bad,,fail,font-subset-charset-matches
+verapdf,7.21.4.2-t01-fail-b.pdf,bad,,fail,7.21.4.2-1
+horn,7.21.4.2-t01-pass-a.pdf,good,,silent,
+outloud,7.21.4.2-t01-pass-a.pdf,good,,silent,
+page,7.21.4.2-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.4.2-t01-pass-a.pdf,good,,silent,
+uacheck,7.21.4.2-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.4.2-t01-pass-a.pdf,good,,silent,
+horn,7.21.4.2-t02-fail-a.pdf,bad,,fail,31-014
+outloud,7.21.4.2-t02-fail-a.pdf,bad,,silent,
+page,7.21.4.2-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.2:2
+pdfa11y,7.21.4.2-t02-fail-a.pdf,bad,,silent,
+uacheck,7.21.4.2-t02-fail-a.pdf,bad,,fail,font-subset-cidset-matches
+verapdf,7.21.4.2-t02-fail-a.pdf,bad,,fail,7.21.4.2-2
+horn,7.21.4.2-t02-pass-a.pdf,good,,silent,
+outloud,7.21.4.2-t02-pass-a.pdf,good,,silent,
+page,7.21.4.2-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.21.4.2-t02-pass-a.pdf,good,,silent,
+uacheck,7.21.4.2-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.4.2-t02-pass-a.pdf,good,,silent,
+horn,7.21.5-t01-fail-a.pdf,bad,,fail,31-016
+outloud,7.21.5-t01-fail-a.pdf,bad,,silent,
+page,7.21.5-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.5:1
+pdfa11y,7.21.5-t01-fail-a.pdf,bad,,silent,
+uacheck,7.21.5-t01-fail-a.pdf,bad,,fail,font-glyph-widths-match
+verapdf,7.21.5-t01-fail-a.pdf,bad,,fail,7.21.5-1
+horn,7.21.5-t01-pass-a.pdf,good,,silent,
+outloud,7.21.5-t01-pass-a.pdf,good,,silent,
+page,7.21.5-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.5-t01-pass-a.pdf,good,,silent,
+uacheck,7.21.5-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.5-t01-pass-a.pdf,good,,silent,
+horn,7.21.6-t02-fail-a.pdf,bad,,fail,31-021
+outloud,7.21.6-t02-fail-a.pdf,bad,,silent,
+page,7.21.6-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,7.21.6-t02-fail-a.pdf,bad,,silent,
+uacheck,7.21.6-t02-fail-a.pdf,bad,,fail,non-symbolic-truetype-font-declares-encoding
+verapdf,7.21.6-t02-fail-a.pdf,bad,,fail,7.21.6-2
+horn,7.21.6-t02-fail-b.pdf,bad,,fail,31-020
+outloud,7.21.6-t02-fail-b.pdf,bad,,silent,
+page,7.21.6-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,7.21.6-t02-fail-b.pdf,bad,,silent,
+uacheck,7.21.6-t02-fail-b.pdf,bad,,fail,non-symbolic-truetype-font-declares-encoding
+verapdf,7.21.6-t02-fail-b.pdf,bad,,fail,7.21.6-2
+horn,7.21.6-t02-fail-c.pdf,bad,,fail,31-019
+outloud,7.21.6-t02-fail-c.pdf,bad,,silent,
+page,7.21.6-t02-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,7.21.6-t02-fail-c.pdf,bad,,silent,
+uacheck,7.21.6-t02-fail-c.pdf,bad,,fail,non-symbolic-truetype-font-declares-encoding
+verapdf,7.21.6-t02-fail-c.pdf,bad,,fail,7.21.6-2
+horn,7.21.6-t02-fail-d.pdf,bad,,fail,31-022
+outloud,7.21.6-t02-fail-d.pdf,bad,,silent,
+page,7.21.6-t02-fail-d.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,7.21.6-t02-fail-d.pdf,bad,,silent,
+uacheck,7.21.6-t02-fail-d.pdf,bad,,fail,non-symbolic-truetype-names-standard
+verapdf,7.21.6-t02-fail-d.pdf,bad,,fail,7.21.6-2
+horn,7.21.6-t02-pass-a.pdf,good,,silent,
+outloud,7.21.6-t02-pass-a.pdf,good,,silent,
+page,7.21.6-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.21.6-t02-pass-a.pdf,good,,silent,
+uacheck,7.21.6-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.6-t02-pass-a.pdf,good,,silent,
+horn,7.21.6-t02-pass-b.pdf,good,,silent,
+outloud,7.21.6-t02-pass-b.pdf,good,,silent,
+page,7.21.6-t02-pass-b.pdf,good,,silent,
+pdfa11y,7.21.6-t02-pass-b.pdf,good,,silent,
+uacheck,7.21.6-t02-pass-b.pdf,good,,advice,headings-present
+verapdf,7.21.6-t02-pass-b.pdf,good,,silent,
+horn,7.21.6-t02-pass-c.pdf,good,,silent,
+outloud,7.21.6-t02-pass-c.pdf,good,,silent,
+page,7.21.6-t02-pass-c.pdf,good,,silent,
+pdfa11y,7.21.6-t02-pass-c.pdf,good,,silent,
+uacheck,7.21.6-t02-pass-c.pdf,good,,advice,headings-present
+verapdf,7.21.6-t02-pass-c.pdf,good,,silent,
+horn,7.21.6-t02-pass-d.pdf,good,,silent,
+outloud,7.21.6-t02-pass-d.pdf,good,,silent,
+page,7.21.6-t02-pass-d.pdf,good,,silent,
+pdfa11y,7.21.6-t02-pass-d.pdf,good,,silent,
+uacheck,7.21.6-t02-pass-d.pdf,good,,advice,headings-present
+verapdf,7.21.6-t02-pass-d.pdf,good,,silent,
+horn,7.21.6-t03-fail-a.pdf,bad,,fail,31-021 31-024
+outloud,7.21.6-t03-fail-a.pdf,bad,,silent,
+page,7.21.6-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:3
+pdfa11y,7.21.6-t03-fail-a.pdf,bad,,silent,
+uacheck,7.21.6-t03-fail-a.pdf,bad,,fail,symbolic-truetype-font-declares-no-encoding
+verapdf,7.21.6-t03-fail-a.pdf,bad,,fail,7.21.6-3
+horn,7.21.6-t03-pass-a.pdf,good,,silent,
+outloud,7.21.6-t03-pass-a.pdf,good,,silent,
+page,7.21.6-t03-pass-a.pdf,good,,silent,
+pdfa11y,7.21.6-t03-pass-a.pdf,good,,silent,
+uacheck,7.21.6-t03-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.6-t03-pass-a.pdf,good,,silent,
+horn,7.21.7-t01-fail-a.pdf,bad,,fail,31-027
+outloud,7.21.7-t01-fail-a.pdf,bad,,fail,TXT-002
+page,7.21.7-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,7.21.7-t01-fail-a.pdf,bad,,fail,UA-10-001
+uacheck,7.21.7-t01-fail-a.pdf,bad,,fail,text-maps-to-unicode
+verapdf,7.21.7-t01-fail-a.pdf,bad,,fail,7.21.7-1
+horn,7.21.7-t01-pass-a.pdf,good,,silent,
+outloud,7.21.7-t01-pass-a.pdf,good,,fail,TXT-003
+page,7.21.7-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.21.7-t01-pass-a.pdf,good,,fail,UA-10-001
+uacheck,7.21.7-t01-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.7-t01-pass-a.pdf,good,,silent,
+horn,7.21.7-t01-pass-b.pdf,good,,silent,
+outloud,7.21.7-t01-pass-b.pdf,good,,silent,
+page,7.21.7-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.21.7-t01-pass-b.pdf,good,,silent,
+uacheck,7.21.7-t01-pass-b.pdf,good,,advice,headings-present
+verapdf,7.21.7-t01-pass-b.pdf,good,,silent,
+horn,7.21.7-t01-pass-c.pdf,good,,silent,
+outloud,7.21.7-t01-pass-c.pdf,good,,silent,
+page,7.21.7-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.21.7-t01-pass-c.pdf,good,,silent,
+uacheck,7.21.7-t01-pass-c.pdf,good,,advice,headings-present
+verapdf,7.21.7-t01-pass-c.pdf,good,,silent,
+horn,7.21.7-t02-fail-a.pdf,bad,,fail,31-028
+outloud,7.21.7-t02-fail-a.pdf,bad,,fail,TXT-006
+page,7.21.7-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,7.21.7-t02-fail-a.pdf,bad,,fail,UA-10-003
+uacheck,7.21.7-t02-fail-a.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,7.21.7-t02-fail-a.pdf,bad,,fail,7.21.7-2
+horn,7.21.7-t02-fail-b.pdf,bad,,fail,31-029
+outloud,7.21.7-t02-fail-b.pdf,bad,,fail,TXT-006
+page,7.21.7-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,7.21.7-t02-fail-b.pdf,bad,,fail,UA-10-003
+uacheck,7.21.7-t02-fail-b.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,7.21.7-t02-fail-b.pdf,bad,,fail,7.21.7-2
+horn,7.21.7-t02-fail-c.pdf,bad,,fail,31-029
+outloud,7.21.7-t02-fail-c.pdf,bad,,fail,TXT-006
+page,7.21.7-t02-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,7.21.7-t02-fail-c.pdf,bad,,fail,UA-10-003
+uacheck,7.21.7-t02-fail-c.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,7.21.7-t02-fail-c.pdf,bad,,fail,7.21.7-2
+horn,7.21.7-t02-pass-a.pdf,good,,silent,
+outloud,7.21.7-t02-pass-a.pdf,good,,silent,
+page,7.21.7-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.21.7-t02-pass-a.pdf,good,,silent,
+uacheck,7.21.7-t02-pass-a.pdf,good,,advice,headings-present
+verapdf,7.21.7-t02-pass-a.pdf,good,,silent,
+horn,7.21.8-t01-fail-a.pdf,bad,,fail,31-030
+outloud,7.21.8-t01-fail-a.pdf,bad,,fail,TXT-003 TXT-005
+page,7.21.8-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.21.8:1
+pdfa11y,7.21.8-t01-fail-a.pdf,bad,,fail,UA-10-002 UA-10-004
+uacheck,7.21.8-t01-fail-a.pdf,bad,,fail,no-notdef-glyph-referenced
+verapdf,7.21.8-t01-fail-a.pdf,bad,,fail,7.21.8-1
+horn,7.3-t01-fail-a.pdf,bad,,fail,13-004
+outloud,7.3-t01-fail-a.pdf,bad,,fail,FIG-001
+page,7.3-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,7.3-t01-fail-a.pdf,bad,,fail,UA-13-004
+uacheck,7.3-t01-fail-a.pdf,bad,,fail,figure-alternative-text
+verapdf,7.3-t01-fail-a.pdf,bad,,fail,7.3-1
+horn,7.3-t01-fail-b.pdf,bad,,fail,13-004
+outloud,7.3-t01-fail-b.pdf,bad,,fail,FIG-002
+page,7.3-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,7.3-t01-fail-b.pdf,bad,,fail,UA-13-004
+uacheck,7.3-t01-fail-b.pdf,bad,,fail,figure-alternative-text
+verapdf,7.3-t01-fail-b.pdf,bad,,fail,7.3-1
+horn,7.3-t01-pass-a.pdf,good,,silent,
+outloud,7.3-t01-pass-a.pdf,good,,silent,
+page,7.3-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.3-t01-pass-a.pdf,good,,silent,
+uacheck,7.3-t01-pass-a.pdf,good,,silent,
+verapdf,7.3-t01-pass-a.pdf,good,,silent,
+horn,7.3-t01-pass-b.pdf,good,,silent,
+outloud,7.3-t01-pass-b.pdf,good,,silent,
+page,7.3-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.3-t01-pass-b.pdf,good,,silent,
+uacheck,7.3-t01-pass-b.pdf,good,,silent,
+verapdf,7.3-t01-pass-b.pdf,good,,silent,
+horn,7.3-t01-pass-c.pdf,good,,silent,
+outloud,7.3-t01-pass-c.pdf,good,,silent,
+page,7.3-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.3-t01-pass-c.pdf,good,,silent,
+uacheck,7.3-t01-pass-c.pdf,good,,fail,figure-alternative-text
+verapdf,7.3-t01-pass-c.pdf,good,,silent,
+horn,7.4.2-t01-fail-a.pdf,bad,,advice,14-002
+outloud,7.4.2-t01-fail-a.pdf,bad,,fail,HDG-002
+page,7.4.2-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,7.4.2-t01-fail-a.pdf,bad,,fail,UA-14-003
+uacheck,7.4.2-t01-fail-a.pdf,bad,,fail,first-numbered-heading-h1
+verapdf,7.4.2-t01-fail-a.pdf,bad,,fail,7.4.2-1
+horn,7.4.2-t01-fail-b.pdf,bad,,fail,14-003
+outloud,7.4.2-t01-fail-b.pdf,bad,,fail,HDG-001
+page,7.4.2-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,7.4.2-t01-fail-b.pdf,bad,,fail,UA-14-003
+uacheck,7.4.2-t01-fail-b.pdf,bad,,fail,numbered-headings-do-not-skip-level
+verapdf,7.4.2-t01-fail-b.pdf,bad,,fail,7.4.2-1
+horn,7.4.2-t01-pass-a.pdf,good,,silent,
+outloud,7.4.2-t01-pass-a.pdf,good,,silent,
+page,7.4.2-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.4.2-t01-pass-a.pdf,good,,silent,
+uacheck,7.4.2-t01-pass-a.pdf,good,,silent,
+verapdf,7.4.2-t01-pass-a.pdf,good,,silent,
+horn,7.4.2-t01-pass-b.pdf,good,,silent,
+outloud,7.4.2-t01-pass-b.pdf,good,,silent,
+page,7.4.2-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.4.2-t01-pass-b.pdf,good,,silent,
+uacheck,7.4.2-t01-pass-b.pdf,good,,silent,
+verapdf,7.4.2-t01-pass-b.pdf,good,,silent,
+horn,7.4.2-t01-pass-c.pdf,good,,silent,
+outloud,7.4.2-t01-pass-c.pdf,good,,silent,
+page,7.4.2-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.4.2-t01-pass-c.pdf,good,,silent,
+uacheck,7.4.2-t01-pass-c.pdf,good,,silent,
+verapdf,7.4.2-t01-pass-c.pdf,good,,silent,
+horn,7.4.2-t01-pass-d.pdf,good,,silent,
+outloud,7.4.2-t01-pass-d.pdf,good,,advice,HDG-010
+page,7.4.2-t01-pass-d.pdf,good,,silent,
+pdfa11y,7.4.2-t01-pass-d.pdf,good,,silent,
+uacheck,7.4.2-t01-pass-d.pdf,good,,silent,
+verapdf,7.4.2-t01-pass-d.pdf,good,,silent,
+horn,7.4.4-t01-fail-a.pdf,bad,,fail,14-006
+outloud,7.4.4-t01-fail-a.pdf,bad,,fail,HDG-005
+page,7.4.4-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.4.4:1
+pdfa11y,7.4.4-t01-fail-a.pdf,bad,,fail,UA-14-008
+uacheck,7.4.4-t01-fail-a.pdf,bad,,fail,one-generic-heading-per-parent
+verapdf,7.4.4-t01-fail-a.pdf,bad,,fail,7.4.4-1
+horn,7.4.4-t01-pass-a.pdf,good,,silent,
+outloud,7.4.4-t01-pass-a.pdf,good,,silent,
+page,7.4.4-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.4.4-t01-pass-a.pdf,good,,silent,
+uacheck,7.4.4-t01-pass-a.pdf,good,,silent,
+verapdf,7.4.4-t01-pass-a.pdf,good,,silent,
+horn,7.4.4-t02-fail-a.pdf,bad,,fail,14-007
+outloud,7.4.4-t02-fail-a.pdf,bad,,fail,HDG-003
+page,7.4.4-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.4.4:2 ISO 14289-1:2014:7.4.4:3
+pdfa11y,7.4.4-t02-fail-a.pdf,bad,,fail,UA-14-006
+uacheck,7.4.4-t02-fail-a.pdf,bad,,fail,one-heading-style-per-document
+verapdf,7.4.4-t02-fail-a.pdf,bad,,fail,7.4.4-2 7.4.4-3
+horn,7.4.4-t02-fail-b.pdf,bad,,fail,14-007
+outloud,7.4.4-t02-fail-b.pdf,bad,,fail,HDG-003
+page,7.4.4-t02-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.4.4:2 ISO 14289-1:2014:7.4.4:3
+pdfa11y,7.4.4-t02-fail-b.pdf,bad,,fail,UA-14-006
+uacheck,7.4.4-t02-fail-b.pdf,bad,,fail,one-heading-style-per-document
+verapdf,7.4.4-t02-fail-b.pdf,bad,,fail,7.4.4-2 7.4.4-3
+horn,7.4.4-t02-pass-a.pdf,good,,silent,
+outloud,7.4.4-t02-pass-a.pdf,good,,silent,
+page,7.4.4-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.4.4-t02-pass-a.pdf,good,,silent,
+uacheck,7.4.4-t02-pass-a.pdf,good,,silent,
+verapdf,7.4.4-t02-pass-a.pdf,good,,silent,
+horn,7.4.4-t02-pass-b.pdf,good,,silent,
+outloud,7.4.4-t02-pass-b.pdf,good,,silent,
+page,7.4.4-t02-pass-b.pdf,good,,silent,
+pdfa11y,7.4.4-t02-pass-b.pdf,good,,silent,
+uacheck,7.4.4-t02-pass-b.pdf,good,,silent,
+verapdf,7.4.4-t02-pass-b.pdf,good,,silent,
+horn,7.4.4-t03-fail-a.pdf,bad,,fail,14-007
+outloud,7.4.4-t03-fail-a.pdf,bad,,fail,HDG-003
+page,7.4.4-t03-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.4.4:2 ISO 14289-1:2014:7.4.4:3
+pdfa11y,7.4.4-t03-fail-a.pdf,bad,,fail,UA-14-006
+uacheck,7.4.4-t03-fail-a.pdf,bad,,fail,one-heading-style-per-document
+verapdf,7.4.4-t03-fail-a.pdf,bad,,fail,7.4.4-2 7.4.4-3
+horn,7.4.4-t03-fail-b.pdf,bad,,fail,14-007
+outloud,7.4.4-t03-fail-b.pdf,bad,,fail,HDG-003
+page,7.4.4-t03-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.4.4:2 ISO 14289-1:2014:7.4.4:3
+pdfa11y,7.4.4-t03-fail-b.pdf,bad,,fail,UA-14-006
+uacheck,7.4.4-t03-fail-b.pdf,bad,,fail,one-heading-style-per-document
+verapdf,7.4.4-t03-fail-b.pdf,bad,,fail,7.4.4-2 7.4.4-3
+horn,7.5-t01-fail-a.pdf,bad,,fail,15-003
+outloud,7.5-t01-fail-a.pdf,bad,,fail,TBL-002 TBL-010
+page,7.5-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.5:1
+pdfa11y,7.5-t01-fail-a.pdf,bad,,fail,UA-15-005
+uacheck,7.5-t01-fail-a.pdf,bad,,fail,table-header-association
+verapdf,7.5-t01-fail-a.pdf,bad,,fail,7.5-1
+horn,7.5-t01-fail-b.pdf,bad,,fail,15-003
+outloud,7.5-t01-fail-b.pdf,bad,,fail,TBL-002 TBL-010
+page,7.5-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.5:1
+pdfa11y,7.5-t01-fail-b.pdf,bad,,fail,UA-15-005
+uacheck,7.5-t01-fail-b.pdf,bad,,fail,table-header-association
+verapdf,7.5-t01-fail-b.pdf,bad,,fail,7.5-1
+horn,7.5-t01-fail-c.pdf,bad,,silent,
+outloud,7.5-t01-fail-c.pdf,bad,,fail,TBL-002
+page,7.5-t01-fail-c.pdf,bad,,silent,
+pdfa11y,7.5-t01-fail-c.pdf,bad,,fail,UA-15-005
+uacheck,7.5-t01-fail-c.pdf,bad,,fail,table-header-association
+verapdf,7.5-t01-fail-c.pdf,bad,,fail,7.5-1
+horn,7.5-t01-pass-a.pdf,good,,silent,
+outloud,7.5-t01-pass-a.pdf,good,,fail,TBL-010
+page,7.5-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.5-t01-pass-a.pdf,good,,silent,
+uacheck,7.5-t01-pass-a.pdf,good,,silent,
+verapdf,7.5-t01-pass-a.pdf,good,,silent,
+horn,7.5-t01-pass-b.pdf,good,,silent,
+outloud,7.5-t01-pass-b.pdf,good,,fail,TBL-010
+page,7.5-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.5-t01-pass-b.pdf,good,,fail,UA-15-005
+uacheck,7.5-t01-pass-b.pdf,good,,silent,
+verapdf,7.5-t01-pass-b.pdf,good,,silent,
+horn,7.5-t01-pass-c.pdf,good,,silent,
+outloud,7.5-t01-pass-c.pdf,good,,fail,TBL-002 TBL-010
+page,7.5-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.5-t01-pass-c.pdf,good,,fail,UA-15-005
+uacheck,7.5-t01-pass-c.pdf,good,,silent,
+verapdf,7.5-t01-pass-c.pdf,good,,silent,
+horn,7.5-t01-pass-d.pdf,good,,silent,
+outloud,7.5-t01-pass-d.pdf,good,,fail,TBL-010
+page,7.5-t01-pass-d.pdf,good,,silent,
+pdfa11y,7.5-t01-pass-d.pdf,good,,fail,UA-15-005
+uacheck,7.5-t01-pass-d.pdf,good,,silent,
+verapdf,7.5-t01-pass-d.pdf,good,,silent,
+horn,7.5-t01-pass-e.pdf,good,,silent,
+outloud,7.5-t01-pass-e.pdf,good,,fail,TBL-002 TBL-010
+page,7.5-t01-pass-e.pdf,good,,silent,
+pdfa11y,7.5-t01-pass-e.pdf,good,,fail,UA-15-005
+uacheck,7.5-t01-pass-e.pdf,good,,silent,
+verapdf,7.5-t01-pass-e.pdf,good,,silent,
+horn,7.5-t02-fail-a.pdf,bad,,fail,15-003
+outloud,7.5-t02-fail-a.pdf,bad,,fail,TBL-002 TBL-010
+page,7.5-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.5:2
+pdfa11y,7.5-t02-fail-a.pdf,bad,,fail,UA-15-005
+uacheck,7.5-t02-fail-a.pdf,bad,,fail,table-header-association
+verapdf,7.5-t02-fail-a.pdf,bad,,fail,7.5-2
+horn,7.7-t01-fail-a.pdf,bad,,fail,17-002
+outloud,7.7-t01-fail-a.pdf,bad,,fail,MATH-001
+page,7.7-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.7:1
+pdfa11y,7.7-t01-fail-a.pdf,bad,,fail,UA-17-001
+uacheck,7.7-t01-fail-a.pdf,bad,,fail,formula-alternative-text
+verapdf,7.7-t01-fail-a.pdf,bad,,fail,7.7-1
+horn,7.7-t01-fail-b.pdf,bad,,fail,17-002
+outloud,7.7-t01-fail-b.pdf,bad,,silent,
+page,7.7-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.7:1
+pdfa11y,7.7-t01-fail-b.pdf,bad,,fail,UA-17-001
+uacheck,7.7-t01-fail-b.pdf,bad,,fail,formula-alternative-text
+verapdf,7.7-t01-fail-b.pdf,bad,,fail,7.7-1
+horn,7.7-t01-pass-a.pdf,good,,silent,
+outloud,7.7-t01-pass-a.pdf,good,,silent,
+page,7.7-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.7-t01-pass-a.pdf,good,,silent,
+uacheck,7.7-t01-pass-a.pdf,good,,silent,
+verapdf,7.7-t01-pass-a.pdf,good,,silent,
+horn,7.7-t01-pass-b.pdf,good,,silent,
+outloud,7.7-t01-pass-b.pdf,good,,silent,
+page,7.7-t01-pass-b.pdf,good,,silent,
+pdfa11y,7.7-t01-pass-b.pdf,good,,silent,
+uacheck,7.7-t01-pass-b.pdf,good,,fail,formula-alternative-text
+verapdf,7.7-t01-pass-b.pdf,good,,silent,
+horn,7.7-t01-pass-c.pdf,good,,silent,
+outloud,7.7-t01-pass-c.pdf,good,,fail,MATH-001
+page,7.7-t01-pass-c.pdf,good,,silent,
+pdfa11y,7.7-t01-pass-c.pdf,good,,silent,
+uacheck,7.7-t01-pass-c.pdf,good,,fail,formula-alternative-text
+verapdf,7.7-t01-pass-c.pdf,good,,silent,
+horn,7.9-t01-fail-a.pdf,bad,,fail,19-003
+outloud,7.9-t01-fail-a.pdf,bad,,fail,NOTE-001
+page,7.9-t01-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.9:1
+pdfa11y,7.9-t01-fail-a.pdf,bad,,fail,UA-19-001
+uacheck,7.9-t01-fail-a.pdf,bad,,fail,note-id
+verapdf,7.9-t01-fail-a.pdf,bad,,fail,7.9-1
+horn,7.9-t01-fail-b.pdf,bad,,fail,19-003
+outloud,7.9-t01-fail-b.pdf,bad,,fail,NOTE-001
+page,7.9-t01-fail-b.pdf,bad,,fail,ISO 14289-1:2014:7.9:1
+pdfa11y,7.9-t01-fail-b.pdf,bad,,fail,UA-19-001
+uacheck,7.9-t01-fail-b.pdf,bad,,fail,note-id
+verapdf,7.9-t01-fail-b.pdf,bad,,fail,7.9-1
+horn,7.9-t01-pass-a.pdf,good,,silent,
+outloud,7.9-t01-pass-a.pdf,good,,advice,LNK-004 ORD-001
+page,7.9-t01-pass-a.pdf,good,,silent,
+pdfa11y,7.9-t01-pass-a.pdf,good,,silent,
+uacheck,7.9-t01-pass-a.pdf,good,,advice,note-label
+verapdf,7.9-t01-pass-a.pdf,good,,silent,
+horn,7.9-t02-fail-a.pdf,bad,,fail,19-004
+outloud,7.9-t02-fail-a.pdf,bad,,fail,NOTE-004
+page,7.9-t02-fail-a.pdf,bad,,fail,ISO 14289-1:2014:7.9:2
+pdfa11y,7.9-t02-fail-a.pdf,bad,,fail,UA-19-003
+uacheck,7.9-t02-fail-a.pdf,bad,,fail,note-ids-unique
+verapdf,7.9-t02-fail-a.pdf,bad,,fail,7.9-2
+horn,7.9-t02-pass-a.pdf,good,,silent,
+outloud,7.9-t02-pass-a.pdf,good,,advice,DOC-040 LNK-004
+page,7.9-t02-pass-a.pdf,good,,silent,
+pdfa11y,7.9-t02-pass-a.pdf,good,,silent,
+uacheck,7.9-t02-pass-a.pdf,good,,advice,note-label
+verapdf,7.9-t02-pass-a.pdf,good,,silent,

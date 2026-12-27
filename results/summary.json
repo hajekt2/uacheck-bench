@@ -1,0 +1,793 @@
+{
+ "sets": {
+  "conformance": {
+   "uacheck": {
+    "groups": {
+     "bad": {
+      "fail": 148,
+      "files": 156,
+      "advice": 8
+     },
+     "good": {
+      "silent": 55,
+      "files": 141,
+      "advice": 82,
+      "fail": 4
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.036,
+    "seconds_max": 2.43,
+    "mb_median": 27,
+    "mb_max": 345
+   },
+   "verapdf": {
+    "groups": {
+     "bad": {
+      "fail": 156,
+      "files": 156
+     },
+     "good": {
+      "silent": 141,
+      "files": 141
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 1.075,
+    "seconds_max": 1.89,
+    "mb_median": 202,
+    "mb_max": 262
+   },
+   "page": {
+    "groups": {
+     "bad": {
+      "fail": 155,
+      "files": 156,
+      "silent": 1
+     },
+     "good": {
+      "silent": 141,
+      "files": 141
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.01,
+    "seconds_max": 0.07,
+    "mb_median": 14,
+    "mb_max": 14
+   },
+   "horn": {
+    "groups": {
+     "bad": {
+      "fail": 154,
+      "files": 156,
+      "advice": 1,
+      "silent": 1
+     },
+     "good": {
+      "silent": 141,
+      "files": 141
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.011,
+    "seconds_max": 0.06,
+    "mb_median": 14,
+    "mb_max": 16
+   },
+   "pdfa11y": {
+    "groups": {
+     "bad": {
+      "fail": 130,
+      "files": 156,
+      "silent": 24,
+      "advice": 2
+     },
+     "good": {
+      "silent": 111,
+      "files": 141,
+      "fail": 26,
+      "advice": 4
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.008,
+    "seconds_max": 0.02,
+    "mb_median": 14,
+    "mb_max": 19
+   },
+   "outloud": {
+    "groups": {
+     "bad": {
+      "fail": 102,
+      "files": 156,
+      "silent": 32,
+      "advice": 22
+     },
+     "good": {
+      "silent": 76,
+      "files": 141,
+      "advice": 32,
+      "fail": 33
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.257,
+    "seconds_max": 0.37,
+    "mb_median": 82,
+    "mb_max": 87
+   }
+  },
+  "mutants": {
+   "uacheck": {
+    "groups": {
+     "M01": {
+      "silent": 6,
+      "files": 8,
+      "fail": 2
+     },
+     "M02": {
+      "advice": 2,
+      "files": 9,
+      "silent": 2,
+      "fail": 5
+     },
+     "M03": {
+      "fail": 8,
+      "files": 8
+     },
+     "M04": {
+      "advice": 8,
+      "files": 8
+     },
+     "M05": {
+      "silent": 7,
+      "files": 7
+     },
+     "M06": {
+      "silent": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 1.013,
+    "seconds_max": 5.48,
+    "mb_median": 232,
+    "mb_max": 545
+   },
+   "verapdf": {
+    "groups": {
+     "M01": {
+      "silent": 6,
+      "files": 8,
+      "fail": 2
+     },
+     "M02": {
+      "silent": 7,
+      "files": 9,
+      "fail": 2
+     },
+     "M03": {
+      "fail": 8,
+      "files": 8
+     },
+     "M04": {
+      "silent": 8,
+      "files": 8
+     },
+     "M05": {
+      "silent": 7,
+      "files": 7
+     },
+     "M06": {
+      "silent": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 1.752,
+    "seconds_max": 3.85,
+    "mb_median": 342,
+    "mb_max": 967
+   },
+   "page": {
+    "groups": {
+     "M01": {
+      "silent": 6,
+      "files": 8,
+      "fail": 2
+     },
+     "M02": {
+      "silent": 7,
+      "files": 9,
+      "fail": 2
+     },
+     "M03": {
+      "fail": 8,
+      "files": 8
+     },
+     "M04": {
+      "silent": 8,
+      "files": 8
+     },
+     "M05": {
+      "silent": 7,
+      "files": 7
+     },
+     "M06": {
+      "silent": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.071,
+    "seconds_max": 1.1,
+    "mb_median": 17,
+    "mb_max": 172
+   },
+   "horn": {
+    "groups": {
+     "M01": {
+      "silent": 6,
+      "files": 8,
+      "fail": 1,
+      "advice": 1
+     },
+     "M02": {
+      "silent": 4,
+      "files": 9,
+      "fail": 4,
+      "advice": 1
+     },
+     "M03": {
+      "advice": 8,
+      "files": 8
+     },
+     "M04": {
+      "silent": 8,
+      "files": 8
+     },
+     "M05": {
+      "silent": 7,
+      "files": 7
+     },
+     "M06": {
+      "silent": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.105,
+    "seconds_max": 1.08,
+    "mb_median": 17,
+    "mb_max": 173
+   },
+   "pdfa11y": {
+    "groups": {
+     "M01": {
+      "silent": 6,
+      "files": 8,
+      "fail": 2
+     },
+     "M02": {
+      "fail": 9,
+      "files": 9
+     },
+     "M03": {
+      "fail": 8,
+      "files": 8
+     },
+     "M04": {
+      "silent": 8,
+      "files": 8
+     },
+     "M05": {
+      "silent": 7,
+      "files": 7
+     },
+     "M06": {
+      "silent": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.057,
+    "seconds_max": 0.82,
+    "mb_median": 21,
+    "mb_max": 87
+   },
+   "outloud": {
+    "groups": {
+     "M01": {
+      "silent": 6,
+      "files": 8,
+      "fail": 2
+     },
+     "M02": {
+      "silent": 4,
+      "files": 9,
+      "fail": 5
+     },
+     "M03": {
+      "fail": 8,
+      "files": 8
+     },
+     "M04": {
+      "silent": 8,
+      "files": 8
+     },
+     "M05": {
+      "silent": 7,
+      "files": 7
+     },
+     "M06": {
+      "silent": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.495,
+    "seconds_max": 3.23,
+    "mb_median": 92,
+    "mb_max": 214
+   }
+  },
+  "real": {
+   "uacheck": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 0.362,
+    "seconds_max": 12.71,
+    "mb_median": 118,
+    "mb_max": 533
+   },
+   "verapdf": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 1.492,
+    "seconds_max": 8.57,
+    "mb_median": 343,
+    "mb_max": 1232
+   },
+   "page": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 0.035,
+    "seconds_max": 1.92,
+    "mb_median": 53,
+    "mb_max": 171
+   },
+   "horn": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 0.069,
+    "seconds_max": 4.56,
+    "mb_median": 53,
+    "mb_max": 96
+   },
+   "pdfa11y": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 0.043,
+    "seconds_max": 2.28,
+    "mb_median": 53,
+    "mb_max": 181
+   },
+   "outloud": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 0.439,
+    "seconds_max": 16.13,
+    "mb_median": 88,
+    "mb_max": 255
+   }
+  },
+  "reference": {
+   "uacheck": {
+    "groups": {
+     "good": {
+      "advice": 7,
+      "files": 10,
+      "silent": 3
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.756,
+    "seconds_max": 5.56,
+    "mb_median": 160,
+    "mb_max": 540
+   },
+   "verapdf": {
+    "groups": {
+     "good": {
+      "silent": 10,
+      "files": 10
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 1.672,
+    "seconds_max": 4.86,
+    "mb_median": 305,
+    "mb_max": 786
+   },
+   "page": {
+    "groups": {
+     "good": {
+      "fail": 4,
+      "files": 10,
+      "silent": 6
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.062,
+    "seconds_max": 1.26,
+    "mb_median": 14,
+    "mb_max": 172
+   },
+   "horn": {
+    "groups": {
+     "good": {
+      "silent": 10,
+      "files": 10
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.063,
+    "seconds_max": 1.26,
+    "mb_median": 14,
+    "mb_max": 174
+   },
+   "pdfa11y": {
+    "groups": {
+     "good": {
+      "advice": 5,
+      "files": 10,
+      "silent": 2,
+      "fail": 3
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.035,
+    "seconds_max": 1.04,
+    "mb_median": 18,
+    "mb_max": 86
+   },
+   "outloud": {
+    "groups": {
+     "good": {
+      "fail": 2,
+      "files": 10,
+      "advice": 7,
+      "silent": 1
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.449,
+    "seconds_max": 4.15,
+    "mb_median": 90,
+    "mb_max": 211
+   }
+  },
+  "uacheck-own": {
+   "uacheck": {
+    "groups": {
+     "bad": {
+      "fail": 152,
+      "files": 154,
+      "silent": 1,
+      "advice": 1
+     },
+     "good": {
+      "advice": 17,
+      "files": 70,
+      "silent": 53
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.125,
+    "seconds_max": 0.22,
+    "mb_median": 69,
+    "mb_max": 81
+   },
+   "verapdf": {
+    "groups": {
+     "bad": {
+      "fail": 147,
+      "files": 154,
+      "silent": 7
+     },
+     "good": {
+      "silent": 66,
+      "files": 70,
+      "fail": 4
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 1.177,
+    "seconds_max": 2.04,
+    "mb_median": 208,
+    "mb_max": 235
+   },
+   "page": {
+    "groups": {
+     "bad": {
+      "fail": 148,
+      "files": 154,
+      "silent": 6
+     },
+     "good": {
+      "silent": 62,
+      "files": 70,
+      "fail": 8
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.01,
+    "seconds_max": 0.06,
+    "mb_median": 18,
+    "mb_max": 18
+   },
+   "horn": {
+    "groups": {
+     "bad": {
+      "fail": 128,
+      "files": 154,
+      "silent": 25,
+      "advice": 1
+     },
+     "good": {
+      "silent": 59,
+      "files": 70,
+      "fail": 10,
+      "advice": 1
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.014,
+    "seconds_max": 0.03,
+    "mb_median": 18,
+    "mb_max": 18
+   },
+   "pdfa11y": {
+    "groups": {
+     "bad": {
+      "fail": 108,
+      "files": 154,
+      "silent": 45,
+      "advice": 1
+     },
+     "good": {
+      "advice": 7,
+      "files": 70,
+      "fail": 12,
+      "silent": 51
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.009,
+    "seconds_max": 0.02,
+    "mb_median": 18,
+    "mb_max": 18
+   },
+   "outloud": {
+    "groups": {
+     "bad": {
+      "fail": 93,
+      "files": 154,
+      "silent": 55,
+      "advice": 6
+     },
+     "good": {
+      "advice": 6,
+      "files": 70,
+      "silent": 52,
+      "fail": 12
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.279,
+    "seconds_max": 0.43,
+    "mb_median": 83,
+    "mb_max": 88
+   }
+  }
+ },
+ "speed": {
+  "set": "real",
+  "files": 100,
+  "seconds": {
+   "uacheck": {
+    "1": {
+     "median": 71.82,
+     "min": 71.287,
+     "max": 76.518
+    },
+    "8": {
+     "median": 15.44,
+     "min": 15.413,
+     "max": 15.494
+    }
+   },
+   "verapdf": {
+    "1": {
+     "median": 37.44,
+     "min": 35.529,
+     "max": 40.67
+    },
+    "8": {
+     "median": 17.88,
+     "min": 17.621,
+     "max": 18.243
+    }
+   },
+   "page": {
+    "1": {
+     "median": 5.38,
+     "min": 5.121,
+     "max": 5.718
+    },
+    "8": {
+     "median": 1.91,
+     "min": 1.888,
+     "max": 2.102
+    }
+   },
+   "horn": {
+    "1": {
+     "median": 9.27,
+     "min": 9.042,
+     "max": 10.051
+    },
+    "8": {
+     "median": 13.46,
+     "min": 13.44,
+     "max": 14.878
+    }
+   },
+   "pdfa11y": {
+    "1": {
+     "median": 7.39,
+     "min": 7.171,
+     "max": 8.201
+    },
+    "8": {
+     "median": 6.56,
+     "min": 6.454,
+     "max": 6.71
+    }
+   },
+   "outloud": {
+    "1": {
+     "median": 40.13,
+     "min": 40.04,
+     "max": 42.2
+    },
+    "8": {
+     "median": 39.9,
+     "min": 39.796,
+     "max": 40.509
+    }
+   }
+  }
+ }
+}

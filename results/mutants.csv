@@ -1,0 +1,523 @@
+tool,file,expect,type,result,rules
+horn,G01-BENIGN.pdf,good,,silent,
+outloud,G01-BENIGN.pdf,good,,silent,
+page,G01-BENIGN.pdf,good,,silent,
+pdfa11y,G01-BENIGN.pdf,good,,silent,
+uacheck,G01-BENIGN.pdf,good,,silent,
+verapdf,G01-BENIGN.pdf,good,,silent,
+horn,G01-NOOP.pdf,good,,silent,
+outloud,G01-NOOP.pdf,good,,silent,
+page,G01-NOOP.pdf,good,,silent,
+pdfa11y,G01-NOOP.pdf,good,,silent,
+uacheck,G01-NOOP.pdf,good,,silent,
+verapdf,G01-NOOP.pdf,good,,silent,
+horn,G02-BENIGN.pdf,good,,silent,
+outloud,G02-BENIGN.pdf,good,,silent,
+page,G02-BENIGN.pdf,good,,silent,
+pdfa11y,G02-BENIGN.pdf,good,,silent,
+uacheck,G02-BENIGN.pdf,good,,silent,
+verapdf,G02-BENIGN.pdf,good,,silent,
+horn,G02-NOOP.pdf,good,,silent,
+outloud,G02-NOOP.pdf,good,,silent,
+page,G02-NOOP.pdf,good,,silent,
+pdfa11y,G02-NOOP.pdf,good,,silent,
+uacheck,G02-NOOP.pdf,good,,silent,
+verapdf,G02-NOOP.pdf,good,,silent,
+horn,G03-BENIGN.pdf,good,,silent,
+outloud,G03-BENIGN.pdf,good,,silent,
+page,G03-BENIGN.pdf,good,,silent,
+pdfa11y,G03-BENIGN.pdf,good,,silent,
+uacheck,G03-BENIGN.pdf,good,,silent,
+verapdf,G03-BENIGN.pdf,good,,silent,
+horn,G03-NOOP.pdf,good,,silent,
+outloud,G03-NOOP.pdf,good,,silent,
+page,G03-NOOP.pdf,good,,silent,
+pdfa11y,G03-NOOP.pdf,good,,silent,
+uacheck,G03-NOOP.pdf,good,,silent,
+verapdf,G03-NOOP.pdf,good,,silent,
+horn,G04-BENIGN.pdf,good,,silent,
+outloud,G04-BENIGN.pdf,good,,silent,
+page,G04-BENIGN.pdf,good,,silent,
+pdfa11y,G04-BENIGN.pdf,good,,silent,
+uacheck,G04-BENIGN.pdf,good,,silent,
+verapdf,G04-BENIGN.pdf,good,,silent,
+horn,G04-NOOP.pdf,good,,silent,
+outloud,G04-NOOP.pdf,good,,silent,
+page,G04-NOOP.pdf,good,,silent,
+pdfa11y,G04-NOOP.pdf,good,,silent,
+uacheck,G04-NOOP.pdf,good,,silent,
+verapdf,G04-NOOP.pdf,good,,silent,
+horn,G05-BENIGN.pdf,good,,silent,
+outloud,G05-BENIGN.pdf,good,,silent,
+page,G05-BENIGN.pdf,good,,silent,
+pdfa11y,G05-BENIGN.pdf,good,,silent,
+uacheck,G05-BENIGN.pdf,good,,silent,
+verapdf,G05-BENIGN.pdf,good,,silent,
+horn,G05-NOOP.pdf,good,,silent,
+outloud,G05-NOOP.pdf,good,,silent,
+page,G05-NOOP.pdf,good,,silent,
+pdfa11y,G05-NOOP.pdf,good,,silent,
+uacheck,G05-NOOP.pdf,good,,silent,
+verapdf,G05-NOOP.pdf,good,,silent,
+horn,G06-BENIGN.pdf,good,,silent,
+outloud,G06-BENIGN.pdf,good,,silent,
+page,G06-BENIGN.pdf,good,,silent,
+pdfa11y,G06-BENIGN.pdf,good,,silent,
+uacheck,G06-BENIGN.pdf,good,,silent,
+verapdf,G06-BENIGN.pdf,good,,silent,
+horn,G06-NOOP.pdf,good,,silent,
+outloud,G06-NOOP.pdf,good,,silent,
+page,G06-NOOP.pdf,good,,silent,
+pdfa11y,G06-NOOP.pdf,good,,silent,
+uacheck,G06-NOOP.pdf,good,,silent,
+verapdf,G06-NOOP.pdf,good,,silent,
+horn,G08-BENIGN.pdf,good,,silent,
+outloud,G08-BENIGN.pdf,good,,silent,
+page,G08-BENIGN.pdf,good,,silent,
+pdfa11y,G08-BENIGN.pdf,good,,silent,
+uacheck,G08-BENIGN.pdf,good,,silent,
+verapdf,G08-BENIGN.pdf,good,,silent,
+horn,G08-NOOP.pdf,good,,silent,
+outloud,G08-NOOP.pdf,good,,silent,
+page,G08-NOOP.pdf,good,,silent,
+pdfa11y,G08-NOOP.pdf,good,,silent,
+uacheck,G08-NOOP.pdf,good,,silent,
+verapdf,G08-NOOP.pdf,good,,silent,
+horn,G09-BENIGN.pdf,good,,silent,
+outloud,G09-BENIGN.pdf,good,,silent,
+page,G09-BENIGN.pdf,good,,silent,
+pdfa11y,G09-BENIGN.pdf,good,,silent,
+uacheck,G09-BENIGN.pdf,good,,silent,
+verapdf,G09-BENIGN.pdf,good,,silent,
+horn,G09-NOOP.pdf,good,,silent,
+outloud,G09-NOOP.pdf,good,,silent,
+page,G09-NOOP.pdf,good,,silent,
+pdfa11y,G09-NOOP.pdf,good,,silent,
+uacheck,G09-NOOP.pdf,good,,silent,
+verapdf,G09-NOOP.pdf,good,,silent,
+horn,G10-BENIGN.pdf,good,,silent,
+outloud,G10-BENIGN.pdf,good,,silent,
+page,G10-BENIGN.pdf,good,,silent,
+pdfa11y,G10-BENIGN.pdf,good,,silent,
+uacheck,G10-BENIGN.pdf,good,,silent,
+verapdf,G10-BENIGN.pdf,good,,silent,
+horn,G10-NOOP.pdf,good,,silent,
+outloud,G10-NOOP.pdf,good,,silent,
+page,G10-NOOP.pdf,good,,silent,
+pdfa11y,G10-NOOP.pdf,good,,silent,
+uacheck,G10-NOOP.pdf,good,,silent,
+verapdf,G10-NOOP.pdf,good,,silent,
+horn,PDFUA-Ref-2-01_Magazine-danish-M01.pdf,bad,M01,silent,
+outloud,PDFUA-Ref-2-01_Magazine-danish-M01.pdf,bad,M01,silent,
+page,PDFUA-Ref-2-01_Magazine-danish-M01.pdf,bad,M01,silent,
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M01.pdf,bad,M01,silent,
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M01.pdf,bad,M01,silent,
+horn,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
+outloud,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
+page,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,advice,body-text-not-artifact
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-01_Magazine-danish-M08.pdf,bad,M08,fail,11-002 11-003 11-004 11-006
+outloud,PDFUA-Ref-2-01_Magazine-danish-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-01_Magazine-danish-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:21 ISO 14289-1:2014:7.2:22 ISO 14289-1:2014:7.2:24 ISO 14289-1:2014:7.2:30 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M08.pdf,bad,M08,fail,UA-11-002 UA-11-004 UA-11-005 UA-11-006 UA-11-007 UA-11-008
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M08.pdf,bad,M08,fail,actualtext-declares-language alternative-text-declares-language annotation-text-declares-language metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M08.pdf,bad,M08,fail,7.2-2 7.2-21 7.2-22 7.2-24 7.2-30 7.2-33 7.2-34
+horn,PDFUA-Ref-2-01_Magazine-danish-M09.pdf,bad,M09,fail,02-001
+outloud,PDFUA-Ref-2-01_Magazine-danish-M09.pdf,bad,M09,fail,TAG-010
+page,PDFUA-Ref-2-01_Magazine-danish-M09.pdf,bad,M09,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish-M09.pdf,bad,M09,fail,UA-31-010
+uacheck,PDFUA-Ref-2-01_Magazine-danish-M09.pdf,bad,M09,fail,custom-roles-reach-standard-type
+verapdf,PDFUA-Ref-2-01_Magazine-danish-M09.pdf,bad,M09,fail,7.1-5
+horn,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
+outloud,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
+page,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,advice,headings-present
+verapdf,PDFUA-Ref-2-02_Invoice-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-02_Invoice-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-02_Invoice-M08.pdf,bad,M08,fail,11-002 11-003 11-006
+outloud,PDFUA-Ref-2-02_Invoice-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-02_Invoice-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:22 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-02_Invoice-M08.pdf,bad,M08,fail,UA-11-002 UA-11-004 UA-11-006 UA-11-007
+uacheck,PDFUA-Ref-2-02_Invoice-M08.pdf,bad,M08,fail,alternative-text-declares-language metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-02_Invoice-M08.pdf,bad,M08,fail,7.2-2 7.2-22 7.2-33 7.2-34
+horn,PDFUA-Ref-2-02_Invoice-M10.pdf,bad,M10,fail,09-004 15-x04
+outloud,PDFUA-Ref-2-02_Invoice-M10.pdf,bad,M10,fail,TBL-004
+page,PDFUA-Ref-2-02_Invoice-M10.pdf,bad,M10,fail,ISO 14289-1:2014:7.2:10 ISO 14289-1:2014:7.2:42
+pdfa11y,PDFUA-Ref-2-02_Invoice-M10.pdf,bad,M10,fail,UA-15-004 UA-15-006
+uacheck,PDFUA-Ref-2-02_Invoice-M10.pdf,bad,M10,fail,tr-element-placement
+verapdf,PDFUA-Ref-2-02_Invoice-M10.pdf,bad,M10,fail,7.2-10 7.2-42
+horn,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+page,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M01.pdf,bad,M01,silent,
+horn,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
+page,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,11-003 11-004 11-006
+outloud,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:24 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,UA-11-006 UA-11-007
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-03_AcademicAbstract-M08.pdf,bad,M08,fail,7.2-2 7.2-24 7.2-33 7.2-34
+horn,PDFUA-Ref-2-04_Presentation-M01.pdf,bad,M01,silent,
+outloud,PDFUA-Ref-2-04_Presentation-M01.pdf,bad,M01,silent,
+page,PDFUA-Ref-2-04_Presentation-M01.pdf,bad,M01,silent,
+pdfa11y,PDFUA-Ref-2-04_Presentation-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-04_Presentation-M01.pdf,bad,M01,silent,
+verapdf,PDFUA-Ref-2-04_Presentation-M01.pdf,bad,M01,silent,
+horn,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,28-011
+outloud,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,LNK-001
+page,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,fail,link-annotation-tagged-link
+verapdf,PDFUA-Ref-2-04_Presentation-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-04_Presentation-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-04_Presentation-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-04_Presentation-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-04_Presentation-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-04_Presentation-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-04_Presentation-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-04_Presentation-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-04_Presentation-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-04_Presentation-M08.pdf,bad,M08,fail,11-003 11-004 11-006
+outloud,PDFUA-Ref-2-04_Presentation-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-04_Presentation-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:24 ISO 14289-1:2014:7.2:30 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-04_Presentation-M08.pdf,bad,M08,fail,UA-11-006 UA-11-007 UA-11-008
+uacheck,PDFUA-Ref-2-04_Presentation-M08.pdf,bad,M08,fail,actualtext-declares-language metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-04_Presentation-M08.pdf,bad,M08,fail,7.2-2 7.2-24 7.2-30 7.2-33 7.2-34
+horn,PDFUA-Ref-2-04_Presentation-M09.pdf,bad,M09,fail,02-001
+outloud,PDFUA-Ref-2-04_Presentation-M09.pdf,bad,M09,fail,TAG-010
+page,PDFUA-Ref-2-04_Presentation-M09.pdf,bad,M09,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,PDFUA-Ref-2-04_Presentation-M09.pdf,bad,M09,fail,UA-31-008
+uacheck,PDFUA-Ref-2-04_Presentation-M09.pdf,bad,M09,fail,custom-roles-reach-standard-type
+verapdf,PDFUA-Ref-2-04_Presentation-M09.pdf,bad,M09,fail,7.1-5
+horn,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+outloud,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+page,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M01.pdf,bad,M01,silent,
+horn,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,28-011
+outloud,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,LNK-001
+page,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,fail,link-annotation-tagged-link
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-05_BookChapter-german-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-05_BookChapter-german-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-05_BookChapter-german-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-05_BookChapter-german-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-05_BookChapter-german-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-05_BookChapter-german-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-05_BookChapter-german-M08.pdf,bad,M08,fail,11-003 11-004 11-006
+outloud,PDFUA-Ref-2-05_BookChapter-german-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-05_BookChapter-german-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:24 ISO 14289-1:2014:7.2:30 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M08.pdf,bad,M08,fail,UA-11-006 UA-11-007 UA-11-008
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M08.pdf,bad,M08,fail,actualtext-declares-language metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M08.pdf,bad,M08,fail,7.2-2 7.2-24 7.2-30 7.2-33 7.2-34
+horn,PDFUA-Ref-2-05_BookChapter-german-M09.pdf,bad,M09,fail,02-001
+outloud,PDFUA-Ref-2-05_BookChapter-german-M09.pdf,bad,M09,fail,TAG-010
+page,PDFUA-Ref-2-05_BookChapter-german-M09.pdf,bad,M09,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M09.pdf,bad,M09,fail,UA-31-008
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M09.pdf,bad,M09,fail,custom-roles-reach-standard-type
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M09.pdf,bad,M09,fail,7.1-5
+horn,PDFUA-Ref-2-05_BookChapter-german-M10.pdf,bad,M10,fail,09-004 15-x04
+outloud,PDFUA-Ref-2-05_BookChapter-german-M10.pdf,bad,M10,fail,TBL-004
+page,PDFUA-Ref-2-05_BookChapter-german-M10.pdf,bad,M10,fail,ISO 14289-1:2014:7.2:10 ISO 14289-1:2014:7.2:42
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german-M10.pdf,bad,M10,fail,UA-15-004 UA-15-006
+uacheck,PDFUA-Ref-2-05_BookChapter-german-M10.pdf,bad,M10,fail,tr-element-placement
+verapdf,PDFUA-Ref-2-05_BookChapter-german-M10.pdf,bad,M10,fail,7.2-10 7.2-42
+horn,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+outloud,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+page,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+pdfa11y,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+verapdf,PDFUA-Ref-2-06_Brochure-M01.pdf,bad,M01,silent,
+horn,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
+outloud,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
+page,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
+verapdf,PDFUA-Ref-2-06_Brochure-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-06_Brochure-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-06_Brochure-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-06_Brochure-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-06_Brochure-M08.pdf,bad,M08,fail,11-003 11-004 11-006
+outloud,PDFUA-Ref-2-06_Brochure-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-06_Brochure-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:24 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-06_Brochure-M08.pdf,bad,M08,fail,UA-11-006 UA-11-007
+uacheck,PDFUA-Ref-2-06_Brochure-M08.pdf,bad,M08,fail,metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-06_Brochure-M08.pdf,bad,M08,fail,7.2-2 7.2-24 7.2-33 7.2-34
+horn,PDFUA-Ref-2-08_BookChapter-M01.pdf,bad,M01,fail,14-003
+outloud,PDFUA-Ref-2-08_BookChapter-M01.pdf,bad,M01,fail,HDG-001 HDG-002
+page,PDFUA-Ref-2-08_BookChapter-M01.pdf,bad,M01,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M01.pdf,bad,M01,fail,UA-14-003
+uacheck,PDFUA-Ref-2-08_BookChapter-M01.pdf,bad,M01,fail,first-numbered-heading-h1 numbered-headings-do-not-skip-level
+verapdf,PDFUA-Ref-2-08_BookChapter-M01.pdf,bad,M01,fail,7.4.2-1
+horn,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,28-011
+outloud,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,HDG-002 LNK-001
+page,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,UA-02-003 UA-14-003
+uacheck,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,first-numbered-heading-h1 link-annotation-tagged-link
+verapdf,PDFUA-Ref-2-08_BookChapter-M02.pdf,bad,M02,fail,7.4.2-1
+horn,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-08_BookChapter-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-08_BookChapter-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-08_BookChapter-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-08_BookChapter-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-08_BookChapter-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-08_BookChapter-M08.pdf,bad,M08,fail,11-001 11-002 11-003 11-004 11-006
+outloud,PDFUA-Ref-2-08_BookChapter-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-08_BookChapter-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:2 ISO 14289-1:2014:7.2:21 ISO 14289-1:2014:7.2:22 ISO 14289-1:2014:7.2:24 ISO 14289-1:2014:7.2:33 ISO 14289-1:2014:7.2:34
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M08.pdf,bad,M08,fail,UA-11-002 UA-11-004 UA-11-005 UA-11-006 UA-11-007
+uacheck,PDFUA-Ref-2-08_BookChapter-M08.pdf,bad,M08,fail,actualtext-declares-language alternative-text-declares-language annotation-text-declares-language metadata-text-declares-language outline-text-declares-language text-runs-declare-their-language
+verapdf,PDFUA-Ref-2-08_BookChapter-M08.pdf,bad,M08,fail,7.2-2 7.2-21 7.2-22 7.2-24 7.2-33 7.2-34
+horn,PDFUA-Ref-2-08_BookChapter-M10.pdf,bad,M10,fail,09-004 15-x04
+outloud,PDFUA-Ref-2-08_BookChapter-M10.pdf,bad,M10,fail,TBL-004
+page,PDFUA-Ref-2-08_BookChapter-M10.pdf,bad,M10,fail,ISO 14289-1:2014:7.2:10 ISO 14289-1:2014:7.2:42
+pdfa11y,PDFUA-Ref-2-08_BookChapter-M10.pdf,bad,M10,fail,UA-15-004 UA-15-006
+uacheck,PDFUA-Ref-2-08_BookChapter-M10.pdf,bad,M10,fail,tr-element-placement
+verapdf,PDFUA-Ref-2-08_BookChapter-M10.pdf,bad,M10,fail,7.2-10 7.2-42
+horn,PDFUA-Ref-2-09_Scanned-M01.pdf,bad,M01,advice,14-002
+outloud,PDFUA-Ref-2-09_Scanned-M01.pdf,bad,M01,fail,HDG-002
+page,PDFUA-Ref-2-09_Scanned-M01.pdf,bad,M01,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-09_Scanned-M01.pdf,bad,M01,fail,UA-14-003
+uacheck,PDFUA-Ref-2-09_Scanned-M01.pdf,bad,M01,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-09_Scanned-M01.pdf,bad,M01,fail,7.4.2-1
+horn,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,advice,14-002
+outloud,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,HDG-002
+page,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,UA-02-003 UA-14-003
+uacheck,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-09_Scanned-M02.pdf,bad,M02,fail,7.4.2-1
+horn,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,advice,14-002
+outloud,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,fail,HDG-002
+page,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,fail,UA-14-003
+uacheck,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,fail,first-numbered-heading-h1
+verapdf,PDFUA-Ref-2-09_Scanned-M03.pdf,bad,M03,fail,7.4.2-1
+horn,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
+outloud,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
+page,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
+pdfa11y,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
+uacheck,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+verapdf,PDFUA-Ref-2-09_Scanned-M04.pdf,bad,M04,silent,
+horn,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
+outloud,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
+page,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
+pdfa11y,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
+verapdf,PDFUA-Ref-2-09_Scanned-M05.pdf,bad,M05,silent,
+horn,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+outloud,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+page,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+pdfa11y,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+uacheck,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+verapdf,PDFUA-Ref-2-09_Scanned-M06.pdf,bad,M06,silent,
+horn,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,13-004
+outloud,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,FIG-001
+page,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,UA-13-004
+uacheck,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,figure-alternative-text
+verapdf,PDFUA-Ref-2-09_Scanned-M07.pdf,bad,M07,fail,7.3-1
+horn,PDFUA-Ref-2-09_Scanned-M10.pdf,bad,M10,fail,09-004 15-x04
+outloud,PDFUA-Ref-2-09_Scanned-M10.pdf,bad,M10,fail,TBL-004
+page,PDFUA-Ref-2-09_Scanned-M10.pdf,bad,M10,fail,ISO 14289-1:2014:7.2:10 ISO 14289-1:2014:7.2:42
+pdfa11y,PDFUA-Ref-2-09_Scanned-M10.pdf,bad,M10,fail,UA-15-004 UA-15-006
+uacheck,PDFUA-Ref-2-09_Scanned-M10.pdf,bad,M10,fail,tr-element-placement
+verapdf,PDFUA-Ref-2-09_Scanned-M10.pdf,bad,M10,fail,7.2-10 7.2-42
+horn,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+outloud,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+page,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+pdfa11y,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+uacheck,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+verapdf,PDFUA-Ref-2-10_Form-M01.pdf,bad,M01,silent,
+horn,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,28-010
+outloud,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,FRM-003
+page,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,silent,
+pdfa11y,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,UA-02-003
+uacheck,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,fail,widget-annotation-tagged-form
+verapdf,PDFUA-Ref-2-10_Form-M02.pdf,bad,M02,silent,
+horn,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,11-006
+outloud,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,DOC-013
+page,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,ISO 14289-1:2014:7.2:25 ISO 14289-1:2014:7.2:33
+pdfa11y,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,UA-11-007 UA-11-009
+uacheck,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,metadata-text-declares-language
+verapdf,PDFUA-Ref-2-10_Form-M08.pdf,bad,M08,fail,7.2-25 7.2-33

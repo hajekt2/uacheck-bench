@@ -1,0 +1,708 @@
+{
+ "title": "Credit card agreements filed with the US Consumer Financial Protection Bureau, 2026 Q2",
+ "licence": "not stated; the documents belong to their issuers and are downloaded, not redistributed",
+ "source": "https://www.consumerfinance.gov/credit-cards/agreements/",
+ "archive_url": "https://files.consumerfinance.gov/a/assets/bulk_agreements/2026_Q2.zip",
+ "files": [
+  {
+   "file": "001.pdf",
+   "member": "Q22026/SABINE STATE BANK AND TRUST COMPANY/(2)CardAgrOtherDocPDFPreview1-564128.pdf",
+   "sha256": "70e9996d76d868e40783871401968eea6a0828449a7ba5aeb9ae380658b5f94e",
+   "pages": 2,
+   "producer": "Microsoft® Word 2010"
+  },
+  {
+   "file": "002.pdf",
+   "member": "Q22026/PENTAGON FEDERAL CREDIT UNION/PenFed Cardholder Agreement 12.2024-256303.pdf",
+   "sha256": "f22e9200fe4df5689ecbb082178f359e8ab1b0441e3fdc88559059db679a0556",
+   "pages": 3,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "003.pdf",
+   "member": "Q22026/DATCU CREDIT UNION/Credit Card SCHUMER DISCLOSURE-477112.pdf",
+   "sha256": "9f913335a72d75bdb71734a4565f1ae33a313be412ef2ed1fe2342438196148a",
+   "pages": 1,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "004.pdf",
+   "member": "Q22026/UMB Bank/Sports and Entertainment Co-brand Card Cardholder Agreement-255841.pdf",
+   "sha256": "a52d41dcbf3404bb1c2d6336e841c2f55382c72cb42ca8d6749b35220a6c7157",
+   "pages": 1,
+   "producer": "Microsoft® Word for Office 365"
+  },
+  {
+   "file": "005.pdf",
+   "member": "Q22026/NOBLE FEDERAL CREDIT UNION/UChoose Visa Rewards Terms and Conditions-256382.pdf",
+   "sha256": "966237b681c4a5d811262e1738d8c4c4bc7e8a9e6ada3cfee291fff771dac094",
+   "pages": 2,
+   "producer": "Microsoft® Word 2013"
+  },
+  {
+   "file": "006.pdf",
+   "member": "Q22026/NAVY FEDERAL CREDIT UNION/573CC (2-26)-617071.pdf",
+   "sha256": "ecf89ab81c3d7513a68be5c75a100c56e39188ca87b075d0bfc5eb9b959d76a1",
+   "pages": 3,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "007.pdf",
+   "member": "Q22026/HARVARD FEDERAL CREDIT UNION/Harvard FCU-Credit-Card-Agreement_December2025-358264.pdf",
+   "sha256": "875e0aab1b0f04b996ef8593547b62899f38153b4cfcbd57b7714767192cd3e9",
+   "pages": 15,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "008.pdf",
+   "member": "Q22026/AMERICAS FIRST FEDERAL CREDIT UNION/Visa Platinum Pro Credit Card Agreement-256933.pdf",
+   "sha256": "a46da8246d4bdc099e9e3e18dcef82f803ddf585e88bba5524445a9a31be8f2e",
+   "pages": 3,
+   "producer": "Adobe PDF Library 10.0"
+  },
+  {
+   "file": "009.pdf",
+   "member": "Q22026/USF FEDERAL CREDIT UNION/USFVisaAppDisclosure-590325.pdf",
+   "sha256": "50a4604d75e42edac6f7acd9dd93c6dd602c4bc558cf77b1dca81deb02cfd96c",
+   "pages": 3,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "010.pdf",
+   "member": "Q22026/EDUCATION FIRST FEDERAL CREDIT UNION/Visa Credit Card Agreement-257764.pdf",
+   "sha256": "055f8967339e87fd689bd6c745b6b5642b936fbb318e0b56e01e813fc7e44737",
+   "pages": 6,
+   "producer": "Integrated Media Management, LLC"
+  },
+  {
+   "file": "011.pdf",
+   "member": "Q22026/DISCOVER BANK/Near_Prime_Cardmember_Agreement_Updates_063026-582106.pdf",
+   "sha256": "06d868c248c488ef98672a223fa4d07a6d78a9263fc10755cf55d3ca56a4d8d5",
+   "pages": 5,
+   "producer": "Adobe PDF Library 18.0"
+  },
+  {
+   "file": "012.pdf",
+   "member": "Q22026/FIRST COMMONWEALTH BANK/Pricing Guide and Disclosures_OnlineVersion_062023 FINAL-378188.pdf",
+   "sha256": "add76ee674b106c9ef76743a50679117131cf93c21b4e48751b570be8d31fc7c",
+   "pages": 4,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "013.pdf",
+   "member": "Q22026/GLACIER BANK - SPOKANE BRANCH/WEB ONLY_Cardholder Agreement_Platinum Visa-398436.pdf",
+   "sha256": "b1a7ead8c4615a83f4d67692a77e1183cdbba1b26dbc4f3cf7f53b693cef3e0f",
+   "pages": 3,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "014.pdf",
+   "member": "Q22026/BELLCO CREDIT UNION/BCU Pricing Information eff 7-1-22-301534.pdf",
+   "sha256": "df98a9f50cbe970ac86ea4a1dcba7cc9fd000aebdbe6ade55b7d74d191fd7c63",
+   "pages": 1,
+   "producer": "Adobe PDF Library 11.0"
+  },
+  {
+   "file": "015.pdf",
+   "member": "Q22026/UNITED CONSUMERS CREDIT UNION/Visa_Credit_card_agreement-587967.pdf",
+   "sha256": "fee4d63ddba01a0549c6388bd02e1823f036e40ac8a70bfd023a0a3e0698380f",
+   "pages": 6,
+   "producer": "iText 2.1.4 (by lowagie.com)"
+  },
+  {
+   "file": "016.pdf",
+   "member": "Q22026/CREDIT FIRST NATIONAL ASSOCIATION/Dual Application Disclosure $30 $41_Jan 31 2026 APR Update-540724.pdf",
+   "sha256": "d058df1782ec140aa060703412e805dccff2f7a4d7b8624afb6a3448325bc869",
+   "pages": 11,
+   "producer": "Adobe PDF Library 25.1.119"
+  },
+  {
+   "file": "017.pdf",
+   "member": "Q22026/PATELCO CREDIT UNION/Pure-terms-conditions-305207.pdf",
+   "sha256": "b418895ee6d63725bd5e97db09da8dd7ad32d6e4a62908de15848abdefc6541c",
+   "pages": 1,
+   "producer": "Microsoft® Word 2010"
+  },
+  {
+   "file": "018.pdf",
+   "member": "Q22026/PARTNERS FEDERAL CREDIT UNION/Visa Credit Card Rates and Disclosures - Partners Federal Credit Union-432995.pdf",
+   "sha256": "b175e0c12c54d40b95947595117223fcf97c3f99eb0701c684a9526d0eb21d96",
+   "pages": 1,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "019.pdf",
+   "member": "Q22026/WHITNEY BANK - NEW ORLEANS MAIN BRANCH/Platinum-Tabular 322-289341.pdf",
+   "sha256": "3c636edcf3a2624ad190d91908a5c9fd1c4cd142ecf60bcdf8e65d0b1e588aca",
+   "pages": 1,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "020.pdf",
+   "member": "Q22026/LEAD BANK/Credit Card Agreement-256444.pdf",
+   "sha256": "10c0e0fc1a5982725d300517af62737816469ae3b5033c652cbe4bd2686afc96",
+   "pages": 14,
+   "producer": "Skia/PDF m92"
+  },
+  {
+   "file": "021.pdf",
+   "member": "Q22026/ATLANTIC CAPITAL BANK, NATIONAL ASSOCIATION/Atlantic Capital Bank NA Credit Card Agreement -269000.pdf",
+   "sha256": "d0e5fadbe269fc835283fefb8366fa3fca6e1011fcdca165b4025aa929c28afb",
+   "pages": 1,
+   "producer": "Adobe PDF Library 17.11.238"
+  },
+  {
+   "file": "022.pdf",
+   "member": "Q22026/ALLY BANK/Cardmember Agreement for Ally® Credit Cards_Pricing_Addendum_Q2_2025-398888.pdf",
+   "sha256": "3edb30f0b4689a7ae19bfdd155b261dc23fa7cfd305e7e7d1a641fa9efc4b427",
+   "pages": 2,
+   "producer": "Skia/PDF m138"
+  },
+  {
+   "file": "023.pdf",
+   "member": "Q22026/SAFE FEDERAL CREDIT UNION/00030 - Visa Platinum Rewards Credit Card Disclosure-257118.pdf",
+   "sha256": "01c644d813671a46388eee98f7970f038e8eba3d140462d97dab485095fa802f",
+   "pages": 12,
+   "producer": ""
+  },
+  {
+   "file": "024.pdf",
+   "member": "Q22026/QUALSTAR CREDIT UNION/Visa Credit Card Account Agreement and Disclosure-257649.pdf",
+   "sha256": "dfd7eb75554df696a26828bd89af48abfa449037113f9a4b0338094cc6c603d5",
+   "pages": 1,
+   "producer": "Microsoft® Word 2013"
+  },
+  {
+   "file": "025.pdf",
+   "member": "Q22026/PREMIER AMERICA CREDIT UNION/Agreement and Disclosure-Final-581649_3_068eq00001PmSKrAAN.pdf",
+   "sha256": "1a6bd05dbe46ce637d6cfef2d1651dd4c694b806ec2af3a5de213dff704e9bf0",
+   "pages": 9,
+   "producer": "Adobe PDF Library 20.5.75"
+  },
+  {
+   "file": "026.pdf",
+   "member": "Q22026/FIRST HAWAIIAN BANK/Prvt Bnking PR_Final 040726-265163.pdf",
+   "sha256": "fbf5e5e079a489937b9fdc6eb1ccf5e5a57fb8c2147cbfcd0ce597805009b0a4",
+   "pages": 6,
+   "producer": "Power PDF Create"
+  },
+  {
+   "file": "027.pdf",
+   "member": "Q22026/ZEAL CREDIT UNION/Visa Application Agreement and Disclosure-255684.pdf",
+   "sha256": "8688207151fb3afcd1134e5231c3f46bf8cc40b12532cccfe2516d8cc1fa99d6",
+   "pages": 9,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "028.pdf",
+   "member": "Q22026/CREDIT ONE BANK, NATIONAL ASSOCIATION/CreditOneBankCreditCardAgreements 06.30.2026-617076.pdf",
+   "sha256": "cd89d5e03dd532f9fb317c04d163204fdc6be3fab469cd5438c07e0a7b897a1a",
+   "pages": 492,
+   "producer": "Adobe Acrobat (64-bit) 26.1.21691"
+  },
+  {
+   "file": "029.pdf",
+   "member": "Q22026/TRUWEST CREDIT UNION/06.03.2024 - CC Account Opening Disclosure-451967.pdf",
+   "sha256": "bfbe48a86bdbc1e413ef116505ba178c1cbf7019113945c1aa382145a2307c53",
+   "pages": 4,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "030.pdf",
+   "member": "Q22026/OREGON STATE CREDIT UNION/Visa_Credit_Card_Agreement_and_Disclosure_FVPS-256383.pdf",
+   "sha256": "84c59c56f1c69d177a3a36253fa4f729dcea46d6003f5490069196f7c73fcec5",
+   "pages": 3,
+   "producer": "Adobe PDF Library 21.5.80"
+  },
+  {
+   "file": "031.pdf",
+   "member": "Q22026/MOUNTAIN AMERICA FEDERAL CREDIT UNION/CC Disclosure w agreement 12.01.22-355540.pdf",
+   "sha256": "82d5e614c4de7e67cc51d6ec98e65d9834064aff3978fe086900d133b3ee4f80",
+   "pages": 6,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "032.pdf",
+   "member": "Q22026/RENASANT BANK - LAWRENCEVILLE BRANCH/Rooms To Go Loan Services Credit Agreement-257677.pdf",
+   "sha256": "71351ea24dbf49a58e5c1e21d9d4cfb7640815447a1d19656a9f713eb32e07d7",
+   "pages": 2,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "033.pdf",
+   "member": "Q22026/Mission Lane LLC/The Mission Lane Visa® Credit Card Issued by WebBank 2026-503819.pdf",
+   "sha256": "ab0460a00f522931341b44f4df3b75992789b3721740cdb30a1ddf206cb1be2c",
+   "pages": 25,
+   "producer": "Skia/PDF m144"
+  },
+  {
+   "file": "034.pdf",
+   "member": "Q22026/Y-12 FEDERAL CREDIT UNION/Visa Consumer Credit Card Agreement-256461.pdf",
+   "sha256": "0f4419dd3468dfd1fb744d2d6317b4ff3fbd9577473ad52cb68e083cf67ab4f5",
+   "pages": 5,
+   "producer": "Microsoft® Word for Office 365"
+  },
+  {
+   "file": "035.pdf",
+   "member": "Q22026/UNITUS COMMUNITY CREDIT UNION/Visa Credit Card Rate Sheet and Initial Disclosure-256635.pdf",
+   "sha256": "3b386f833e1fffd736ec6021703a203392f0f201bbac2b12262f9b7dc048a2c3",
+   "pages": 1,
+   "producer": "Microsoft® Excel® for Office 365"
+  },
+  {
+   "file": "036.pdf",
+   "member": "Q22026/DENALI FEDERAL CREDIT UNION/Visa Credit Card Account Agreement and Disclosures-257924.pdf",
+   "sha256": "4ef7056d56a1fcb06985c434e520c3d0a44e0f6286594f332092876e5e1f6b23",
+   "pages": 2,
+   "producer": "Microsoft® Word 2013"
+  },
+  {
+   "file": "037.pdf",
+   "member": "Q22026/PRIMEWAY FEDERAL CREDIT UNION/Rewards Visa Credit Card Agreement and Disclosures-257774.pdf",
+   "sha256": "eac12452e34b7e58ae1e0101618203819e3aceda19b33153e42a49ff615a6381",
+   "pages": 3,
+   "producer": "Adobe PDF Library 10.0"
+  },
+  {
+   "file": "038.pdf",
+   "member": "Q22026/AMC FS, Inc./Mutual of Omaha Bank Business MasterCard Agreement and Disclosure-257589.pdf",
+   "sha256": "b0e9ceb182d06e9481e6dedb916fbd111d491eaefa0e7b8cb2bc95fec885683e",
+   "pages": 10,
+   "producer": "Adobe PDF Library 11.0"
+  },
+  {
+   "file": "039.pdf",
+   "member": "Q22026/1ST FINANCIAL BANK USA/2_PA027_20220930-317433.pdf",
+   "sha256": "11084c9914cf5edb2e49b09a4aaf5153603970ae3e8ec14e1aae673e17367184",
+   "pages": 1,
+   "producer": "Microsoft® Word 2016"
+  },
+  {
+   "file": "040.pdf",
+   "member": "Q22026/TONGASS FEDERAL CREDIT UNION/Business_Visa_Disclosures-588428.pdf",
+   "sha256": "33a1b4ef1f987a8891650989d43661ea67825328989a554bf5eeff168266a966",
+   "pages": 4,
+   "producer": "Adobe PDF Library 25.1.51"
+  },
+  {
+   "file": "041.pdf",
+   "member": "Q22026/CLEARWATER FEDERAL CREDIT UNION/CC Agreement_app-484838.pdf",
+   "sha256": "4c918f335734ed1652de6726beccd2293dd40d57230be615049d2de5013b163a",
+   "pages": 5,
+   "producer": "Adobe PDF Library 23.6.156"
+  },
+  {
+   "file": "042.pdf",
+   "member": "Q22026/RED RIVER FEDERAL CREDIT UNION/Credit Card Application and Solicitation Disclosure-256608.pdf",
+   "sha256": "507706970acd3b74dd372dc763a698973078ba85b243935a6e4ed5576747bf3f",
+   "pages": 2,
+   "producer": "Adobe PDF Library 20.9.95"
+  },
+  {
+   "file": "043.pdf",
+   "member": "Q22026/M&T BANK CORPORATION/RCC.SCC Combined Schumer and Agreement_2.01.2026-256447.pdf",
+   "sha256": "f61352956b4dc67a36ff7d92be894f9db3671c176a0d8635d5fad45b4c555f7d",
+   "pages": 17,
+   "producer": "Adobe PDF Library 25.1.20"
+  },
+  {
+   "file": "044.pdf",
+   "member": "Q22026/ADVANTIS CREDIT UNION/Consumer Credit Card Application and Solicitation Disclosure -Effective 10.29.2024-497023_1_068eq00000IxsreAAB.pdf",
+   "sha256": "edee46ef29158f8567477bc7714c0d3a55f689e0f44717099e5b4e59c1b28995",
+   "pages": 6,
+   "producer": "Adobe Acrobat Pro (32-bit) 24.3.20180"
+  },
+  {
+   "file": "045.pdf",
+   "member": "Q22026/FIREFLY FEDERAL CREDIT UNION/Visa Platinum Rewards Credit Card Agreement-256891.pdf",
+   "sha256": "03a9d20270b8c90b4749ac63c08a108d7e1c50fec5f5e768faccf97442dea85a",
+   "pages": 4,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "046.pdf",
+   "member": "Q22026/CAPITAL ONE, NATIONAL ASSOCIATION/Credit-Card-Agreement-for-Williams Sonoma Key Rewards Visa-in-Capital-One-N.A.-255649.pdf",
+   "sha256": "002a2cf0f3444dcb58e731d009521e7f87d7b61fae4695c1a6ed6b1c8345e408",
+   "pages": 6,
+   "producer": "Adobe PDF Library 18.0"
+  },
+  {
+   "file": "047.pdf",
+   "member": "Q22026/BLUPEAK CREDIT UNION/Platinum MasterCard Credit Card Agreement and Disclosure-257546.pdf",
+   "sha256": "418bb47aab1c05af57a0543b728ede8176ec93df345cbcf5b36ffe59735f15ad",
+   "pages": 2,
+   "producer": "Adobe PDF Library 11.0"
+  },
+  {
+   "file": "048.pdf",
+   "member": "Q22026/COBALT FEDERAL CREDIT UNION/SACF054W-345870.pdf",
+   "sha256": "a3b82210f6cda998552dcde5027e5f3fce922a92e5b19fc29a0d80c69ecc8bd1",
+   "pages": 1,
+   "producer": "Microsoft® Word 2013"
+  },
+  {
+   "file": "049.pdf",
+   "member": "Q22026/MOUNTAIN AMERICA CREDIT UNION/CC Disclosure w agreement 07.01.22-309356.pdf",
+   "sha256": "5a1b3592781d8f48ea507bcaaaf920c93cbf4ab81e6f59f3c154364efcb22b86",
+   "pages": 6,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "050.pdf",
+   "member": "Q22026/HORIZON CREDIT UNION/Credit Card Pricing Agreement 2.2.2024-488483.pdf",
+   "sha256": "f3237eaf6c5e27a4b7842144e99f96fb7e107a35431035c63805b73d134627ca",
+   "pages": 1,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "051.pdf",
+   "member": "Q22026/FIRST TECHNOLOGY FEDERAL CREDIT UNION/PlatinumMasterCardTruthinLendingDisclosureStatement-321512.pdf",
+   "sha256": "e9b73c380950ac16cc5e4794a159a6fb6804f673e71f457ea6d67fd23190cb0d",
+   "pages": 11,
+   "producer": "Adobe Acrobat (32-bit) 25.1.20756"
+  },
+  {
+   "file": "052.pdf",
+   "member": "Q22026/INDUSTRIAL FEDERAL CREDIT UNION/Credit Card Agreement and Disclosure-257975.pdf",
+   "sha256": "43ee987f6d9ddef5b30282dfa8aacaebb3ceeb8301c48aa3dd0bb2a165679cfc",
+   "pages": 2,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "053.pdf",
+   "member": "Q22026/FIRST NATIONAL BANK OF PENNSYLVANIA/Smart Credit Card Agreement_10.24-255820.pdf",
+   "sha256": "31a2f6d30e2cae5c979f4e75e3fd72676034d66cd19624d56b6f10048e996f13",
+   "pages": 6,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "054.pdf",
+   "member": "Q22026/ALLIANT CREDIT UNION/VisaSignatureCreditCardAgreement102023-269946.pdf",
+   "sha256": "b770319e1cb31ee8d59f4ab94d48fc950061b8aaef20e2997074d262a783da8b",
+   "pages": 5,
+   "producer": "Adobe PDF Library 23.3.60"
+  },
+  {
+   "file": "055.pdf",
+   "member": "Q22026/FIBRE FEDERAL CREDIT UNION/Visa_Credit_Agrmnt_Disc-356012.pdf",
+   "sha256": "9d7989bfb4617ec1d33f2927cfacbcdf27bddcec535219125e364c93df7eb0e3",
+   "pages": 4,
+   "producer": "Adobe PDF Library 11.0"
+  },
+  {
+   "file": "056.pdf",
+   "member": "Q22026/BEACON BANK & TRUST - BERKSHIRE BANK BRANCH/Credit Card Agreement for Secured Cards-257757.pdf",
+   "sha256": "902fe6aff66c7b1d49ed651d62be06e3282c0755033bde14b8afa27eed314113",
+   "pages": 22,
+   "producer": "Microsoft® Word 2013"
+  },
+  {
+   "file": "057.pdf",
+   "member": "Q22026/KAIPERM NORTHWEST FEDERAL CREDIT UNION/VISA Opening Disclosure-559139.pdf",
+   "sha256": "cd960f2d1d6654961f046315a90fb7ecedd65d694b84ea6e1266606ef2c72466",
+   "pages": 2,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "058.pdf",
+   "member": "Q22026/PRIORITY FIRST FEDERAL CREDIT UNION/PFFCU-VISA-Credit-Card-Agreement-564117.pdf",
+   "sha256": "a8fb746a26c029ab0b8a15207e4a6ed4976721cf9ac3b946fcb8c13a47e93533",
+   "pages": 2,
+   "producer": "Adobe PDF Library 11.0"
+  },
+  {
+   "file": "059.pdf",
+   "member": "Q22026/COLORAMO FEDERAL CREDIT UNION/Credit Card Disclosure with Rates Effective 12.26.2025-584823.pdf",
+   "sha256": "764414fc640754a2c64a65ef0944ca87e6c96fad7c3a2838fc0d5730846c54de",
+   "pages": 4,
+   "producer": ""
+  },
+  {
+   "file": "060.pdf",
+   "member": "Q22026/AMERICU CREDIT UNION/AmeriCONNECT+Visa+Secured+Application+and+Solicitation+Disclosure+(MXC10-P-1)-390278.pdf",
+   "sha256": "f489122b50c2a1e9a2c93679a98162bf0337e4799c7a3963e56c7606e5af14ca",
+   "pages": 2,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "061.pdf",
+   "member": "Q22026/BLUPEAK FEDERAL CREDIT UNION/Mastercard_CreditCard_Agreement-270834_1_068t000000YniNyAAJ.pdf",
+   "sha256": "c15fa6073b9c9950366a577e535f702fed2d203290662b199db7278ddc114c79",
+   "pages": 2,
+   "producer": "Adobe PDF Library 11.0"
+  },
+  {
+   "file": "062.pdf",
+   "member": "Q22026/TRUSTMARK BANK/Consumer Credit Card Summary of Terms - 12.11.25-290752.pdf",
+   "sha256": "e7a65186ca0587fb01d0940c9d0eff837a678c99ee1712fbc4747c4a196d8f1a",
+   "pages": 2,
+   "producer": "Adobe PDF Library 24.3.144"
+  },
+  {
+   "file": "063.pdf",
+   "member": "Q22026/SMART FINANCIAL CREDIT UNION/MasterCard or Visa Credit Card Agreement-258022.pdf",
+   "sha256": "b51455827430bb7e4f924d712ee5b43f45f7f9b04ec2758e6beb7b92ccdbd237",
+   "pages": 2,
+   "producer": "Adobe PDF Library 9.9"
+  },
+  {
+   "file": "064.pdf",
+   "member": "Q22026/WELLS FARGO & COMPANY/Wells Fargo Active Cash Card-357807.pdf",
+   "sha256": "ac63bbc1f572b18faba6e2cdb1ed1591728237edce3e457020f85858329ce495",
+   "pages": 12,
+   "producer": "Skia/PDF m108"
+  },
+  {
+   "file": "065.pdf",
+   "member": "Q22026/MID-HUDSON VALLEY FEDERAL CREDIT UNION/Visa Credit Card Terms and Conditions-256908.pdf",
+   "sha256": "7b9441d5a70aa597e726c4f4aeda3df3b42a4a7840ef08ee9ff7882115e2b91b",
+   "pages": 2,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "066.pdf",
+   "member": "Q22026/TINKER FEDERAL CREDIT UNION/4.1.26 Visa Prime Plus Disclosure-257015.pdf",
+   "sha256": "75cebc84d7dc8cb09bf3d34c82d10f712704897bab412b6b774b26e9149f2519",
+   "pages": 5,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "067.pdf",
+   "member": "Q22026/FIRST COMMUNITY CREDIT UNION/VisaClassicSecured Credit Card - Account Disc-Agreement - FirstCommCU - 11-10-25-256397.pdf",
+   "sha256": "f3f34c43791528515eef36a68cba686cd0303c644a9853deac286400315ee7fd",
+   "pages": 5,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "068.pdf",
+   "member": "Q22026/Truist Bank/enjoy-travel-consumer-credit-card-agreement - 070126-268979.pdf",
+   "sha256": "5c65f8a9873508328692b2e982b1f719f74d98258d68f6c00f185b15608974bf",
+   "pages": 19,
+   "producer": "Adobe PDF Library 22.2.223"
+  },
+  {
+   "file": "069.pdf",
+   "member": "Q22026/EASTMAN CREDIT UNION/VISA Cardholder Agmt 010126-306171.pdf",
+   "sha256": "1a91c59d5fa16775144e270bddc9343064c05dd23137cd096b2bfe6fdf550bf6",
+   "pages": 10,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "070.pdf",
+   "member": "Q22026/BRYANT STATE BANK/SHCLR-D-0525(AFTI)-256333.pdf",
+   "sha256": "d64b14ebcc100ac5ddb714bda4c982d60d2b6cc85355a521cefdfcc1c6772ff3",
+   "pages": 5,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "071.pdf",
+   "member": "Q22026/FIRST AMERICAN BANK AND TRUST/CFPB - Consumer Credit Card Agreement-547452.pdf",
+   "sha256": "2210df33142be321d8c5d8bd85c10589d48a9381e0a1bdff91afbfdee00a7bc3",
+   "pages": 1,
+   "producer": "Microsoft® Word 2019"
+  },
+  {
+   "file": "072.pdf",
+   "member": "Q22026/ACHIEVA CREDIT UNION/ACU_MasterCardAgreement_9 2023-256697.pdf",
+   "sha256": "39448313d7d91f67f87d5b9fe048f024dfb19216a3597107215306a84ad25cf9",
+   "pages": 2,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "073.pdf",
+   "member": "Q22026/VILLAGE BANK AND TRUST FINANCIAL CORP./Rewards Card Application Disclosures and Agreement-257628.pdf",
+   "sha256": "b273dba0325c7ac5f2394d05b488d92706469819c4162d82008c6727d1845051",
+   "pages": 12,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "074.pdf",
+   "member": "Q22026/CROSS RIVER BANK/Yendo Cardholder Agreement - 12.5.25 (DE Address update) - Final-596231.pdf",
+   "sha256": "175f599c68e9ba00aa7ba790cc1e8df9671215ebe798c2161a2fb46525e49015",
+   "pages": 10,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "075.pdf",
+   "member": "Q22026/HUGHES FEDERAL CREDIT UNION/Platinum-A-Credit-Card-Disclosure-ML-436714_1_06882000001ZrJiAAK.pdf",
+   "sha256": "4277f2b70507b31395e8b2e1dc6c93e303b2f19bc818a843993609f893464b59",
+   "pages": 1,
+   "producer": "iText 2.1.4 (by lowagie.com)"
+  },
+  {
+   "file": "076.pdf",
+   "member": "Q22026/WILMINGTON SAVINGS FUND SOCIETY, FSB/SIREN Cardholder Agreement & Pricing Information 6.30.26-597622.pdf",
+   "sha256": "bc5a7d180da6dfd78d8780d117ab8db5f9e9dd37c21491bca9ba97e73c9106f4",
+   "pages": 20,
+   "producer": "Adobe Acrobat 26.1.21431"
+  },
+  {
+   "file": "077.pdf",
+   "member": "Q22026/CAROLINA COOPERATIVE FEDERAL CREDIT UNION/CC AGREEMENT & DISCLOSURE VISA SELECT 8.9%-583016.pdf",
+   "sha256": "496dcac459189a538be8249637c98531dce324a759db26a40fc8bb40aa8b6582",
+   "pages": 3,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "078.pdf",
+   "member": "Q22026/DUPAGE CREDIT UNION/dupage-imagine-rewards_truth-in-lending-disclosure-265620.pdf",
+   "sha256": "b901caf2484b70603150aee4d061243f1ea0b9768ef2128ccb0501b48b62fef9",
+   "pages": 6,
+   "producer": "Adobe PDF Library 21.5.92"
+  },
+  {
+   "file": "079.pdf",
+   "member": "Q22026/ZIONS BANCORPORATION, NATIONAL ASSOCIATION/Zions_PB_Premium+AmaZingConsumer_Agreement_2026.03.13-256968.pdf",
+   "sha256": "06cfb3c455a2bb099e763b49fc15663bd70e508151b287fbd0a7c0642611e689",
+   "pages": 13,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "080.pdf",
+   "member": "Q22026/BANK OF AMERICA, NATIONAL ASSOCIATION/Bank of America Customized Cash Rewards Spanish-615675.pdf",
+   "sha256": "ffeecd1f11b611a97972292ab1b0397fd44e0ae93056811a1f853c0ab19be65c",
+   "pages": 16,
+   "producer": ""
+  },
+  {
+   "file": "081.pdf",
+   "member": "Q22026/CLEARVIEW FEDERAL CREDIT UNION/CLEA016CCVariable-268976.pdf",
+   "sha256": "de06eba682a4b142aa60c794519071f420679b860a9bec7fa851d3c73a256798",
+   "pages": 4,
+   "producer": ""
+  },
+  {
+   "file": "082.pdf",
+   "member": "Q22026/FRONTWAVE CREDIT UNION/Visa Credit Card Agreement-257645.pdf",
+   "sha256": "b3cbe708bdb952414b7af3e25f710ae6ba4acb7a5af2577d83736e1ab4d5a83e",
+   "pages": 2,
+   "producer": "Adobe PDF Library 15.0"
+  },
+  {
+   "file": "083.pdf",
+   "member": "Q22026/LAKE MICHIGAN CREDIT UNION/LMCU Visa Credit Card Agreement and Disclosures 01282022-257552.pdf",
+   "sha256": "ef72e3ce58aff016788c50bc21a7c453796f31029249cbd1cfbd0abb4c2c25d6",
+   "pages": 9,
+   "producer": "Microsoft® Word 2016"
+  },
+  {
+   "file": "084.pdf",
+   "member": "Q22026/MICHIGAN EDUCATIONAL CREDIT UNION/MasterCard Rewards Disclosure-366433.pdf",
+   "sha256": "8268cc7cda07de62678b5fb0f3acf84ed97352ba793bce0944e69a496283f7f2",
+   "pages": 4,
+   "producer": "Adobe PDF Library 23.1.96"
+  },
+  {
+   "file": "085.pdf",
+   "member": "Q22026/EECU/Mastercard Credit Card Agreement and Disclosure-256984_3_06882000000oaZrAAI.pdf",
+   "sha256": "8a157d99feeeb0ae78cf8eb0f08b949b13d3c021725275dc983c0e9793ed3a2a",
+   "pages": 14,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "086.pdf",
+   "member": "Q22026/STAR ONE CREDIT UNION/Application and Solicitation Disclosure May 2022-341840.pdf",
+   "sha256": "4cad36fa73b3a9cd800181b078ad5d98c6f286dfc623a16753075a4a348b4d0f",
+   "pages": 2,
+   "producer": "iText 2.1.4 (by lowagie.com)"
+  },
+  {
+   "file": "087.pdf",
+   "member": "Q22026/UBS BANK USA/infinite-cardmember-agreement-blended-335904.pdf",
+   "sha256": "049295b2d1fef103ddc21ae5ed7030fc7f2857dae46d6a8324c7781fc202693f",
+   "pages": 9,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "088.pdf",
+   "member": "Q22026/1ST ADVANTAGE FEDERAL CREDIT UNION/Mastercard Consumer Disclosure-257234.pdf",
+   "sha256": "0288df994d8cad784e291017b4849a43cd0ab899446c484385208073c2c5db2f",
+   "pages": 3,
+   "producer": "Acrobat Distiller 20.0 (Windows)"
+  },
+  {
+   "file": "089.pdf",
+   "member": "Q22026/APL FEDERAL CREDIT UNION/VISA CLASSIC ACCOUNT OPENING DISCLOSURE-562770.pdf",
+   "sha256": "eadc1c8d5f0bfbf87197dab5dac90c3b984f4c19a5c8af0b6b8318e628adc486",
+   "pages": 2,
+   "producer": "Adobe PDF Library 22.3.86"
+  },
+  {
+   "file": "090.pdf",
+   "member": "Q22026/HILLS BANK AND TRUST COMPANY/visa-platinum-credit-card-agreement (1)-535273.pdf",
+   "sha256": "869cc3cb5863aa11fd68f8fc63b0992453b4d68e55e01d491d6fff9bf7950b3c",
+   "pages": 6,
+   "producer": "Adobe PDF Library 24.2.207"
+  },
+  {
+   "file": "091.pdf",
+   "member": "Q22026/SOUTHWEST AIRLINES FEDERAL CREDIT UNION/SWST016FRB Web-392541_1_068820000017wQ4AAI.pdf",
+   "sha256": "c64175cd880c95763390f81fc7a7ab6886037da9f78f703943b7559926c958db",
+   "pages": 9,
+   "producer": ""
+  },
+  {
+   "file": "092.pdf",
+   "member": "Q22026/ASSOCIATED CREDIT UNION/Pricing Addendum (Shumer Box Disclosures)-256307.pdf",
+   "sha256": "afcf90d446dc1988ad37bfee8aa062ae50162e5a689abb2567edc87149115443",
+   "pages": 12,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "093.pdf",
+   "member": "Q22026/FIRSTBANK PUERTO RICO/Credit Card Disclosures- Business-257749.pdf",
+   "sha256": "4a35f618b5018b49a030b0899c13a23ce90296d92ee2762eedf4b0aab4d9712d",
+   "pages": 3,
+   "producer": "Microsoft® Word for Microsoft 365"
+  },
+  {
+   "file": "094.pdf",
+   "member": "Q22026/OPERATING ENGINEERS LOCAL UNION #3 FEDERAL CREDIT UNION/Visa Application and Solicitation Disclosure-255582.pdf",
+   "sha256": "d3b8f25f8a1b75efb5991b7bb00048f39e5f28e0501d9e42cf7e09e0bdf56b8f",
+   "pages": 4,
+   "producer": "Adobe Acrobat Pro DC 19 Paper Capture Plug-in"
+  },
+  {
+   "file": "095.pdf",
+   "member": "Q22026/HANCOCK WHITNEY BANK/Platinum-Tabular-421808.pdf",
+   "sha256": "1cce7dbae00a0ee7160cc6ae61736c360a772d6b7a0285ec2d6296e8299dba53",
+   "pages": 1,
+   "producer": "Adobe PDF Library 17.0"
+  },
+  {
+   "file": "096.pdf",
+   "member": "Q22026/ARKANSAS FEDERAL CREDIT UNION/Arkansas FCU 8.1.26-59270.pdf",
+   "sha256": "70692187a0350d3b9db9a03ca81de50de82dc6c69133fc43ba827832b423936f",
+   "pages": 7,
+   "producer": "Adobe PDF Library 20.5.118"
+  },
+  {
+   "file": "097.pdf",
+   "member": "Q22026/HUNTINGTON NATIONAL BANK, THE/Huntington Cash Back Credit Card Agreement-377723.pdf",
+   "sha256": "4f82725c13595d579339d1cf1a14455df5996e6bae509e36c9cec5a8d9256861",
+   "pages": 12,
+   "producer": ""
+  },
+  {
+   "file": "098.pdf",
+   "member": "Q22026/TECHNOLOGY CREDIT UNION/Visa-Credit-Card-Agreement-1-29-2024-560073.pdf",
+   "sha256": "00b0bba4fd61fd883606ca6ba982bb4784b2f811ea4f7ef23dc3d164a25caa7e",
+   "pages": 6,
+   "producer": ""
+  },
+  {
+   "file": "099.pdf",
+   "member": "Q22026/BARCLAYS BANK DELAWARE/GapCobrandSCA_073026-306167.pdf",
+   "sha256": "5e913ac8c7c2d93eed77e55c86dc2adf95b7a48fed1cbd5ec91a02dc83328a98",
+   "pages": 11,
+   "producer": "Skia/PDF m150"
+  },
+  {
+   "file": "100.pdf",
+   "member": "Q22026/SPOKANE TEACHERS CREDIT UNION/MasterCard Credit Card Agreement-256881.pdf",
+   "sha256": "9a1d955d8967d70cbdd6486871526ed6b47a02a2e38c74243cbbdd46f40f3bf9",
+   "pages": 4,
+   "producer": "Adobe PDF Library 21.1.174"
+  }
+ ]
+}

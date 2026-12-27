@@ -1,0 +1,61 @@
+tool,file,expect,type,result,rules
+horn,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,silent,
+outloud,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,fail,TAG-002 TXT-003
+page,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,fail,ISO 14289-1:2014:7.18.5:1 ISO 14289-1:2014:7.1:3
+pdfa11y,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,advice,UA-16-003
+uacheck,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,advice,body-text-not-artifact
+verapdf,PDFUA-Ref-2-01_Magazine-danish.pdf,good,,silent,
+horn,PDFUA-Ref-2-02_Invoice.pdf,good,,silent,
+outloud,PDFUA-Ref-2-02_Invoice.pdf,good,,advice,LNK-010
+page,PDFUA-Ref-2-02_Invoice.pdf,good,,silent,
+pdfa11y,PDFUA-Ref-2-02_Invoice.pdf,good,,silent,
+uacheck,PDFUA-Ref-2-02_Invoice.pdf,good,,advice,body-text-not-artifact link-like-text-tagged-link
+verapdf,PDFUA-Ref-2-02_Invoice.pdf,good,,silent,
+horn,PDFUA-Ref-2-03_AcademicAbstract.pdf,good,,silent,
+outloud,PDFUA-Ref-2-03_AcademicAbstract.pdf,good,,advice,ORD-001 TXT-004
+page,PDFUA-Ref-2-03_AcademicAbstract.pdf,good,,silent,
+pdfa11y,PDFUA-Ref-2-03_AcademicAbstract.pdf,good,,fail,UA-02-003
+uacheck,PDFUA-Ref-2-03_AcademicAbstract.pdf,good,,silent,
+verapdf,PDFUA-Ref-2-03_AcademicAbstract.pdf,good,,silent,
+horn,PDFUA-Ref-2-04_Presentation.pdf,good,,silent,
+outloud,PDFUA-Ref-2-04_Presentation.pdf,good,,advice,LNK-004 ORD-001
+page,PDFUA-Ref-2-04_Presentation.pdf,good,,silent,
+pdfa11y,PDFUA-Ref-2-04_Presentation.pdf,good,,advice,UA-16-003
+uacheck,PDFUA-Ref-2-04_Presentation.pdf,good,,advice,body-text-not-artifact note-label note-referring-link text-contrast
+verapdf,PDFUA-Ref-2-04_Presentation.pdf,good,,silent,
+horn,PDFUA-Ref-2-05_BookChapter-german.pdf,good,,silent,
+outloud,PDFUA-Ref-2-05_BookChapter-german.pdf,good,,advice,LNK-004 ORD-001 TBL-014
+page,PDFUA-Ref-2-05_BookChapter-german.pdf,good,,fail,ISO 14289-1:2014:7.18.5:1 ISO 14289-1:2014:7.1:3
+pdfa11y,PDFUA-Ref-2-05_BookChapter-german.pdf,good,,fail,UA-02-003
+uacheck,PDFUA-Ref-2-05_BookChapter-german.pdf,good,,silent,
+verapdf,PDFUA-Ref-2-05_BookChapter-german.pdf,good,,silent,
+horn,PDFUA-Ref-2-06_Brochure.pdf,good,,silent,
+outloud,PDFUA-Ref-2-06_Brochure.pdf,good,,advice,LNK-004
+page,PDFUA-Ref-2-06_Brochure.pdf,good,,silent,
+pdfa11y,PDFUA-Ref-2-06_Brochure.pdf,good,,advice,UA-16-003
+uacheck,PDFUA-Ref-2-06_Brochure.pdf,good,,advice,text-contrast
+verapdf,PDFUA-Ref-2-06_Brochure.pdf,good,,silent,
+horn,PDFUA-Ref-2-07_FormalDocument.pdf,good,,silent,
+outloud,PDFUA-Ref-2-07_FormalDocument.pdf,good,,advice,LNK-004
+page,PDFUA-Ref-2-07_FormalDocument.pdf,good,,silent,
+pdfa11y,PDFUA-Ref-2-07_FormalDocument.pdf,good,,advice,UA-16-003
+uacheck,PDFUA-Ref-2-07_FormalDocument.pdf,good,,advice,body-text-not-artifact
+verapdf,PDFUA-Ref-2-07_FormalDocument.pdf,good,,silent,
+horn,PDFUA-Ref-2-08_BookChapter.pdf,good,,silent,
+outloud,PDFUA-Ref-2-08_BookChapter.pdf,good,,advice,LNK-004
+page,PDFUA-Ref-2-08_BookChapter.pdf,good,,fail,ISO 14289-1:2014:7.18.5:1 ISO 14289-1:2014:7.1:3
+pdfa11y,PDFUA-Ref-2-08_BookChapter.pdf,good,,fail,UA-10-001
+uacheck,PDFUA-Ref-2-08_BookChapter.pdf,good,,advice,body-text-not-artifact
+verapdf,PDFUA-Ref-2-08_BookChapter.pdf,good,,silent,
+horn,PDFUA-Ref-2-09_Scanned.pdf,good,,silent,
+outloud,PDFUA-Ref-2-09_Scanned.pdf,good,,fail,TBL-010
+page,PDFUA-Ref-2-09_Scanned.pdf,good,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,PDFUA-Ref-2-09_Scanned.pdf,good,,advice,UA-16-003
+uacheck,PDFUA-Ref-2-09_Scanned.pdf,good,,advice,document-language-names-known-language tagged-content-stays-on-page
+verapdf,PDFUA-Ref-2-09_Scanned.pdf,good,,silent,
+horn,PDFUA-Ref-2-10_Form.pdf,good,,silent,
+outloud,PDFUA-Ref-2-10_Form.pdf,good,,silent,
+page,PDFUA-Ref-2-10_Form.pdf,good,,silent,
+pdfa11y,PDFUA-Ref-2-10_Form.pdf,good,,silent,
+uacheck,PDFUA-Ref-2-10_Form.pdf,good,,silent,
+verapdf,PDFUA-Ref-2-10_Form.pdf,good,,silent,

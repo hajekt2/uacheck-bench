@@ -1,0 +1,1344 @@
+{
+ "title": "Generated defect set of uacheck",
+ "licence": "Apache-2.0",
+ "source": "https://github.com/hajekt2/uacheck/tree/v0.1.0/scripts/conformance/defectset",
+ "generator_url": "https://github.com/hajekt2/uacheck/archive/refs/tags/v0.1.0.tar.gz",
+ "files": [
+  {
+   "file": "base-report.pdf",
+   "sha256": "e2dcf065582604fa794f63c188dc0691c0bb8050d18fa079023f6160ce4b8010",
+   "expect": "good"
+  },
+  {
+   "file": "base-letter.pdf",
+   "sha256": "5acddf464221025a01a70ba9336a08b04f41c9705e95d51bc306122b965ca46b",
+   "expect": "good"
+  },
+  {
+   "file": "base-form.pdf",
+   "sha256": "b948602cb348dc943885a124eaedf1db1fa8c7c900c21655aa4bf6466d87494f",
+   "expect": "good"
+  },
+  {
+   "file": "base-manual.pdf",
+   "sha256": "76c08049f19d818d38f6aca42588bdd8339dddc6874b449a8ee3295d8c2d07ec",
+   "expect": "good"
+  },
+  {
+   "file": "base-mixed.pdf",
+   "sha256": "d20fa8f069fd488f66ae1c45ad2e1b9193fc84d91146f07f9699e0c52728728b",
+   "expect": "good"
+  },
+  {
+   "file": "base-fonts.pdf",
+   "sha256": "113f87693cc556c26669f93303c8222c1659fe2f3846d7aec360b78883e5e192",
+   "expect": "good"
+  },
+  {
+   "file": "base-secure.pdf",
+   "sha256": "5b0e6479197f5300e3cad6630c739d8ac3fc4e21cddcdd125b4c64f3dc2162f5",
+   "expect": "good"
+  },
+  {
+   "file": "base-nolang.pdf",
+   "sha256": "5e652c6831242b4b8b3ee513acc8ad5a20f83373af2465907c32bc13ba7c3891",
+   "expect": "good"
+  },
+  {
+   "file": "annot-untagged.pdf",
+   "sha256": "f1d722b007c849dbf7ad22fbb6ebd92dd235ff238581cd1d0324e032fe343643",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "annot-in-p.pdf",
+   "sha256": "dc59dbd53f0077c91b6e3fad45a48447b2429b24534ae13ccb8d7fb5d1983763",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "annot-no-contents.pdf",
+   "sha256": "dfbb6d489f21077e4c386677ba53a558117806f40e826f36d020041a99bb1cd0",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "annot-no-contents-two.pdf",
+   "sha256": "1af33f29d0b9c595fd4d6e9a210e79140372a11f047cdc25d1f706490807d50b",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "annot-unknown-subtype.pdf",
+   "sha256": "a6d0e63bbc0ced4a1ef437362bb08862d83de63c3f4b5267bcc597132660ac54",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "annot-trapnet.pdf",
+   "sha256": "951c39b017adab4f04fcbfd1a91c56df66f425f9b3cb68b4d3e21784a378dbec",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "tabs-missing.pdf",
+   "sha256": "feb5f98cdb19ebac08c973b5590a877be61494e541ac9aa7d49aa04603c24ef7",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "tabs-r.pdf",
+   "sha256": "85516dd22ca64f4974492dbbc4f6bb3dedfbb42982c574b18fdd51525349a6ee",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "widget-no-tu.pdf",
+   "sha256": "05bce158e0c29bbc3104928f8a7942fa8fd0bdfe4cf615fb3c1c89f246eb71e0",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "widget-no-tu-parent.pdf",
+   "sha256": "d78fb9aa2d27b81353d19b24ec7bc161054fc742d97b022945c083f1068a0a2f",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "widget-no-tu-two.pdf",
+   "sha256": "b498aea6629ca553ab3f5f0e9b6b6f6a4f6e0ac8e6b9a184fffc2770d0f24e21",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "widget-in-p.pdf",
+   "sha256": "b633a6d2350b9b8c946a6c911c4ca995b1e47fe5411441a54166032043559585",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "widget-untagged.pdf",
+   "sha256": "eda705eaf38bfd4ed6dec3b69d5425db53f02519fca59879345eb56fbb2f47ef",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "form-extra-child.pdf",
+   "sha256": "8c3c1c89b10161c901a624122863bfebd2bd2cb4fc58bdec01f7445d1cf25e17",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "link-in-p.pdf",
+   "sha256": "1393da5a860a1ed5cb7b8e070be7f4b30b5e68c673cd16adbf883651ea766966",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "link-untagged.pdf",
+   "sha256": "77a93ca0aa03f3c326bc49a007a59bc5e170bddc48cf8b09df8e57984274cd5f",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "link-no-contents.pdf",
+   "sha256": "c0d22ebb0cb8986e733563e672d9c3b621853e6f006d74e3ad2231983ca1aeed",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "link-no-contents-two.pdf",
+   "sha256": "864096c040a93457db2374e5acab8ce6aa3b2c33df166704fb0e70ad7655ec1e",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "link-alt-not-contents.pdf",
+   "sha256": "ddab92e69cbf1f2de0675fd6162a699506fe88949293ce9454d2b7c4b807ed00",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "media-no-ct.pdf",
+   "sha256": "970021dcb2d980a36290c7b1eea21796c2485301d3595a143672bf65cbbed918",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "media-no-alt.pdf",
+   "sha256": "5031c40a4423c4765fe42a01a68b9e7aad5cba4e7b4a4f848939b39f73410074",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "printermark-tagged.pdf",
+   "sha256": "f55ad9a7323f27d6562b8839e04f8427e82c7b614e1dd54580314ce430ea4008",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "oc-config-no-name.pdf",
+   "sha256": "3af2d538f04552d88c3a982c5463968d9d57e0c24d3cf9de9a7a81de792bfec5",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "oc-config-empty-name.pdf",
+   "sha256": "43f4e90c60756f83266be83a3779befbe01693734ce4faf9d7087039b1b34b9c",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "oc-default-no-name.pdf",
+   "sha256": "b2bc2e2884b15ab59f98574d5165670c2d7b103abb51f6ed2bf75b8fba8e10a2",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "oc-as.pdf",
+   "sha256": "3103774118fed64d7353c05c12bd67d5d793cad30d645ff85f29f2259837c244",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "file-no-uf.pdf",
+   "sha256": "f6b6c6afbc2debdab1a66dad0069973c3cc10501efec7918bbd38420b0a53aeb",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "file-no-uf-two.pdf",
+   "sha256": "fa96a8313b8e209dfa670c8a03c8bea4d9d26924eceb4922bf1eeb230ff200f7",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "file-no-f-annot.pdf",
+   "sha256": "a36cb883e777ad3febfbfc6f431c49de58d46852dd17573d811bd55b7293dd4b",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "xfa-dynamic.pdf",
+   "sha256": "5a8ef23000b13314a790ed2ac88724479f861716561d8afc614891e929dfd72e",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "security-bit10.pdf",
+   "sha256": "b0049c0ae2cfc041c2da2be2a86b9dab816f2de100c3477b1a0238cc63ba0f20",
+   "expect": "bad",
+   "base": "base-secure.pdf"
+  },
+  {
+   "file": "xobject-reference.pdf",
+   "sha256": "8a91ba2ddbedc2a4eb68e3b4efb880652c98543b9cab70b2b1386e999d24f5e3",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "xobject-mcid-twice.pdf",
+   "sha256": "b598fb2ff6ef5bd07f13efbb3278264b926fea6e0cf2f23899b661530d8aa778",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-cmap-ordering.pdf",
+   "sha256": "ecb6848ff947503cafcf510e603f8c531c5dff83cf1622ca2f92e3310f337f23",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-cmap-registry.pdf",
+   "sha256": "23387dd4d82218fa158ef59673ccd5dd4236d735f5c122d2f73afc9973e52e5a",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-cmap-supplement.pdf",
+   "sha256": "b60110292716fa11dcfb8f3b643f5f7c31fbb2c40058c7cde5b0ba7f1f870d93",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-no-cidtogidmap.pdf",
+   "sha256": "37ee149b6f30622e580cf640548f75c6da136122c8f8765c6cef19693a4c317f",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-bad-cidtogidmap.pdf",
+   "sha256": "d9871fc636a7b83a97bb048049f20c57d92936408af1b789cc1f8f2ef87fbb21",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-cmap-not-embedded.pdf",
+   "sha256": "99b3029bc88b2a1d4095135a88787fcd63aadc3cba4b2df5762e61fda749f088",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-cmap-wmode.pdf",
+   "sha256": "2ba8b296829487255416c3cadfc0fa764b70e71f833c35db33002a1b0f1e58bb",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-cmap-usecmap.pdf",
+   "sha256": "a3e16ccbbef3f5d6392e6b80910162d0a0a1a8517e77e0cff1cb8eb602426eb0",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-not-embedded.pdf",
+   "sha256": "baf2681f9f65cbf2c6f1d59d08929a3ae2d2a53c8082a5cc1e0a0e85a2054b81",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "font-cid-not-embedded.pdf",
+   "sha256": "7a0346c9cf57a6778352cb1bb3b39c265a73eadf71e47ef22b60511b5530532f",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-standard14.pdf",
+   "sha256": "a843ee0a91142a5827935a74f39546cde1978756f64b89d97db339b8e29ea99f",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "font-glyph-missing.pdf",
+   "sha256": "4d199d6176cf1c530cfcdf3ae7e9119db05289b42375552ce595aaeed86a8c17",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-glyph-missing-t1.pdf",
+   "sha256": "7d3601e244125d741d99ce227452ee6558231d8ad2e3e8ba32776a07c78fac07",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-charset-incomplete.pdf",
+   "sha256": "c4a74d18005714381f19135c020fdab56d89afca993bbe7c1013be7b29ba1887",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "font-cidset-incomplete.pdf",
+   "sha256": "6e83036bab9dda93b3f6a09b67402010cdd8b168405ac33f8d224b34d329f687",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-width.pdf",
+   "sha256": "b6269da75a467377b95c7420f648462c09f21a27d9fcfc03726901e2d2359436",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "font-width-cid.pdf",
+   "sha256": "a09f50644465dce507a6aa8be4f08d643b37a51e3e07e4d898d0651fad44c2df",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-width-t1.pdf",
+   "sha256": "8b4568252c6239a8528a9f60385ea64f8921576a6a27f5d0585bc1ab3bceb336",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "font-width-small.pdf",
+   "sha256": "19a40de4d1aa84dba44b6a91b8f47107f29e3f7cffdbaf42b852acfdba776bc8",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "font-tt-only-symbol-cmap.pdf",
+   "sha256": "b36ae05fedf3e6ad8de0fd1bd936e7f811c40e202ab6c689c416e62e7e4c63a0",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-tt-lookup.pdf",
+   "sha256": "d4312143d27df8323b58e4ab14b9e77c3ef7aed775fafe1ddc6d0baf9582a9d9",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "font-tt-no-encoding.pdf",
+   "sha256": "01929d0f8058828acf3e6103b01685f1f5ae34802e56b3b9c3c975e11f347b79",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "font-tt-no-baseencoding.pdf",
+   "sha256": "96cf1271288668cb536ce1eeb50bdaf8058179b898476a030a3c305e67b1c269",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-tt-standardencoding.pdf",
+   "sha256": "cc1972ccb1f2ec2f4168391eaf3a48337ecca52a32dfee12349415b05a1f86ac",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "font-tt-differences-name.pdf",
+   "sha256": "0aa1c6a89fdb1ad4e26280f54a7273bc862a7e2c833b47d376b6c6f8261f4db2",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "font-tt-differences-cmap.pdf",
+   "sha256": "b60ddf85cd2b4b9e2cb276f4f4cb7c192f3bc3463b410e4c832dae8ab74e8454",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-symbolic-encoding.pdf",
+   "sha256": "135b38f4f9e07595804a73647eaa52394caffb877028c70a8f77b2be61ee22be",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-symbolic-no-cmap.pdf",
+   "sha256": "292f0854ab791a2e89d82d8adce8062317ec6d46c2ce02ed84abe9a157d26a8d",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-symbolic-cmaps.pdf",
+   "sha256": "479901b689ce58917b6f41cdea700ae40d25e2fb4acc2bf557f3b69c131034fc",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-no-tounicode-cid.pdf",
+   "sha256": "3d5acafe65888b192f1b581e8686c042796e08b2239b4505bb3d0a6db9d99d9b",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-no-tounicode-cmap.pdf",
+   "sha256": "cb43c4ba06b782299912cc87484f6784f115cdf4075e3edb57e780d047569683",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-no-tounicode-symbolic.pdf",
+   "sha256": "7977b1b25aed734e92ba0a2dc73c0a146d524f5194a6f1fbc4e4ace0622a4f45",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-no-tounicode-t1.pdf",
+   "sha256": "5b1e548803772d847675eccf8cd91352776d07a2c6d7903b39a081d84929f91f",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-tounicode-gap.pdf",
+   "sha256": "eddc9777c2e8e2fb741c06fcdfbe6d732540243dad993e435738ed4bee051aef",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-tounicode-zero.pdf",
+   "sha256": "0b491c3f08bfff1a84d6a39f8a3728d71949139953ae438a4187d01fd73ea36b",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-tounicode-bom.pdf",
+   "sha256": "aabe96a168f3cbb0db65c45f8094b768645a435afbd015cfc36630b9f5e895e8",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "font-tounicode-fffe.pdf",
+   "sha256": "ef869eaac490c5465c8dc50a7f04d9140af7ba6c3fa389c88c85237f7d9e98b1",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-tounicode-zero-unused.pdf",
+   "sha256": "42d210af40e5b351bc56b6afa69d00719a3ef79f6a8ad140435361f2e2d8a938",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "font-notdef.pdf",
+   "sha256": "e61cb44ab2550599abe6cfd1d682391dd98a6ef88f593d2f3893ce618560c5f6",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "font-notdef-invisible.pdf",
+   "sha256": "79bd22c826ec8c69a061710ba93bb40d845699ebc557a8eb92120127be4b7aaa",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "doc-no-markinfo.pdf",
+   "sha256": "13fb45503689c8536999246efe204ff8917808d223fad437e3dce30a8baa74c6",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "doc-marked-false.pdf",
+   "sha256": "3e740d171c53e5e65a99a6d059494bc8aa73cd00bd4196d7f29919c049b48960",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "doc-no-struct-tree.pdf",
+   "sha256": "08084f41858345e5c716e31c75b4df9b8781eae57d9423edd33c6156f32266db",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "doc-no-metadata.pdf",
+   "sha256": "bf2d1fad071e68198818816da9133bdd44edfba66437efaa999a315b9c643091",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "doc-no-ua-id.pdf",
+   "sha256": "2a54c6da612b55b496257b07528ec0c33fa13035b4f6b46653b3eb9de8320b88",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "doc-ua-part-3.pdf",
+   "sha256": "5512320ea2712851479e71c71fbe34c45159319f3fe64ea36eeba9651a926c9e",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "doc-ua-prefix.pdf",
+   "sha256": "c0f1ba0951142d676e2c5d146963d4401c72d81ea4ad0a0471c0b794deec913f",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "doc-no-title.pdf",
+   "sha256": "436dd11fbc437c739f35080a46f8e8b5dfe6f8b04ea191092397cfb71278091f",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "doc-displaydoctitle-missing.pdf",
+   "sha256": "69bd546cc543058d2d1b7dc0309199c68b9ace2ef0030f545df80ca0df89d82d",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "doc-displaydoctitle-false.pdf",
+   "sha256": "44d0004c3ede43d0674b4d0ec89e84539ef813619749328e448a6af0acec27f6",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "doc-suspects.pdf",
+   "sha256": "a4d44d5cd9875d0160bba4bfcd3a5232e4c1f6d8e5f6d49db1215c05337144b4",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "elem-no-parent.pdf",
+   "sha256": "91699a48a3dfaad5bd6b1f5fdc86ce4ca041462af6c6f76f7f0378fcf17b2c9c",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "lang-text.pdf",
+   "sha256": "cc62c209907cc1f5a2b6c19714bf1743bca0afc727f802694bdb3ebe68327914",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-text-two.pdf",
+   "sha256": "d6241a2f6daeb8c6677699b4d9cd41fb415d9a0325fc051a1a69708fe7c46dcd",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-alt.pdf",
+   "sha256": "40891ab8c07c40b0a96b8ae5d7a97e426a1ba8f02ad9e1b99dfb92a3514abe1e",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-actualtext.pdf",
+   "sha256": "83cbf4294d5d97e49248d6014c6b5e4a1a6f0a2f9ef612e0e9ab27577c4b99ff",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-outline.pdf",
+   "sha256": "0577e8c87e4ca3a76215bad77d93b224de39c98201563f29dc44ea1332c214c1",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-contents.pdf",
+   "sha256": "f5afae46eb4e64cebfd5b40c796710972493373f453c896bee2187029d04cee6",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-tu.pdf",
+   "sha256": "17591965819b463119be3798a130002df4e49ece1a189e59c6b0575d21be93b9",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-title.pdf",
+   "sha256": "2bb21795bafdb39fa850f6ed1259c20d4837c9852ed01d7271e68e8e8f49f476",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-expansion.pdf",
+   "sha256": "aada8a0b19446c8134bc4003ba5580b9e931895231db85d76209e616356cb125",
+   "expect": "bad",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "lang-bad-code.pdf",
+   "sha256": "4b4170bbdb908acef0361d559c31393143de251ab7a47c18e6721c07a3d9cf61",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "lang-bad-code-mc.pdf",
+   "sha256": "081fa644e3b9f505c90ce2841ff8000dbac859dae91aeb08bd55f48556191df8",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "tag-text-unmarked.pdf",
+   "sha256": "4e544d482cf560a6686949add164b91d89f4e54b10d3b094559d82d4af21d56a",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "tag-text-unmarked-two.pdf",
+   "sha256": "7cbe93c5afa46d444a9b9c6026b764d556df3447e37beaf85295d137d6a15a48",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "tag-path-unmarked.pdf",
+   "sha256": "9ed16c67235e3258cc7a25ea53ee41c8c6dc02a49541b2144c10dab6244a5e6d",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "tag-image-unmarked.pdf",
+   "sha256": "e2e157c21ea48fc11d3428d533504f987824cd49dd0e810c3f8410c3781545ad",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "tag-shading-unmarked.pdf",
+   "sha256": "15f97011fdb05a733096a0d384422bf61a7925d204776acf23e469952da14254",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "tag-form-unmarked.pdf",
+   "sha256": "724eb31b54368e34d4ae901c0b8c9b907e3eef9b26a61306f00df96269fc0a36",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "tag-inline-image-unmarked.pdf",
+   "sha256": "e86108a5c90f8f586bc94dda2f22dbfd0e5e4f97c5438a2c6b3af3c9532cc905",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "tag-artifact-in-tagged.pdf",
+   "sha256": "4ff09a15bf4c164c9697b4824dd3125af5cac168794dc143e0647898a09c1fcc",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "tag-artifact-in-tagged-form.pdf",
+   "sha256": "b86885d3530af028afe7b66c8e79d24baaa6297db8fc1f751e1333868dff5ac4",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "tag-tagged-in-artifact.pdf",
+   "sha256": "2bbc97e21a461d86c5327a3ebb47f7b81746eb74bdfa73517675300592d0b3e5",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "tag-orphan-mcid.pdf",
+   "sha256": "9c77a8f0686ab6addf5dca75fa31a82f695949d19c2e9d1cfccb0af7d99fcb70",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "tag-plain-bmc.pdf",
+   "sha256": "172fc6e1e01c6ce6dd215976dee219e32d873319bf9552ab92d54cb6c434f5e2",
+   "expect": "bad",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "role-unmapped.pdf",
+   "sha256": "df0ae900cb34c9c09bf8cfc078e0e0fa956dffba96e1e976e9e4d75a3802a8fc",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "role-unmapped-two.pdf",
+   "sha256": "3ca04da55a5f5b5aef19ecd8f8a9b2bd3b0fb1df5adc3f106bdb5d5eeb1e63c3",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "role-chain-open.pdf",
+   "sha256": "617ede7808033b0cf848c47b0363c2873032ee82eeb22130aaa25639859181ae",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "role-circular.pdf",
+   "sha256": "d8f35610622cab87b7a6af769e362dc86e097d714a281e0863148f30de7f57f8",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "role-standard-remapped.pdf",
+   "sha256": "d001191e6d0bd7f826ade7c457309ff111063a13c5977b8ee887a9b10b82c7fe",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "role-h7-unmapped.pdf",
+   "sha256": "d2b4c9e7c59db0717aa37267cfb2600b26d74ef4eb880729394bb8928cd60fb8",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "role-pdf2-type.pdf",
+   "sha256": "a979f46e3a25d12595f244effbde531616ff5d94f86080bbb1d20c6c50ae085c",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "head-first-h2.pdf",
+   "sha256": "13a83dd7578c9bae3532a44af449d83fad4850059ab167b6faf47e53a2aa1842",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "head-skip.pdf",
+   "sha256": "cc7b46b188bfad9181264640ce40b89a25e348ef6b6c8e6aae287c30ce7b7b81",
+   "expect": "bad",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "head-skip-late.pdf",
+   "sha256": "430b0593a96a4376f19f6331fd05964e9092dfae8bc9a6725c9e2e285ee30f40",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "head-skip-rolemap.pdf",
+   "sha256": "a91381c0a47b0f4e278b69121f66a32204227ec9366ca283481466ab722ab036",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "head-skip-h7.pdf",
+   "sha256": "8966f1c25cf1ebfbc8f80db06761349e3cfe98dc62b864862cafee47e543bedc",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "head-mixed.pdf",
+   "sha256": "d76618705a875842a60b9addc9366846d95c8e296125e298edcea4d985148777",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "head-two-h.pdf",
+   "sha256": "4cc277959e123459c1d92bfaa6bc2dbdaffb3b44bcad8e5018642e371c21f1bb",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "table-no-scope.pdf",
+   "sha256": "36ecc7ebf4fb7411bec956329f1c9973df708266a2984c62f1525c77fb34919c",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-no-scope-two.pdf",
+   "sha256": "26bfda0f84a53d4bc0eff5e60d530d5443948bb051e749e81a780039a0ba470a",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-headers-dangling.pdf",
+   "sha256": "2fd2071f0ba97c27849bcb917865fef3a1c6d471c8954c2af184d43f31936d60",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "table-td-in-table.pdf",
+   "sha256": "29bf4e2f359e59069e9253868ed07a4a00d71ea3fb6caa0c3bcd247a06c60961",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "table-tr-outside.pdf",
+   "sha256": "2e89167156816b26597f55a5a76b452b33166087aa6b0e7f0e788c45d3ecfc18",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-p-in-tr.pdf",
+   "sha256": "972b9c3c383d5a320755d626ad9ba180e9bfbb0fb8aec4a64039b551ab3cf6e9",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "table-two-thead.pdf",
+   "sha256": "645ecea3cfd9a07b87be1d54ed5222aaa46df1659ac5e33a4fdd141a2e986372",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-thead-no-tbody.pdf",
+   "sha256": "58769db6b635643cab1d6291de457a8a8672adde677e71d11166b24020e3a0f4",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-caption-middle.pdf",
+   "sha256": "9910f255408ea5054022176c6ff5c20fe2db05bb10f5bc324ce53a89296f7623",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-p-in-tbody.pdf",
+   "sha256": "c20196116b70b2ff4c452807ced7611eac90adfa643c722baa6059be46010e09",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "table-th-in-thead.pdf",
+   "sha256": "ee5319dee800d6f911e4815f314ae38934bd1110efd4a86977f5782579984b46",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "list-li-outside.pdf",
+   "sha256": "55be4d0b49a470fb996d66ca1d5bba921debfa2b59b482f735f4f7c57f27fd96",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "list-p-in-l.pdf",
+   "sha256": "5e9a40889d4e210addb1767e70b9eea74d7ccfe6725adbf34571ceafde292735",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "list-lbody-in-l.pdf",
+   "sha256": "fe9168922f0bf6f8093b8c933fb7f1579221e88d9d2795d4901220d8a0eeaea2",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "list-p-in-li.pdf",
+   "sha256": "498d4c9a1265c2a2e97f095bae778bfbf767d66c20eadd63b015e11c280a9223",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "list-p-in-li-two.pdf",
+   "sha256": "800d9939ce05ed61252e8728f3d16568751b7c54224a381beb06457333034666",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "toc-toci-outside.pdf",
+   "sha256": "c829b0579c26fee77cd4208fa62950288f3e5960ddf6a68b0392d24667f8f9cc",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "toc-p-inside.pdf",
+   "sha256": "3f61c53fa980c2ee1fbc09d115c1416bd79df30cab730b8326a28801203de1aa",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ruby-no-rt.pdf",
+   "sha256": "8bf5fb7d2fc6a7a64321b17e35e93e733fc7cf4117a348723a75aac9653c7637",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ruby-rb-outside.pdf",
+   "sha256": "5f06752c14f2dba7ce967a7c623b2f6ff7c4fcf3c6f02f93ad61c064ee928286",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "warichu-no-wt.pdf",
+   "sha256": "06d9821b80b78fdb60c1480c8c0cbffaf4cc3c507b82ba5f734308dcda3e94b3",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "fig-no-alt.pdf",
+   "sha256": "f45c1881b99dd8ec20eda7aa16a3a5ec2c0e2ac131aaffea3ad0bd5ae750fc45",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "fig-no-alt-two.pdf",
+   "sha256": "98cdb8b0099e5fe9c839e12dde9c7037a61d991ea958ee3ac67bcffd36661362",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "fig-empty-alt.pdf",
+   "sha256": "d2a0e760919286fe2122fae9a6578406c601933b84c67b76a1c5dd50381ab6bb",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "fig-role-no-alt.pdf",
+   "sha256": "fb26cd8a792a131c8c121c8ab8b0b97478e7e062f3bc66b098c584028d21c5eb",
+   "expect": "bad",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "formula-no-alt.pdf",
+   "sha256": "f47ae72b06681500cff62043b26c7968da9bb85afb0e2b952f5a38ae86c98adc",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "formula-no-alt-two.pdf",
+   "sha256": "9c698d64c42addaa912a6277c9e643c8fbdea03dd12e894d5c359906180d6992",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "formula-actualtext-only.pdf",
+   "sha256": "13234d7acfde6af2873486e46396cbfc657cfbfaf4d7241ad433e11572e078cc",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "note-no-id.pdf",
+   "sha256": "4d1ef31d399c93bfcd0cbd8a78b8ca23d5e46bd2b6c66615b0b9d1edfb501e21",
+   "expect": "bad",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "note-no-id-role.pdf",
+   "sha256": "612562abe5c0e6cf13ee83ccd970ce0a3f020e7a262596049445bedbcacab27e",
+   "expect": "bad",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "note-duplicate-id.pdf",
+   "sha256": "a0b29f2e9ede3463eb2647eaa248f5eed92020b4348042565b0589ea4061d522",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "note-no-id-two.pdf",
+   "sha256": "0febc2b1768b08813d9b17d5488e722b7cadfada5ca1f6ad98a6238a124dc3c0",
+   "expect": "bad",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-no-catalog-lang.pdf",
+   "sha256": "3b6a54f1da73538bcf825df96d946b2669c15f55e5dd6a3f224f22b60384102d",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-lang-on-document.pdf",
+   "sha256": "398f14b947283fdca7965fe731ced3dfa2351b82d69db47e67127bbcfdccefd0",
+   "expect": "good",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "ok-lang-on-text.pdf",
+   "sha256": "5eb2b4efa425b34a5d07d3c7e919c3db4315a9c0fda46aafca88fcf4165fd526",
+   "expect": "good",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "ok-lang-subtags.pdf",
+   "sha256": "27f6d0822d01f46d4025d92df36a3add03aa5648e3324115a91a2e1e297f3bb2",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-header-1.4.pdf",
+   "sha256": "1defe58cf956530b74c4a9b6ed163c331793b7df1d5111751f95ade4ead6a261",
+   "expect": "good",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-info-title-differs.pdf",
+   "sha256": "26f4b53c8897313ea87e7f611e692c1df06be196dac16c39d5ad2abd426c05b6",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-no-info-suspects-false.pdf",
+   "sha256": "b3aecdbf499822bebdd47fe953a0089a73899f10ffbab0224f1e3b3c6a234a5d",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-artifact-in-form.pdf",
+   "sha256": "a4362807b838e6254e643ca5f6e0356299d12b2ce2fd7d1742d46b9500ffd800",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-form-content-twice.pdf",
+   "sha256": "dfcd47c3ee5a2c44dec53ba97f7db143d3b7dcf7a74864d3af627d796b545198",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-form-text-in-p.pdf",
+   "sha256": "469173f92b033fa82d9ba18ffd0a600ec65482b764d6882157a27cf8d56c52a0",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-invisible-text-artifact.pdf",
+   "sha256": "8ced2e44155221d6fd5f7262afd9bfc21da4a4ee6b1a154d9c5ac758c4ed96ad",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-scanned-page.pdf",
+   "sha256": "f8e3b305a983ba4e87d09ee40d2657aafa4f285aa190ba0f289ab47eb6d0b187",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-clip-and-state.pdf",
+   "sha256": "13dcfc617c79a6c6870f1ba97add388abf5fdaa057f93a21ce507bdd1926362c",
+   "expect": "good",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-mcid-gaps.pdf",
+   "sha256": "c7c0cf1271fd26580a7bbbb1ed4ba492ba1052064941e5287c422186da6b0589",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-tag-name-differs.pdf",
+   "sha256": "9c91878cda79db9d854eb9446e972e64ed7c34d6460ef87b1be44c2709e23e7f",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-element-over-pages.pdf",
+   "sha256": "0a8f4fbb1d73401981ac019d4584682b08347500f9e9ef6e1f5926d1347dadf6",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-empty-elements.pdf",
+   "sha256": "a16b5c7c38f548586755078958d8c6d2c0992cd41e968cdf92faa9cd72bd152d",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-nested-artifacts.pdf",
+   "sha256": "74504705122f23f41185ccb1e5d3aaec27e8f9d5b9204ac2d8dcbca4d60293cf",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-role-long-chain.pdf",
+   "sha256": "10684ceb143e5eb9d6076459b1cf51471ec438f2edb0aa7b7426addb124cde4d",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-role-case.pdf",
+   "sha256": "592266f3258d626abe6af68ef8fc27e3bc44f4ce477a7b8b977c833cb10f171a",
+   "expect": "good",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-nesting-deep.pdf",
+   "sha256": "8fb0a36a983bb2fae98983b488291da23ce4fd84f0aee1ba776a9cd9662a8b41",
+   "expect": "good",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-note-inside.pdf",
+   "sha256": "8a2dce8c97807c6c08550c370cba87d2ec04f69ce29628fbeb0d18e60b7ae067",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-list-no-label.pdf",
+   "sha256": "a8b04f2fc90f7641c9b205ea9194a36cca0a0889524a8d5418f776748ba00cbc",
+   "expect": "good",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-list-label-only.pdf",
+   "sha256": "12872a4badb06d4adbccf5f42cf13ff0ae4abdd4578d342cb743bf8841e346d1",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-ruby-no-rp.pdf",
+   "sha256": "217d25749724467b7af0ab0ffee702d4a6109921d8d6f5fd597e22fbcff77a46",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-head-sequence.pdf",
+   "sha256": "e67dee0062b8798ec253c86270244cf608fbbf325c6c78d39a2742e6dd0678fe",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-head-many-h1.pdf",
+   "sha256": "32ce12873d819ce440575ddb5a78257e577a7c48c3036d328a17f4aca9f4c98a",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-head-none.pdf",
+   "sha256": "04de945c4c5ea2398e0f4aacb0f6a551e36245acb66687d45a9b1380209a073b",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-head-ends-low.pdf",
+   "sha256": "4f7d6b3fd1a64c2532f30ae7837347a92835fb5def7c38239830e8ef3c2c1bee",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-table-headers-ids.pdf",
+   "sha256": "466c81e2485c8c459128148a7990750d68eef1317b09e6294209035941db2afe",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-table-scope-classmap.pdf",
+   "sha256": "97fc2c4106b17312ec703342ed2741ac9040df5cd2f4a505bd5d75510e6d53cd",
+   "expect": "good",
+   "base": "base-manual.pdf"
+  },
+  {
+   "file": "ok-table-scope-array.pdf",
+   "sha256": "f0ecc41344632929e612df75ceaabfa3dcd52f9f16590985a3af66f53a8a0f7a",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-table-no-headers.pdf",
+   "sha256": "6ad95087b2aab8602f3330c4336c3799dcf7cddf683c3ab72a31b1ce760cb814",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-table-caption-last.pdf",
+   "sha256": "f6579fcd2e00446df6ee3f8acb2503f3b5850353fb81569480a242f14c02e2cf",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-table-empty-cells.pdf",
+   "sha256": "c5d2dda088bd98a6a5914ee255c41b55fdbea39c2f360f04c6c011268730c80e",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-table-spans.pdf",
+   "sha256": "a5a9117cc1fd281e474d886c804826aabecfd3ef6a739627c551277173ec17ee",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-fig-actualtext.pdf",
+   "sha256": "a5710469ccf808f1b95e050a4758bb291a7b6412a57cb6d0bee0095f929a9e88",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-fig-with-caption.pdf",
+   "sha256": "13fa263ab100bb25c5600fbf256fb292ae9def8fb0d320ac6489dc23fc4561ff",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-annot-hidden.pdf",
+   "sha256": "f35efa5887695b6bb0be6c2379af720a7000b441c222da783f15a946f7aeeb8b",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-annot-outside-cropbox.pdf",
+   "sha256": "c8fa4748701f22237d022957a7d837c6d7760bff3c468acc78d4898c247c15ab",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-annot-popup-bare.pdf",
+   "sha256": "9c9834bd247e67064395028b1133ec217a68f47339ffc81ad51b3ea5855da199",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-annot-alt.pdf",
+   "sha256": "f405dfff0604d4a1d3a65b6e57f4226acadddc314c46c44b1d2bc8e5d323a4a3",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-widget-alt.pdf",
+   "sha256": "6c24888114e5d9e7830a6f10985325729c17861481d5fe1bb397ea0235f6fb54",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-widget-hidden.pdf",
+   "sha256": "9a67f1fd081af5211eea3f9ff7924f2e068115ab6bf961437e9fd355d627ab94",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-link-two-annots.pdf",
+   "sha256": "c9ed3210021a8bec509bb68fd49b2aff59af7c0abb816c961e3dfdf87ed93532",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-link-around-figure.pdf",
+   "sha256": "03bcf913c5f0c3caab1859b2eeb07b3d525acbaf6b6455c7f74a258b90703b8a",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-form-role-attribute.pdf",
+   "sha256": "030d07484672ccce4e40e91d324fe9bd5aac77f90a8eb4d3ad1f9b371d5bb572",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-oc-no-name.pdf",
+   "sha256": "db7789ff44cd72087780ef1e959111f10f2c88f1ed415ff5d78f4300ca013bde",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-oc-empty-configs.pdf",
+   "sha256": "ffabb6d344465a6538ce1f86b224db491ff8d5250252ae8e09467bef862e686d",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-file-no-desc.pdf",
+   "sha256": "d6d49ee91f85677e97ae0cc97ad0d5e25ca17e3afa6d49b037223588910f6970",
+   "expect": "good",
+   "base": "base-form.pdf"
+  },
+  {
+   "file": "ok-file-external.pdf",
+   "sha256": "9f1bb55ae5814ac4b677bd63b6387e70a0e991f71ebcb916236e6e760eeca961",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-font-unused.pdf",
+   "sha256": "da2734dd2b2fa8fcfe368bc9a1ff9a55eb4019aa857e40b09e6ab153ff0439f4",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-font-mode3.pdf",
+   "sha256": "22580aae357f1c656dd80a78dddc7d4f69ddf7bcb056e80a006b7f2131815a75",
+   "expect": "good",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "ok-font-supplement-higher.pdf",
+   "sha256": "207bd3ee556af6222590cb052cb6c7e1d956638738541ed40dc4976b7c698f4d",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-font-usecmap-listed.pdf",
+   "sha256": "500086dbe44c9b6f1c8c56db78ff4dc75f5263ad1c332458cab14e24176b109e",
+   "expect": "good",
+   "base": "base-mixed.pdf"
+  },
+  {
+   "file": "ok-font-no-tounicode-tt.pdf",
+   "sha256": "1e57e948eb215f266aded8e2f46a438cb541ac54b1321850ef4b7e0c65bf1b54",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-font-no-tounicode-t1.pdf",
+   "sha256": "6abb794b189bc89c5cd7ed36881a376bcda4ff0eb25fdaf8b345a411f4f9718a",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-font-symbolic-one-cmap.pdf",
+   "sha256": "41db3725618af1f13b74280d23555d36e334092fcd8405847b7dc89b60860452",
+   "expect": "good",
+   "base": "base-fonts.pdf"
+  },
+  {
+   "file": "ok-font-macroman.pdf",
+   "sha256": "cdb720f397bb732e8946d01c777c1de0ef36fdcdaa3ffa364728fe5dcd12dd8f",
+   "expect": "good",
+   "base": "base-nolang.pdf"
+  },
+  {
+   "file": "ok-font-width-rounded.pdf",
+   "sha256": "a8835057e676cc4bd86930cb906b2f4b0a9b83a843bd3364a596bd457c7aad34",
+   "expect": "good",
+   "base": "base-report.pdf"
+  },
+  {
+   "file": "ok-font-cidset-complete.pdf",
+   "sha256": "279418ddd95f0a46e9d46e5c540a16612ef5f4c348c30f2c7f419e83b7885a16",
+   "expect": "good",
+   "base": "base-letter.pdf"
+  },
+  {
+   "file": "ok-font-differences.pdf",
+   "sha256": "dcf8331c899a5f8581ec47663c78bd67111dd06727064136bdd8608a533accd1",
+   "expect": "good",
+   "base": "base-report.pdf"
+  }
+ ]
+}

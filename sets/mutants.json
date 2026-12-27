@@ -1,0 +1,752 @@
+{
+ "title": "PDFa11yMut",
+ "licence": "CC-BY-4.0 (files derived from the PDF/UA Reference Suite 1.1)",
+ "source": "https://github.com/gaurijain21/pdfa11ymut",
+ "base_url": "https://raw.githubusercontent.com/gaurijain21/pdfa11ymut/6691019df39468de72a3edb4e8a12da406767fb4/",
+ "types": {
+  "M01": "order of two tags swapped",
+  "M02": "visible content missing from the tags",
+  "M03": "heading level skipped",
+  "M04": "two tags point at each other's content",
+  "M05": "parts inside one tag in reverse order",
+  "M06": "list item listed twice",
+  "M07": "figure without alternative text",
+  "M08": "document language missing",
+  "M09": "custom tag mapped to an unknown type",
+  "M10": "illegal tag inside a table"
+ },
+ "files": [
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "sha256": "aef89af13c9c94fc4f4e1a8c5872450cc4c8fff7de544d8ada6a0912425aa434",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-02_Invoice.pdf",
+   "sha256": "fbae08464f192f532205833215505b78266e86df6283d9b0c439cb06927ce0b9",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "sha256": "e61257d371261867926eb006f8895569a95fcfbcb93fca3be04b8b9187cb93a0",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-04_Presentation.pdf",
+   "sha256": "90acb829ca8bfa037796592539d15010e9099d1cd2622aac1fce7d9fd3ae7575",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "sha256": "fc525b8899da31779b6143c16053779cd560d4417018a901472de33c71252352",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-06_Brochure.pdf",
+   "sha256": "aefd5ab48a908b9996ffadcb14d8ff31a2c653657cbe011a46f4cf61396a589e",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-08_BookChapter.pdf",
+   "sha256": "2b958600daec79373736f413f2712fcd9c604de2c352cbc1ec9d67cc5d7932f1",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-09_Scanned.pdf",
+   "sha256": "bb46d5c723fe1427dd1bf92ccd8653f9a5cef4054f7d878168b99477fa3792ae",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-10_Form.pdf",
+   "path": "corpus/golden/PDFUA-Ref-2-10_Form.pdf",
+   "sha256": "06d5cacd7c5ba9573a57c6d99d3f357ee14a24cff0c138036840fc44c6311806",
+   "expect": "base"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M01.pdf",
+   "sha256": "a52e75193364438a1701f76c986fc047ee3e3b98dd691ec662d2c1d380c5d2df",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M02.pdf",
+   "sha256": "e8df97191d286d7b52b625d3664034a14374aac4965a0bdd2aa6af57f9876c5f",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M03.pdf",
+   "sha256": "f7b9e14f0320211e69643205e92b5c0719008a512cbb0b572b00d5362d011bfb",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M04.pdf",
+   "sha256": "eb79fabe18daacdee5408ca7bc5a7968f8113c1721ff80830870d5680a639c82",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M05.pdf",
+   "sha256": "5b5f3a85909983e4b44ba0babf92c7e9704757387a94804ef792ca3d3918bb6f",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M06.pdf",
+   "sha256": "4774ad31d5381502e81bc0e30ee6a92559c51bf4bd3772adcc50b3ca1d671d81",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M07.pdf",
+   "sha256": "a45021dfa3ce09f803eac101d0d5bffcd1326662a9a71c028bbd51cbe01a595f",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M08.pdf",
+   "sha256": "798d1807493ecbed375ba1a175bb6d19f6d51dfe508c6df88df7ec3f8e1d6061",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish-M09.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-01_Magazine-danish-M09.pdf",
+   "sha256": "3ef299495b93ea1d1fd50ba38ec265412abb6e1d7e147918d50ec9afcc36662b",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "type": "M09"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-02_Invoice-M02.pdf",
+   "sha256": "462607fdecfb53a1cfdf57d060f6f2ef467370ae7d39213b258398a1777120fd",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-02_Invoice-M03.pdf",
+   "sha256": "7887ebfcc438c907ca1981ad33769f3ebee0831b86c8f18ba672a682e45e0323",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-02_Invoice-M04.pdf",
+   "sha256": "c831396c411f0e67e1fa9eea43cf7e8f741b9f99c69cbdd9f0ce3c17dcab2514",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-02_Invoice-M07.pdf",
+   "sha256": "14e04ae7cadc509f5b6479aff17be9cf6d79e68524801d8aa9a27e49ea348506",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-02_Invoice-M08.pdf",
+   "sha256": "4fa45b60c80cb404e90b60c4eb2e273acfc22555afdab15b8b1684d09b4f33df",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice-M10.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-02_Invoice-M10.pdf",
+   "sha256": "a4e6177f2fba056f3364f7ac88c2907effa97ee177584a1c46c4aeeca5f31c48",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf",
+   "type": "M10"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M01.pdf",
+   "sha256": "3e2fe0a15cd8758f335e91aef7bb50a2b45f2e003448723f106d803a55ce788f",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M02.pdf",
+   "sha256": "16aed0e5075a817106227b70904ceee8d8c2f771c2a83fc933e07e4a561ba5f1",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M03.pdf",
+   "sha256": "fcc8533b325c9a1a1675c46ec0856649fa02feea531e4aba4492a12a41e1a571",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M04.pdf",
+   "sha256": "aa1b231accabf87602fa064972332501785b16ce8de42ade4ccb57463f5281ec",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M05.pdf",
+   "sha256": "ee82308195b4488f8c6e01bc8e4ba469df760c122c766ff84fc3425302d6f528",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M06.pdf",
+   "sha256": "ca37553b2d45198cd26b168a6c9eb41f248cd4f9179118b991fc47917a443afb",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-03_AcademicAbstract-M08.pdf",
+   "sha256": "381ec9f9fe1f7ef256d3f2ed7e5e405bb9802b17bb64d762f572bc6d313af091",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M01.pdf",
+   "sha256": "1e4ccf771ae704a24d184020cdac9bd43d0a9bdb6ab88e04b7893d040d642c9c",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M02.pdf",
+   "sha256": "e85501fb90d221c574cae80f0cab8f7db33b2a21c9b89e7f2de4167b4dd87880",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M03.pdf",
+   "sha256": "23612f2c7708412a2bcfc9ba1023d8712c0db74be6f6752d7b04bb54b23913b7",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M04.pdf",
+   "sha256": "d54e7cdfa78b6be17e9234803de1e88ece27cba0282e244b0f0abfdd992487cd",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M05.pdf",
+   "sha256": "5d72a6c172200b5c5bf50850d45e535a9ed8454edfec1b2714a6c72159995d5c",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M06.pdf",
+   "sha256": "56a2b7314c6bb652499bd6ed6a070925d4a76b840d9a06a4377b055a02d37da4",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M07.pdf",
+   "sha256": "09d414160bdb30b7d9aa23413647b6ba38f434340f1d3f0d3164a1d37d5d3088",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M08.pdf",
+   "sha256": "72f5f8517793703f0eb2affec0285f5bfb13a062e91810ef96c17a766aa81539",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation-M09.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-04_Presentation-M09.pdf",
+   "sha256": "d9603ca680cfdcaf22033828f12e55e1d26f825bcbdfaf7dd0a29798ea61de3a",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf",
+   "type": "M09"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M01.pdf",
+   "sha256": "f3455e42a1e7610054506c9ece9cfbef949f888e93294fce9eae762222be6078",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M02.pdf",
+   "sha256": "5b806fd39c6559c0416737eb3cc131c05f5071f0b1d758af0fecca9b315070af",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M03.pdf",
+   "sha256": "08a17db95cf262351a8e2a6464edaec73836e71fd34b0db112bdec9676930e75",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M04.pdf",
+   "sha256": "668b5c55c85237169484722c15354e8d353179f8b9fc9e96a2a6f83a13c71250",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M05.pdf",
+   "sha256": "b7a688694201ed24e8dda1fcf6290c752e42d1ab1d074fc0c8f9d29c0dcad216",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M06.pdf",
+   "sha256": "823c2b5ddc120128c9e6eb07963de30f15be94f72a40d781b698af48fb5833a6",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M07.pdf",
+   "sha256": "be8cb7f6aca4a81ecb01654b816f6ae0f5cf8f5daa45ebf5468925fcf7ab9742",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M08.pdf",
+   "sha256": "01ada38b1d9dc17882581a3ae080fa771f7a3ed2d3affbff49473ff510719fdd",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M09.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M09.pdf",
+   "sha256": "0ceaf48c6cf200ecab12a36c5bc30bb019911102fe2f2c7bc94508c87f43333f",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M09"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german-M10.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-05_BookChapter-german-M10.pdf",
+   "sha256": "4dcdbc2dd191cbca8b848640ec29c68cd21d74dedbbcacdb21e76112bb1d3f9c",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "type": "M10"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M01.pdf",
+   "sha256": "a1a94935bccdbaad7b39c045e9c627fb5deacc3f7fd7fa80c8c77cd6c02acf0a",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M02.pdf",
+   "sha256": "6a7c6c4b28369d6bc3ab0f091ff69a08665fe3b8d8398a7fa59ac5bab1cef360",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M03.pdf",
+   "sha256": "ed0e82b1eecd666930ccb41d3c75cc0a8703cc39d76b6ab87e15b1f70fd5935f",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M04.pdf",
+   "sha256": "12c8c27582c8ca949f0f95dc11371ef2a8c3a3a6a72bed7e8b82ff9aa74a049d",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M05.pdf",
+   "sha256": "692c7fddc91d6d6899dc1f9e820e2851a6cbeaa9694f0841b53445b15b8e3012",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M06.pdf",
+   "sha256": "a8629a74e71648776b2bb71606a7de30f1cbea3ffa60417d0bc936fabdb3c382",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M07.pdf",
+   "sha256": "7aed010a1cad015f6b9de4498a855cccc6599be37fe85e0ecdbddaef1d9af3dd",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-06_Brochure-M08.pdf",
+   "sha256": "fa090d7a7a195eca6b885da4e9b0884b162b73a3b015be189fc41173738c2996",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M01.pdf",
+   "sha256": "f5fdd674ca53247a75d32f520d656f24f8e97e864466f9a72ca8e62487f63178",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M02.pdf",
+   "sha256": "820bea08c3a5eed724bb8d1e65d9e9733c1ca47a0e003ae477aea7cce81725e4",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M03.pdf",
+   "sha256": "2907d533740ae0bea18da032ef36cea8ec48e3bf026dcf8b61439b86b931ed27",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M04.pdf",
+   "sha256": "20ac005e0fb4cf3812fefd64b496cf14488a56d493e7c7ee5f5045ce9540c1f5",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M05.pdf",
+   "sha256": "db8fd0be417f0b011ca55e313d0bc1bbe4421aec1d8bb27584fa99a9c5d1f7d3",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M06.pdf",
+   "sha256": "86091f5caa50e48f16a3a67354122d88c286f8ad8e5a892f22202d5dfe0be414",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M07.pdf",
+   "sha256": "8df764ab15f21435fc2283a261e0fa073baef1005f3d740e3991a952285746e8",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M08.pdf",
+   "sha256": "2c631cd85add3b7883781fb114651993280bb8c9f360361eaf20cb1f3c1ef0c1",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter-M10.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-08_BookChapter-M10.pdf",
+   "sha256": "135ebc92b095127190c98164be07186359b69f0908bda83266abdbb34adab269",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "type": "M10"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M01.pdf",
+   "sha256": "04ce7bde54a9e481e0da7d5bf8a4e7fc98467f2bdbc3803291d166e219df9dc0",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M02.pdf",
+   "sha256": "f45a0b6356c4f2435d8bd75482c8ff0c17fc8f072b81169e342bff4376b04946",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M03.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M03.pdf",
+   "sha256": "b86a34d9c3d9be9e5022027a4856df45a5ab30b42b4cc04791130c0229119f7b",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M03"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M04.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M04.pdf",
+   "sha256": "494532eaa86c5136f8de492a0bf4f227d91b90aabc6d7eed62506f2e1838ef28",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M04"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M05.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M05.pdf",
+   "sha256": "6bbc4a32f5cfa0ae69e6f77ec68a66988bc5644b1e60e34278181c151d71b932",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M05"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M06.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M06.pdf",
+   "sha256": "637c71a7db4ce2fccd3d34ad662d600b62ef46c275c3ca370c2d17a97980c9fa",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M06"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M07.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M07.pdf",
+   "sha256": "c16652da4ab2f15701bf4b12fb0790c269bea5fadbfd0443c1e5db51c51d2c3a",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M07"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned-M10.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-09_Scanned-M10.pdf",
+   "sha256": "c5f2c1706faf55b963f7ae539710aa419a530967f41fcbc495d5fbc6708927e8",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf",
+   "type": "M10"
+  },
+  {
+   "file": "PDFUA-Ref-2-10_Form-M01.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-10_Form-M01.pdf",
+   "sha256": "3f4549f2b3c4a7e8ec2859096f3bc42513bf0df4cad6c5ee1f324835425bfece",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-10_Form.pdf",
+   "type": "M01"
+  },
+  {
+   "file": "PDFUA-Ref-2-10_Form-M02.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-10_Form-M02.pdf",
+   "sha256": "85550ea9d4a77f73600cbc328ea4c1edf6916e032e2f5c79bf30e97f3db2d478",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-10_Form.pdf",
+   "type": "M02"
+  },
+  {
+   "file": "PDFUA-Ref-2-10_Form-M08.pdf",
+   "path": "corpus/mutants/PDFUA-Ref-2-10_Form-M08.pdf",
+   "sha256": "53befb723e3cca79d246644678be0a3a09dae65ff4e514fc56d3fa404cd4ff8a",
+   "expect": "bad",
+   "base": "PDFUA-Ref-2-10_Form.pdf",
+   "type": "M08"
+  },
+  {
+   "file": "G01-BENIGN.pdf",
+   "path": "corpus/controls/G01-BENIGN.pdf",
+   "sha256": "29d9b2a134d9c6a3d40af8684bc0c29031ca4a960b3d277eed33c25d4858b49f",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf"
+  },
+  {
+   "file": "G01-NOOP.pdf",
+   "path": "corpus/controls/G01-NOOP.pdf",
+   "sha256": "aef89af13c9c94fc4f4e1a8c5872450cc4c8fff7de544d8ada6a0912425aa434",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-01_Magazine-danish.pdf"
+  },
+  {
+   "file": "G02-BENIGN.pdf",
+   "path": "corpus/controls/G02-BENIGN.pdf",
+   "sha256": "c6516ff9b348be1e6861c7050955744b12f81a0999a823c474bdd843296b9a5b",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf"
+  },
+  {
+   "file": "G02-NOOP.pdf",
+   "path": "corpus/controls/G02-NOOP.pdf",
+   "sha256": "fbae08464f192f532205833215505b78266e86df6283d9b0c439cb06927ce0b9",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-02_Invoice.pdf"
+  },
+  {
+   "file": "G03-BENIGN.pdf",
+   "path": "corpus/controls/G03-BENIGN.pdf",
+   "sha256": "413d817754fa00294f64ba017c8e2c165e47d0bc1fbaddf553f37e2cddefe675",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf"
+  },
+  {
+   "file": "G03-NOOP.pdf",
+   "path": "corpus/controls/G03-NOOP.pdf",
+   "sha256": "e61257d371261867926eb006f8895569a95fcfbcb93fca3be04b8b9187cb93a0",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-03_AcademicAbstract.pdf"
+  },
+  {
+   "file": "G04-BENIGN.pdf",
+   "path": "corpus/controls/G04-BENIGN.pdf",
+   "sha256": "8c52da33f63144bc9f2cca91a42648f22d4ecc7180db58355ea76034310494e6",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf"
+  },
+  {
+   "file": "G04-NOOP.pdf",
+   "path": "corpus/controls/G04-NOOP.pdf",
+   "sha256": "90acb829ca8bfa037796592539d15010e9099d1cd2622aac1fce7d9fd3ae7575",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-04_Presentation.pdf"
+  },
+  {
+   "file": "G05-BENIGN.pdf",
+   "path": "corpus/controls/G05-BENIGN.pdf",
+   "sha256": "356cf5c11c4fab3c220029497e03cd69d305ca60a0739979254a026fc9355e91",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf"
+  },
+  {
+   "file": "G05-NOOP.pdf",
+   "path": "corpus/controls/G05-NOOP.pdf",
+   "sha256": "fc525b8899da31779b6143c16053779cd560d4417018a901472de33c71252352",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-05_BookChapter-german.pdf"
+  },
+  {
+   "file": "G06-BENIGN.pdf",
+   "path": "corpus/controls/G06-BENIGN.pdf",
+   "sha256": "6ef39951f700d3375572830d1934932f7ba8ed92aa6d1cc721df37fcd274b9b4",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf"
+  },
+  {
+   "file": "G06-NOOP.pdf",
+   "path": "corpus/controls/G06-NOOP.pdf",
+   "sha256": "aefd5ab48a908b9996ffadcb14d8ff31a2c653657cbe011a46f4cf61396a589e",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-06_Brochure.pdf"
+  },
+  {
+   "file": "G08-BENIGN.pdf",
+   "path": "corpus/controls/G08-BENIGN.pdf",
+   "sha256": "8513805c6583fc5e3f3e89a3a6046c7c8bc0c882327702f7319d757e0c93926c",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf"
+  },
+  {
+   "file": "G08-NOOP.pdf",
+   "path": "corpus/controls/G08-NOOP.pdf",
+   "sha256": "2b958600daec79373736f413f2712fcd9c604de2c352cbc1ec9d67cc5d7932f1",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-08_BookChapter.pdf"
+  },
+  {
+   "file": "G09-BENIGN.pdf",
+   "path": "corpus/controls/G09-BENIGN.pdf",
+   "sha256": "74474ae340fa358bd61869184490ba4e1fb1ad61fb83934136dc7b12ce9a92f8",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf"
+  },
+  {
+   "file": "G09-NOOP.pdf",
+   "path": "corpus/controls/G09-NOOP.pdf",
+   "sha256": "bb46d5c723fe1427dd1bf92ccd8653f9a5cef4054f7d878168b99477fa3792ae",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-09_Scanned.pdf"
+  },
+  {
+   "file": "G10-BENIGN.pdf",
+   "path": "corpus/controls/G10-BENIGN.pdf",
+   "sha256": "c4fa3f66c9d100da54fe9d473d4fcb227c22fa16a6896241fdcfb31b30affa13",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-10_Form.pdf"
+  },
+  {
+   "file": "G10-NOOP.pdf",
+   "path": "corpus/controls/G10-NOOP.pdf",
+   "sha256": "06d5cacd7c5ba9573a57c6d99d3f357ee14a24cff0c138036840fc44c6311806",
+   "expect": "good",
+   "base": "PDFUA-Ref-2-10_Form.pdf"
+  }
+ ]
+}

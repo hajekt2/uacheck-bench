@@ -1,0 +1,69 @@
+{
+ "title": "PDF/UA Reference Suite 1.1",
+ "licence": "CC-BY-4.0",
+ "source": "https://pdfa.org/resource/pdfua-reference-suite/",
+ "archive_url": "https://web.archive.org/web/20230406175310id_/https://www.pdfa.org/wp-content/uploads/2020/09/PDFUA-Reference-Files_1-1_2020-09.zip",
+ "archive_sha256": "fcc434850869b65e288ab824982f75e944db9acfc9f8c0c4d57b09894382b560",
+ "files": [
+  {
+   "file": "PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-01_Magazine-danish.pdf",
+   "sha256": "aef89af13c9c94fc4f4e1a8c5872450cc4c8fff7de544d8ada6a0912425aa434",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-02_Invoice.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-02_Invoice.pdf",
+   "sha256": "fbae08464f192f532205833215505b78266e86df6283d9b0c439cb06927ce0b9",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-03_AcademicAbstract.pdf",
+   "sha256": "e61257d371261867926eb006f8895569a95fcfbcb93fca3be04b8b9187cb93a0",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-04_Presentation.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-04_Presentation.pdf",
+   "sha256": "90acb829ca8bfa037796592539d15010e9099d1cd2622aac1fce7d9fd3ae7575",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-05_BookChapter-german.pdf",
+   "sha256": "fc525b8899da31779b6143c16053779cd560d4417018a901472de33c71252352",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-06_Brochure.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-06_Brochure.pdf",
+   "sha256": "aefd5ab48a908b9996ffadcb14d8ff31a2c653657cbe011a46f4cf61396a589e",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-07_FormalDocument.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-07_FormalDocument.pdf",
+   "sha256": "14aecf649931454321ff3b13c6014422bb06c955d7274281a2f7a922458c281f",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-08_BookChapter.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-08_BookChapter.pdf",
+   "sha256": "2b958600daec79373736f413f2712fcd9c604de2c352cbc1ec9d67cc5d7932f1",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-09_Scanned.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-09_Scanned.pdf",
+   "sha256": "bb46d5c723fe1427dd1bf92ccd8653f9a5cef4054f7d878168b99477fa3792ae",
+   "expect": "good"
+  },
+  {
+   "file": "PDFUA-Ref-2-10_Form.pdf",
+   "member": "PDFUA-Reference-Files_1-1_2020-09/PDFUA-Ref-2-10_Form.pdf",
+   "sha256": "06d5cacd7c5ba9573a57c6d99d3f357ee14a24cff0c138036840fc44c6311806",
+   "expect": "good"
+  }
+ ]
+}

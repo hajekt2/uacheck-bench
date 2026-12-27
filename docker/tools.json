@@ -1,0 +1,36 @@
+{
+  "uacheck": {
+    "version": "v0.1.0", "licence": "Apache-2.0", "home": "https://github.com/hajekt2/uacheck",
+    "url": "https://github.com/hajekt2/uacheck/releases/download/v0.1.0/uacheck_v0.1.0_linux_amd64.tar.gz",
+    "sha256": "35ea925ec57ee5bd774be0ebe2143a9d2855dc79827657ec0b2a1d283a9ece97",
+    "bin": "uacheck_v0.1.0_linux_amd64/uacheck"
+  },
+  "verapdf": {
+    "version": "1.30.4", "licence": "GPL-3.0 or MPL-2.0", "home": "https://verapdf.org",
+    "url": "https://software.verapdf.org/releases/1.30/verapdf-greenfield-1.30.4-installer.zip",
+    "sha256": "04415ef3f149526a3048b9889723e81320ddf013bd891bcc7f0f297f3eadcc23",
+    "bin": "verapdf"
+  },
+  "page": {
+    "version": "0.14.1", "licence": "MIT", "home": "https://github.com/JosephBARBIERDARNAL/page",
+    "url": "https://github.com/JosephBARBIERDARNAL/page/releases/download/v0.14.1/page_cli-x86_64-unknown-linux-gnu.tar.xz",
+    "sha256": "1fe07e9de253edc2d876b87b6a14ccaeadd96d93f75f1da4e167902af1539104",
+    "bin": "page_cli-x86_64-unknown-linux-gnu/page"
+  },
+  "horn": {
+    "version": "0.4.0", "licence": "MIT", "home": "https://github.com/focusring/horn",
+    "url": "https://github.com/focusring/horn/releases/download/v0.4.0/horn-linux-x86_64",
+    "sha256": "12408bfaa8a1f26311ee092f11f9f203ae2f042e3397f8a4575a51c42f8e47df",
+    "bin": "horn-linux-x86_64"
+  },
+  "pdfa11y": {
+    "version": "0.0.15", "licence": "MIT", "home": "https://github.com/speedata/pdfa11y",
+    "url": "https://github.com/speedata/pdfa11y/releases/download/v0.0.15/pdfa11y-linux-amd64.tar.gz",
+    "sha256": "219501d2f297a0df7dadae9eb22546ff97f73c1e41f8ca7e371ad7833a17b8b5",
+    "bin": "pdfa11y-linux-amd64/pdfa11y"
+  },
+  "outloud": {
+    "version": "0.2.1", "licence": "Apache-2.0", "home": "https://github.com/visionably/outloud",
+    "pip": "outloud==0.2.1"
+  }
+}

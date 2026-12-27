@@ -1,0 +1,280 @@
+{
+ "sets": {
+  "blind-a": {
+   "uacheck": {
+    "groups": {
+     "a": {
+      "silent": 5,
+      "files": 5
+     },
+     "b": {
+      "fail": 4,
+      "files": 4
+     },
+     "c": {
+      "silent": 4,
+      "files": 4
+     },
+     "d": {
+      "silent": 5,
+      "files": 5
+     },
+     "e": {
+      "silent": 4,
+      "files": 4
+     },
+     "f": {
+      "advice": 4,
+      "files": 4
+     },
+     "g": {
+      "silent": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 30,
+      "files": 30
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.043,
+    "seconds_max": 2.35,
+    "mb_median": 31,
+    "mb_max": 358,
+    "healthy": {
+     "files": 30,
+     "alarms": 1
+    }
+   },
+   "verapdf": {
+    "groups": {
+     "a": {
+      "silent": 5,
+      "files": 5
+     },
+     "b": {
+      "fail": 4,
+      "files": 4
+     },
+     "c": {
+      "silent": 4,
+      "files": 4
+     },
+     "d": {
+      "silent": 5,
+      "files": 5
+     },
+     "e": {
+      "silent": 4,
+      "files": 4
+     },
+     "f": {
+      "silent": 4,
+      "files": 4
+     },
+     "g": {
+      "silent": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 30,
+      "files": 30
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 1.114,
+    "seconds_max": 1.3,
+    "mb_median": 216,
+    "mb_max": 274,
+    "healthy": {
+     "files": 30,
+     "alarms": 1
+    }
+   },
+   "page": {
+    "groups": {
+     "a": {
+      "silent": 5,
+      "files": 5
+     },
+     "b": {
+      "fail": 4,
+      "files": 4
+     },
+     "c": {
+      "silent": 4,
+      "files": 4
+     },
+     "d": {
+      "silent": 5,
+      "files": 5
+     },
+     "e": {
+      "silent": 4,
+      "files": 4
+     },
+     "f": {
+      "silent": 4,
+      "files": 4
+     },
+     "g": {
+      "silent": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 30,
+      "files": 30
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.013,
+    "seconds_max": 0.04,
+    "mb_median": 14,
+    "mb_max": 14,
+    "healthy": {
+     "files": 30,
+     "alarms": 0
+    }
+   },
+   "horn": {
+    "groups": {
+     "a": {
+      "silent": 5,
+      "files": 5
+     },
+     "b": {
+      "silent": 4,
+      "files": 4
+     },
+     "c": {
+      "silent": 4,
+      "files": 4
+     },
+     "d": {
+      "silent": 5,
+      "files": 5
+     },
+     "e": {
+      "silent": 4,
+      "files": 4
+     },
+     "f": {
+      "silent": 4,
+      "files": 4
+     },
+     "g": {
+      "silent": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 30,
+      "files": 30
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.015,
+    "seconds_max": 0.04,
+    "mb_median": 14,
+    "mb_max": 14,
+    "healthy": {
+     "files": 30,
+     "alarms": 0
+    }
+   },
+   "pdfa11y": {
+    "groups": {
+     "a": {
+      "silent": 5,
+      "files": 5
+     },
+     "b": {
+      "fail": 4,
+      "files": 4
+     },
+     "c": {
+      "silent": 4,
+      "files": 4
+     },
+     "d": {
+      "silent": 5,
+      "files": 5
+     },
+     "e": {
+      "silent": 4,
+      "files": 4
+     },
+     "f": {
+      "silent": 4,
+      "files": 4
+     },
+     "g": {
+      "silent": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 30,
+      "files": 30
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.01,
+    "seconds_max": 0.02,
+    "mb_median": 14,
+    "mb_max": 17,
+    "healthy": {
+     "files": 30,
+     "alarms": 2
+    }
+   },
+   "outloud": {
+    "groups": {
+     "a": {
+      "silent": 3,
+      "files": 5,
+      "advice": 2
+     },
+     "b": {
+      "silent": 4,
+      "files": 4
+     },
+     "c": {
+      "silent": 4,
+      "files": 4
+     },
+     "d": {
+      "advice": 1,
+      "files": 5,
+      "silent": 4
+     },
+     "e": {
+      "silent": 4,
+      "files": 4
+     },
+     "f": {
+      "fail": 3,
+      "files": 4,
+      "silent": 1
+     },
+     "g": {
+      "fail": 1,
+      "files": 4,
+      "silent": 3
+     },
+     "good": {
+      "silent": 30,
+      "files": 30
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.269,
+    "seconds_max": 0.33,
+    "mb_median": 83,
+    "mb_max": 90,
+    "healthy": {
+     "files": 30,
+     "alarms": 0
+    }
+   }
+  }
+ }
+}

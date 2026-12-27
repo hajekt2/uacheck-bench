@@ -1,0 +1,1345 @@
+tool,file,expect,type,result,rules
+horn,annot-in-p.pdf,bad,,fail,28-002
+outloud,annot-in-p.pdf,bad,,fail,LNK-006
+page,annot-in-p.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:1
+pdfa11y,annot-in-p.pdf,bad,,silent,
+uacheck,annot-in-p.pdf,bad,,fail,annotation-tagged-annot
+verapdf,annot-in-p.pdf,bad,,fail,7.18.1-1
+horn,annot-no-contents-two.pdf,bad,,fail,28-004
+outloud,annot-no-contents-two.pdf,bad,,fail,LNK-002
+page,annot-no-contents-two.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2
+pdfa11y,annot-no-contents-two.pdf,bad,,fail,UA-28-025
+uacheck,annot-no-contents-two.pdf,bad,,fail,annotation-alternative-description
+verapdf,annot-no-contents-two.pdf,bad,,fail,7.18.1-2
+horn,annot-no-contents.pdf,bad,,fail,28-004
+outloud,annot-no-contents.pdf,bad,,fail,LNK-002
+page,annot-no-contents.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2
+pdfa11y,annot-no-contents.pdf,bad,,fail,UA-28-025
+uacheck,annot-no-contents.pdf,bad,,fail,annotation-alternative-description
+verapdf,annot-no-contents.pdf,bad,,fail,7.18.1-2
+horn,annot-trapnet.pdf,bad,,fail,28-007
+outloud,annot-trapnet.pdf,bad,,silent,
+page,annot-trapnet.pdf,bad,,fail,ISO 14289-1:2014:7.18.2:1
+pdfa11y,annot-trapnet.pdf,bad,,fail,UA-28-006 UA-28-012
+uacheck,annot-trapnet.pdf,bad,,fail,no-trapnet-annotations
+verapdf,annot-trapnet.pdf,bad,,fail,7.18.2-1
+horn,annot-unknown-subtype.pdf,bad,,fail,28-002 28-006
+outloud,annot-unknown-subtype.pdf,bad,,fail,LNK-006
+page,annot-unknown-subtype.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:1
+pdfa11y,annot-unknown-subtype.pdf,bad,,fail,UA-28-004
+uacheck,annot-unknown-subtype.pdf,bad,,fail,annotation-tagged-annot
+verapdf,annot-unknown-subtype.pdf,bad,,fail,7.18.1-1
+horn,annot-untagged.pdf,bad,,fail,28-002
+outloud,annot-untagged.pdf,bad,,fail,LNK-006
+page,annot-untagged.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:1
+pdfa11y,annot-untagged.pdf,bad,,fail,UA-28-004
+uacheck,annot-untagged.pdf,bad,,fail,annotation-tagged-annot
+verapdf,annot-untagged.pdf,bad,,fail,7.18.1-1
+horn,base-fonts.pdf,good,,silent,
+outloud,base-fonts.pdf,good,,silent,
+page,base-fonts.pdf,good,,fail,ISO 14289-1:2014:7.21.4.1:2
+pdfa11y,base-fonts.pdf,good,,silent,
+uacheck,base-fonts.pdf,good,,silent,
+verapdf,base-fonts.pdf,good,,silent,
+horn,base-form.pdf,good,,silent,
+outloud,base-form.pdf,good,,fail,DOC-021
+page,base-form.pdf,good,,silent,
+pdfa11y,base-form.pdf,good,,fail,UA-28-023
+uacheck,base-form.pdf,good,,advice,annot-element-placement form-element-placement
+verapdf,base-form.pdf,good,,silent,
+horn,base-letter.pdf,good,,silent,
+outloud,base-letter.pdf,good,,silent,
+page,base-letter.pdf,good,,silent,
+pdfa11y,base-letter.pdf,good,,fail,UA-14-001 UA-15-005
+uacheck,base-letter.pdf,good,,silent,
+verapdf,base-letter.pdf,good,,silent,
+horn,base-manual.pdf,good,,silent,
+outloud,base-manual.pdf,good,,advice,NOTE-003
+page,base-manual.pdf,good,,silent,
+pdfa11y,base-manual.pdf,good,,advice,UA-16-003
+uacheck,base-manual.pdf,good,,advice,note-element-placement note-label note-referring-link toc-entry-contains-one-link
+verapdf,base-manual.pdf,good,,silent,
+horn,base-mixed.pdf,good,,fail,09-007
+outloud,base-mixed.pdf,good,,advice,NOTE-003
+page,base-mixed.pdf,good,,fail,ISO 14289-1:2014:7.21.4.1:2
+pdfa11y,base-mixed.pdf,good,,silent,
+uacheck,base-mixed.pdf,good,,advice,figure-bounding-box note-element-placement note-label note-referring-link
+verapdf,base-mixed.pdf,good,,silent,
+horn,base-nolang.pdf,good,,silent,
+outloud,base-nolang.pdf,good,,fail,DOC-013
+page,base-nolang.pdf,good,,silent,
+pdfa11y,base-nolang.pdf,good,,advice,UA-11-001
+uacheck,base-nolang.pdf,good,,advice,figure-bounding-box
+verapdf,base-nolang.pdf,good,,silent,
+horn,base-report.pdf,good,,silent,
+outloud,base-report.pdf,good,,advice,NOTE-003
+page,base-report.pdf,good,,silent,
+pdfa11y,base-report.pdf,good,,advice,UA-16-003
+uacheck,base-report.pdf,good,,advice,figure-bounding-box note-element-placement note-label note-referring-link
+verapdf,base-report.pdf,good,,silent,
+horn,base-secure.pdf,good,,fail,26-x01
+outloud,base-secure.pdf,good,,silent,
+page,base-secure.pdf,good,,silent,
+pdfa11y,base-secure.pdf,good,,fail,UA-11-003 UA-14-001 UA-15-005
+uacheck,base-secure.pdf,good,,silent,
+verapdf,base-secure.pdf,good,,silent,
+horn,doc-displaydoctitle-false.pdf,bad,,fail,07-001 07-002
+outloud,doc-displaydoctitle-false.pdf,bad,,fail,DOC-011
+page,doc-displaydoctitle-false.pdf,bad,,fail,ISO 14289-1:2014:7.1:10
+pdfa11y,doc-displaydoctitle-false.pdf,bad,,fail,UA-07-001
+uacheck,doc-displaydoctitle-false.pdf,bad,,fail,display-document-title-preference
+verapdf,doc-displaydoctitle-false.pdf,bad,,fail,7.1-10
+horn,doc-displaydoctitle-missing.pdf,bad,,fail,07-001
+outloud,doc-displaydoctitle-missing.pdf,bad,,fail,DOC-011
+page,doc-displaydoctitle-missing.pdf,bad,,fail,ISO 14289-1:2014:7.1:10
+pdfa11y,doc-displaydoctitle-missing.pdf,bad,,fail,UA-07-001
+uacheck,doc-displaydoctitle-missing.pdf,bad,,fail,display-document-title-preference
+verapdf,doc-displaydoctitle-missing.pdf,bad,,fail,7.1-10
+horn,doc-marked-false.pdf,bad,,fail,01-x01
+outloud,doc-marked-false.pdf,bad,,fail,DOC-001
+page,doc-marked-false.pdf,bad,,fail,ISO 14289-1:2014:6.2:1
+pdfa11y,doc-marked-false.pdf,bad,,fail,UA-01-002
+uacheck,doc-marked-false.pdf,bad,,fail,document-marked-tagged
+verapdf,doc-marked-false.pdf,bad,,fail,6.2-1
+horn,doc-no-markinfo.pdf,bad,,fail,01-x01
+outloud,doc-no-markinfo.pdf,bad,,fail,DOC-001
+page,doc-no-markinfo.pdf,bad,,fail,ISO 14289-1:2014:6.2:1
+pdfa11y,doc-no-markinfo.pdf,bad,,fail,UA-01-002
+uacheck,doc-no-markinfo.pdf,bad,,fail,document-marked-tagged
+verapdf,doc-no-markinfo.pdf,bad,,fail,6.2-1
+horn,doc-no-metadata.pdf,bad,,fail,06-001 06-002
+outloud,doc-no-metadata.pdf,bad,,fail,DOC-010 DOC-012
+page,doc-no-metadata.pdf,bad,,fail,ISO 14289-1:2014:7.1:8
+pdfa11y,doc-no-metadata.pdf,bad,,fail,UA-06-003 UA-06-004
+uacheck,doc-no-metadata.pdf,bad,,fail,document-title-metadata metadata-stream-present pdf-ua-version-identifier-present
+verapdf,doc-no-metadata.pdf,bad,,fail,7.1-8
+horn,doc-no-struct-tree.pdf,bad,,fail,01-x02
+outloud,doc-no-struct-tree.pdf,bad,,fail,DOC-002
+page,doc-no-struct-tree.pdf,bad,,fail,ISO 14289-1:2014:7.1:11 ISO 14289-1:2014:7.1:3
+pdfa11y,doc-no-struct-tree.pdf,bad,,fail,UA-01-005 UA-02-003
+uacheck,doc-no-struct-tree.pdf,bad,,fail,content-tagged-or-artifact document-marked-tagged
+verapdf,doc-no-struct-tree.pdf,bad,,fail,7.1-11 7.1-3
+horn,doc-no-title.pdf,bad,,fail,06-003
+outloud,doc-no-title.pdf,bad,,fail,DOC-010
+page,doc-no-title.pdf,bad,,fail,ISO 14289-1:2014:7.1:9
+pdfa11y,doc-no-title.pdf,bad,,fail,UA-06-004
+uacheck,doc-no-title.pdf,bad,,fail,document-title-metadata
+verapdf,doc-no-title.pdf,bad,,fail,7.1-9
+horn,doc-no-ua-id.pdf,bad,,fail,06-002
+outloud,doc-no-ua-id.pdf,bad,,fail,DOC-012
+page,doc-no-ua-id.pdf,bad,,fail,ISO 14289-1:2014:5:1
+pdfa11y,doc-no-ua-id.pdf,bad,,fail,UA-06-003
+uacheck,doc-no-ua-id.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,doc-no-ua-id.pdf,bad,,fail,5-1
+horn,doc-suspects.pdf,bad,,fail,01-007
+outloud,doc-suspects.pdf,bad,,fail,DOC-003
+page,doc-suspects.pdf,bad,,fail,ISO 14289-1:2014:7.1:4
+pdfa11y,doc-suspects.pdf,bad,,fail,UA-01-016
+uacheck,doc-suspects.pdf,bad,,fail,no-suspect-content-flagged
+verapdf,doc-suspects.pdf,bad,,fail,7.1-4
+horn,doc-ua-part-3.pdf,bad,,fail,06-002
+outloud,doc-ua-part-3.pdf,bad,,silent,
+page,doc-ua-part-3.pdf,bad,,fail,ISO 14289-1:2014:5:2
+pdfa11y,doc-ua-part-3.pdf,bad,,fail,UA-06-003
+uacheck,doc-ua-part-3.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,doc-ua-part-3.pdf,bad,,fail,5-2
+horn,doc-ua-prefix.pdf,bad,,fail,06-002
+outloud,doc-ua-prefix.pdf,bad,,silent,
+page,doc-ua-prefix.pdf,bad,,fail,ISO 14289-1:2014:5:3
+pdfa11y,doc-ua-prefix.pdf,bad,,fail,UA-06-003
+uacheck,doc-ua-prefix.pdf,bad,,fail,pdf-ua-version-identifier-present
+verapdf,doc-ua-prefix.pdf,bad,,fail,5-3
+horn,elem-no-parent.pdf,bad,,silent,
+outloud,elem-no-parent.pdf,bad,,fail,TAG-023
+page,elem-no-parent.pdf,bad,,fail,ISO 14289-1:2014:7.1:12 ISO 14289-1:2014:7.1:3
+pdfa11y,elem-no-parent.pdf,bad,,fail,UA-01-014
+uacheck,elem-no-parent.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,elem-no-parent.pdf,bad,,fail,7.1-12 7.1-3 7.2-9
+horn,fig-empty-alt.pdf,bad,,fail,13-004
+outloud,fig-empty-alt.pdf,bad,,fail,FIG-002
+page,fig-empty-alt.pdf,bad,,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,fig-empty-alt.pdf,bad,,fail,UA-13-004
+uacheck,fig-empty-alt.pdf,bad,,fail,figure-alternative-text
+verapdf,fig-empty-alt.pdf,bad,,fail,7.3-1
+horn,fig-no-alt-two.pdf,bad,,fail,13-004
+outloud,fig-no-alt-two.pdf,bad,,fail,FIG-001
+page,fig-no-alt-two.pdf,bad,,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,fig-no-alt-two.pdf,bad,,fail,UA-13-004
+uacheck,fig-no-alt-two.pdf,bad,,fail,figure-alternative-text
+verapdf,fig-no-alt-two.pdf,bad,,fail,7.3-1
+horn,fig-no-alt.pdf,bad,,fail,13-004
+outloud,fig-no-alt.pdf,bad,,fail,FIG-001
+page,fig-no-alt.pdf,bad,,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,fig-no-alt.pdf,bad,,fail,UA-13-004
+uacheck,fig-no-alt.pdf,bad,,fail,figure-alternative-text
+verapdf,fig-no-alt.pdf,bad,,fail,7.3-1
+horn,fig-role-no-alt.pdf,bad,,silent,
+outloud,fig-role-no-alt.pdf,bad,,fail,FIG-001
+page,fig-role-no-alt.pdf,bad,,fail,ISO 14289-1:2014:7.3:1
+pdfa11y,fig-role-no-alt.pdf,bad,,fail,UA-13-004
+uacheck,fig-role-no-alt.pdf,bad,,fail,figure-alternative-text
+verapdf,fig-role-no-alt.pdf,bad,,fail,7.3-1
+horn,file-no-f-annot.pdf,bad,,fail,28-016
+outloud,file-no-f-annot.pdf,bad,,silent,
+page,file-no-f-annot.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,file-no-f-annot.pdf,bad,,silent,
+uacheck,file-no-f-annot.pdf,bad,,fail,embedded-file-carries-names
+verapdf,file-no-f-annot.pdf,bad,,fail,7.11-1
+horn,file-no-uf-two.pdf,bad,,fail,21-001
+outloud,file-no-uf-two.pdf,bad,,advice,DOC-031
+page,file-no-uf-two.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,file-no-uf-two.pdf,bad,,fail,UA-12-003
+uacheck,file-no-uf-two.pdf,bad,,fail,embedded-file-carries-names
+verapdf,file-no-uf-two.pdf,bad,,fail,7.11-1
+horn,file-no-uf.pdf,bad,,fail,21-001
+outloud,file-no-uf.pdf,bad,,advice,DOC-031
+page,file-no-uf.pdf,bad,,fail,ISO 14289-1:2014:7.11:1
+pdfa11y,file-no-uf.pdf,bad,,fail,UA-12-003
+uacheck,file-no-uf.pdf,bad,,fail,embedded-file-carries-names
+verapdf,file-no-uf.pdf,bad,,fail,7.11-1
+horn,font-bad-cidtogidmap.pdf,bad,,fail,31-004
+outloud,font-bad-cidtogidmap.pdf,bad,,silent,
+page,font-bad-cidtogidmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.2:1
+pdfa11y,font-bad-cidtogidmap.pdf,bad,,fail,UA-31-001
+uacheck,font-bad-cidtogidmap.pdf,bad,,fail,cidtogidmap-entry-present
+verapdf,font-bad-cidtogidmap.pdf,bad,,fail,7.21.3.2-1
+horn,font-charset-incomplete.pdf,bad,,fail,31-012
+outloud,font-charset-incomplete.pdf,bad,,silent,
+page,font-charset-incomplete.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.2:1
+pdfa11y,font-charset-incomplete.pdf,bad,,silent,
+uacheck,font-charset-incomplete.pdf,bad,,fail,font-subset-charset-matches
+verapdf,font-charset-incomplete.pdf,bad,,fail,7.21.4.2-1
+horn,font-cid-not-embedded.pdf,bad,,fail,31-009
+outloud,font-cid-not-embedded.pdf,bad,,fail,TXT-001
+page,font-cid-not-embedded.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:1
+pdfa11y,font-cid-not-embedded.pdf,bad,,fail,UA-09-001
+uacheck,font-cid-not-embedded.pdf,bad,,fail,fonts-embedded
+verapdf,font-cid-not-embedded.pdf,bad,,fail,7.21.4.1-1
+horn,font-cidset-incomplete.pdf,bad,,fail,31-014
+outloud,font-cidset-incomplete.pdf,bad,,silent,
+page,font-cidset-incomplete.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.2:2
+pdfa11y,font-cidset-incomplete.pdf,bad,,silent,
+uacheck,font-cidset-incomplete.pdf,bad,,fail,font-subset-cidset-matches
+verapdf,font-cidset-incomplete.pdf,bad,,fail,7.21.4.2-2
+horn,font-cmap-not-embedded.pdf,bad,,fail,31-006
+outloud,font-cmap-not-embedded.pdf,bad,,silent,
+page,font-cmap-not-embedded.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1 ISO 14289-1:2014:7.21.3.3:1
+pdfa11y,font-cmap-not-embedded.pdf,bad,,silent,
+uacheck,font-cmap-not-embedded.pdf,bad,,fail,cmap-predefined-or-embedded
+verapdf,font-cmap-not-embedded.pdf,bad,,fail,7.21.3.1-1 7.21.3.3-1
+horn,font-cmap-ordering.pdf,bad,,silent,
+outloud,font-cmap-ordering.pdf,bad,,silent,
+page,font-cmap-ordering.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1
+pdfa11y,font-cmap-ordering.pdf,bad,,silent,
+uacheck,font-cmap-ordering.pdf,bad,,fail,composite-font-ordering-matches
+verapdf,font-cmap-ordering.pdf,bad,,fail,7.21.3.1-1
+horn,font-cmap-registry.pdf,bad,,silent,
+outloud,font-cmap-registry.pdf,bad,,silent,
+page,font-cmap-registry.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.1:1
+pdfa11y,font-cmap-registry.pdf,bad,,silent,
+uacheck,font-cmap-registry.pdf,bad,,fail,composite-font-registry-matches
+verapdf,font-cmap-registry.pdf,bad,,fail,7.21.3.1-1
+horn,font-cmap-supplement.pdf,bad,,silent,
+outloud,font-cmap-supplement.pdf,bad,,silent,
+page,font-cmap-supplement.pdf,bad,,silent,
+pdfa11y,font-cmap-supplement.pdf,bad,,silent,
+uacheck,font-cmap-supplement.pdf,bad,,fail,composite-font-supplement-not-lower
+verapdf,font-cmap-supplement.pdf,bad,,silent,
+horn,font-cmap-usecmap.pdf,bad,,fail,31-008
+outloud,font-cmap-usecmap.pdf,bad,,silent,
+page,font-cmap-usecmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.3:1 ISO 14289-1:2014:7.21.3.3:3
+pdfa11y,font-cmap-usecmap.pdf,bad,,silent,
+uacheck,font-cmap-usecmap.pdf,bad,,fail,cmap-predefined-or-embedded cmap-references-only-predefined-cmaps
+verapdf,font-cmap-usecmap.pdf,bad,,fail,7.21.3.3-1 7.21.3.3-3
+horn,font-cmap-wmode.pdf,bad,,fail,31-007
+outloud,font-cmap-wmode.pdf,bad,,silent,
+page,font-cmap-wmode.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.3:2
+pdfa11y,font-cmap-wmode.pdf,bad,,silent,
+uacheck,font-cmap-wmode.pdf,bad,,fail,cmap-writing-mode-consistent
+verapdf,font-cmap-wmode.pdf,bad,,fail,7.21.3.3-2
+horn,font-glyph-missing-t1.pdf,bad,,fail,31-011
+outloud,font-glyph-missing-t1.pdf,bad,,fail,TXT-005
+page,font-glyph-missing-t1.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:2
+pdfa11y,font-glyph-missing-t1.pdf,bad,,silent,
+uacheck,font-glyph-missing-t1.pdf,bad,,fail,embedded-font-contains-used-glyphs no-notdef-glyph-referenced
+verapdf,font-glyph-missing-t1.pdf,bad,,fail,7.21.4.1-2 7.21.5-1
+horn,font-glyph-missing.pdf,bad,,fail,31-011
+outloud,font-glyph-missing.pdf,bad,,fail,TXT-005
+page,font-glyph-missing.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:2
+pdfa11y,font-glyph-missing.pdf,bad,,silent,
+uacheck,font-glyph-missing.pdf,bad,,fail,embedded-font-contains-used-glyphs no-notdef-glyph-referenced
+verapdf,font-glyph-missing.pdf,bad,,fail,7.21.8-1
+horn,font-no-cidtogidmap.pdf,bad,,fail,31-005
+outloud,font-no-cidtogidmap.pdf,bad,,fail,TXT-007
+page,font-no-cidtogidmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.3.2:1
+pdfa11y,font-no-cidtogidmap.pdf,bad,,silent,
+uacheck,font-no-cidtogidmap.pdf,bad,,fail,cidtogidmap-entry-present
+verapdf,font-no-cidtogidmap.pdf,bad,,fail,7.21.3.2-1
+horn,font-no-tounicode-cid.pdf,bad,,fail,31-027
+outloud,font-no-tounicode-cid.pdf,bad,,fail,TXT-002
+page,font-no-tounicode-cid.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,font-no-tounicode-cid.pdf,bad,,fail,UA-10-001
+uacheck,font-no-tounicode-cid.pdf,bad,,fail,text-maps-to-unicode
+verapdf,font-no-tounicode-cid.pdf,bad,,fail,7.21.7-1
+horn,font-no-tounicode-cmap.pdf,bad,,fail,31-027
+outloud,font-no-tounicode-cmap.pdf,bad,,fail,TXT-003
+page,font-no-tounicode-cmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,font-no-tounicode-cmap.pdf,bad,,fail,UA-10-001
+uacheck,font-no-tounicode-cmap.pdf,bad,,fail,text-maps-to-unicode
+verapdf,font-no-tounicode-cmap.pdf,bad,,fail,7.21.7-1
+horn,font-no-tounicode-symbolic.pdf,bad,,fail,31-027
+outloud,font-no-tounicode-symbolic.pdf,bad,,fail,TXT-002
+page,font-no-tounicode-symbolic.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,font-no-tounicode-symbolic.pdf,bad,,fail,UA-10-001
+uacheck,font-no-tounicode-symbolic.pdf,bad,,fail,text-maps-to-unicode
+verapdf,font-no-tounicode-symbolic.pdf,bad,,fail,7.21.7-1
+horn,font-no-tounicode-t1.pdf,bad,,fail,31-027
+outloud,font-no-tounicode-t1.pdf,bad,,silent,
+page,font-no-tounicode-t1.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,font-no-tounicode-t1.pdf,bad,,fail,UA-10-001
+uacheck,font-no-tounicode-t1.pdf,bad,,fail,text-maps-to-unicode
+verapdf,font-no-tounicode-t1.pdf,bad,,fail,7.21.7-1
+horn,font-not-embedded.pdf,bad,,fail,31-009
+outloud,font-not-embedded.pdf,bad,,fail,TXT-001
+page,font-not-embedded.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:1
+pdfa11y,font-not-embedded.pdf,bad,,fail,UA-09-001
+uacheck,font-not-embedded.pdf,bad,,fail,fonts-embedded
+verapdf,font-not-embedded.pdf,bad,,fail,7.21.4.1-1
+horn,font-notdef-invisible.pdf,bad,,fail,10-001
+outloud,font-notdef-invisible.pdf,bad,,fail,TXT-005
+page,font-notdef-invisible.pdf,bad,,fail,ISO 14289-1:2014:7.21.8:1
+pdfa11y,font-notdef-invisible.pdf,bad,,fail,UA-10-002 UA-10-004
+uacheck,font-notdef-invisible.pdf,bad,,fail,no-notdef-glyph-referenced text-maps-to-unicode
+verapdf,font-notdef-invisible.pdf,bad,,fail,7.21.7-1 7.21.8-1
+horn,font-notdef.pdf,bad,,fail,10-001 31-030
+outloud,font-notdef.pdf,bad,,fail,TXT-005
+page,font-notdef.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1 ISO 14289-1:2014:7.21.8:1
+pdfa11y,font-notdef.pdf,bad,,fail,UA-10-002 UA-10-004
+uacheck,font-notdef.pdf,bad,,fail,font-glyph-widths-match no-notdef-glyph-referenced text-maps-to-unicode
+verapdf,font-notdef.pdf,bad,,fail,7.21.5-1 7.21.7-1 7.21.8-1
+horn,font-standard14.pdf,bad,,fail,31-009
+outloud,font-standard14.pdf,bad,,fail,TXT-001
+page,font-standard14.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:1
+pdfa11y,font-standard14.pdf,bad,,advice,UA-09-001
+uacheck,font-standard14.pdf,bad,,fail,fonts-embedded
+verapdf,font-standard14.pdf,bad,,fail,7.21.4.1-1
+horn,font-symbolic-cmaps.pdf,bad,,fail,31-026
+outloud,font-symbolic-cmaps.pdf,bad,,silent,
+page,font-symbolic-cmaps.pdf,bad,,fail,ISO 14289-1:2014:7.21.5:1 ISO 14289-1:2014:7.21.6:4
+pdfa11y,font-symbolic-cmaps.pdf,bad,,silent,
+uacheck,font-symbolic-cmaps.pdf,bad,,fail,symbolic-truetype-has-symbol-cmap
+verapdf,font-symbolic-cmaps.pdf,bad,,fail,7.21.6-4
+horn,font-symbolic-encoding.pdf,bad,,fail,31-024
+outloud,font-symbolic-encoding.pdf,bad,,silent,
+page,font-symbolic-encoding.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:3
+pdfa11y,font-symbolic-encoding.pdf,bad,,silent,
+uacheck,font-symbolic-encoding.pdf,bad,,fail,symbolic-truetype-font-declares-no-encoding
+verapdf,font-symbolic-encoding.pdf,bad,,fail,7.21.6-3
+horn,font-symbolic-no-cmap.pdf,bad,,fail,31-011 31-025
+outloud,font-symbolic-no-cmap.pdf,bad,,fail,TXT-005
+page,font-symbolic-no-cmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:2 ISO 14289-1:2014:7.21.6:4
+pdfa11y,font-symbolic-no-cmap.pdf,bad,,silent,
+uacheck,font-symbolic-no-cmap.pdf,bad,,fail,symbolic-truetype-has-cmap
+verapdf,font-symbolic-no-cmap.pdf,bad,,fail,7.21.4.1-2 7.21.5-1 7.21.6-4
+horn,font-tounicode-bom.pdf,bad,,fail,31-029
+outloud,font-tounicode-bom.pdf,bad,,fail,TXT-006
+page,font-tounicode-bom.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,font-tounicode-bom.pdf,bad,,fail,UA-10-003
+uacheck,font-tounicode-bom.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,font-tounicode-bom.pdf,bad,,fail,7.21.7-2
+horn,font-tounicode-fffe.pdf,bad,,fail,31-029
+outloud,font-tounicode-fffe.pdf,bad,,fail,TXT-006
+page,font-tounicode-fffe.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,font-tounicode-fffe.pdf,bad,,fail,UA-10-003
+uacheck,font-tounicode-fffe.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,font-tounicode-fffe.pdf,bad,,fail,7.21.7-2
+horn,font-tounicode-gap.pdf,bad,,fail,10-001
+outloud,font-tounicode-gap.pdf,bad,,advice,TXT-003
+page,font-tounicode-gap.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,font-tounicode-gap.pdf,bad,,fail,UA-10-002
+uacheck,font-tounicode-gap.pdf,bad,,fail,text-maps-to-unicode
+verapdf,font-tounicode-gap.pdf,bad,,fail,7.21.7-1
+horn,font-tounicode-zero-unused.pdf,bad,,fail,31-028
+outloud,font-tounicode-zero-unused.pdf,bad,,silent,
+page,font-tounicode-zero-unused.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,font-tounicode-zero-unused.pdf,bad,,fail,UA-10-003
+uacheck,font-tounicode-zero-unused.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,font-tounicode-zero-unused.pdf,bad,,silent,
+horn,font-tounicode-zero.pdf,bad,,fail,31-028
+outloud,font-tounicode-zero.pdf,bad,,fail,TXT-006
+page,font-tounicode-zero.pdf,bad,,fail,ISO 14289-1:2014:7.21.7:2
+pdfa11y,font-tounicode-zero.pdf,bad,,fail,UA-10-003
+uacheck,font-tounicode-zero.pdf,bad,,fail,tounicode-no-invalid-values
+verapdf,font-tounicode-zero.pdf,bad,,fail,7.21.7-2
+horn,font-tt-differences-cmap.pdf,bad,,fail,31-023
+outloud,font-tt-differences-cmap.pdf,bad,,silent,
+page,font-tt-differences-cmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,font-tt-differences-cmap.pdf,bad,,silent,
+uacheck,font-tt-differences-cmap.pdf,bad,,fail,non-symbolic-truetype-differences-unicode-cmap
+verapdf,font-tt-differences-cmap.pdf,bad,,fail,7.21.6-2
+horn,font-tt-differences-name.pdf,bad,,fail,31-022
+outloud,font-tt-differences-name.pdf,bad,,silent,
+page,font-tt-differences-name.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,font-tt-differences-name.pdf,bad,,silent,
+uacheck,font-tt-differences-name.pdf,bad,,fail,non-symbolic-truetype-names-standard
+verapdf,font-tt-differences-name.pdf,bad,,fail,7.21.6-2
+horn,font-tt-lookup.pdf,bad,,fail,31-018
+outloud,font-tt-lookup.pdf,bad,,fail,TXT-005
+page,font-tt-lookup.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:2
+pdfa11y,font-tt-lookup.pdf,bad,,silent,
+uacheck,font-tt-lookup.pdf,bad,,fail,embedded-font-contains-used-glyphs font-glyph-widths-match no-notdef-glyph-referenced non-symbolic-truetype-glyphs-in-cmap
+verapdf,font-tt-lookup.pdf,bad,,fail,7.21.4.1-2 7.21.5-1
+horn,font-tt-no-baseencoding.pdf,bad,,silent,
+outloud,font-tt-no-baseencoding.pdf,bad,,silent,
+page,font-tt-no-baseencoding.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,font-tt-no-baseencoding.pdf,bad,,silent,
+uacheck,font-tt-no-baseencoding.pdf,bad,,fail,non-symbolic-truetype-font-declares-encoding
+verapdf,font-tt-no-baseencoding.pdf,bad,,fail,7.21.6-2
+horn,font-tt-no-encoding.pdf,bad,,fail,31-019
+outloud,font-tt-no-encoding.pdf,bad,,silent,
+page,font-tt-no-encoding.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,font-tt-no-encoding.pdf,bad,,silent,
+uacheck,font-tt-no-encoding.pdf,bad,,fail,non-symbolic-truetype-font-declares-encoding
+verapdf,font-tt-no-encoding.pdf,bad,,fail,7.21.6-2
+horn,font-tt-only-symbol-cmap.pdf,bad,,fail,31-017
+outloud,font-tt-only-symbol-cmap.pdf,bad,,fail,TXT-005
+page,font-tt-only-symbol-cmap.pdf,bad,,fail,ISO 14289-1:2014:7.21.4.1:2 ISO 14289-1:2014:7.21.6:1
+pdfa11y,font-tt-only-symbol-cmap.pdf,bad,,silent,
+uacheck,font-tt-only-symbol-cmap.pdf,bad,,fail,non-symbolic-truetype-has-non-symbolic-cmap
+verapdf,font-tt-only-symbol-cmap.pdf,bad,,fail,7.21.4.1-2 7.21.5-1 7.21.6-1
+horn,font-tt-standardencoding.pdf,bad,,fail,31-021
+outloud,font-tt-standardencoding.pdf,bad,,silent,
+page,font-tt-standardencoding.pdf,bad,,fail,ISO 14289-1:2014:7.21.6:2
+pdfa11y,font-tt-standardencoding.pdf,bad,,silent,
+uacheck,font-tt-standardencoding.pdf,bad,,fail,non-symbolic-truetype-font-declares-encoding
+verapdf,font-tt-standardencoding.pdf,bad,,fail,7.21.4.1-1 7.21.6-2 7.21.8-1
+horn,font-width-cid.pdf,bad,,fail,31-016
+outloud,font-width-cid.pdf,bad,,silent,
+page,font-width-cid.pdf,bad,,fail,ISO 14289-1:2014:7.21.5:1
+pdfa11y,font-width-cid.pdf,bad,,silent,
+uacheck,font-width-cid.pdf,bad,,fail,font-glyph-widths-match
+verapdf,font-width-cid.pdf,bad,,fail,7.21.5-1
+horn,font-width-small.pdf,bad,,fail,31-016
+outloud,font-width-small.pdf,bad,,silent,
+page,font-width-small.pdf,bad,,fail,ISO 14289-1:2014:7.21.5:1
+pdfa11y,font-width-small.pdf,bad,,silent,
+uacheck,font-width-small.pdf,bad,,fail,font-glyph-widths-match
+verapdf,font-width-small.pdf,bad,,fail,7.21.5-1
+horn,font-width-t1.pdf,bad,,fail,31-016
+outloud,font-width-t1.pdf,bad,,silent,
+page,font-width-t1.pdf,bad,,fail,ISO 14289-1:2014:7.21.5:1
+pdfa11y,font-width-t1.pdf,bad,,silent,
+uacheck,font-width-t1.pdf,bad,,fail,font-glyph-widths-match
+verapdf,font-width-t1.pdf,bad,,fail,7.21.5-1
+horn,font-width.pdf,bad,,fail,31-016
+outloud,font-width.pdf,bad,,silent,
+page,font-width.pdf,bad,,fail,ISO 14289-1:2014:7.21.5:1
+pdfa11y,font-width.pdf,bad,,silent,
+uacheck,font-width.pdf,bad,,fail,font-glyph-widths-match
+verapdf,font-width.pdf,bad,,fail,7.21.5-1
+horn,form-extra-child.pdf,bad,,silent,
+outloud,form-extra-child.pdf,bad,,silent,
+page,form-extra-child.pdf,bad,,fail,ISO 14289-1:2014:7.18.4:2
+pdfa11y,form-extra-child.pdf,bad,,silent,
+uacheck,form-extra-child.pdf,bad,,silent,
+verapdf,form-extra-child.pdf,bad,,fail,7.18.4-2
+horn,formula-actualtext-only.pdf,bad,,silent,
+outloud,formula-actualtext-only.pdf,bad,,silent,
+page,formula-actualtext-only.pdf,bad,,silent,
+pdfa11y,formula-actualtext-only.pdf,bad,,silent,
+uacheck,formula-actualtext-only.pdf,bad,,fail,formula-alternative-text
+verapdf,formula-actualtext-only.pdf,bad,,silent,
+horn,formula-no-alt-two.pdf,bad,,fail,17-002
+outloud,formula-no-alt-two.pdf,bad,,fail,MATH-001
+page,formula-no-alt-two.pdf,bad,,fail,ISO 14289-1:2014:7.7:1
+pdfa11y,formula-no-alt-two.pdf,bad,,fail,UA-17-001
+uacheck,formula-no-alt-two.pdf,bad,,fail,formula-alternative-text
+verapdf,formula-no-alt-two.pdf,bad,,fail,7.7-1
+horn,formula-no-alt.pdf,bad,,fail,17-002
+outloud,formula-no-alt.pdf,bad,,fail,MATH-001
+page,formula-no-alt.pdf,bad,,fail,ISO 14289-1:2014:7.7:1
+pdfa11y,formula-no-alt.pdf,bad,,fail,UA-17-001
+uacheck,formula-no-alt.pdf,bad,,fail,formula-alternative-text
+verapdf,formula-no-alt.pdf,bad,,fail,7.7-1
+horn,head-first-h2.pdf,bad,,advice,14-002
+outloud,head-first-h2.pdf,bad,,fail,HDG-002
+page,head-first-h2.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,head-first-h2.pdf,bad,,fail,UA-14-003
+uacheck,head-first-h2.pdf,bad,,fail,first-numbered-heading-h1
+verapdf,head-first-h2.pdf,bad,,fail,7.4.2-1
+horn,head-mixed.pdf,bad,,fail,14-007
+outloud,head-mixed.pdf,bad,,fail,HDG-003
+page,head-mixed.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1 ISO 14289-1:2014:7.4.4:2 ISO 14289-1:2014:7.4.4:3
+pdfa11y,head-mixed.pdf,bad,,fail,UA-14-003 UA-14-006
+uacheck,head-mixed.pdf,bad,,fail,first-numbered-heading-h1 one-heading-style-per-document
+verapdf,head-mixed.pdf,bad,,fail,7.4.2-1 7.4.4-2 7.4.4-3
+horn,head-skip-h7.pdf,bad,,silent,
+outloud,head-skip-h7.pdf,bad,,silent,
+page,head-skip-h7.pdf,bad,,silent,
+pdfa11y,head-skip-h7.pdf,bad,,silent,
+uacheck,head-skip-h7.pdf,bad,,fail,numbered-headings-do-not-skip-level
+verapdf,head-skip-h7.pdf,bad,,silent,
+horn,head-skip-late.pdf,bad,,fail,14-003
+outloud,head-skip-late.pdf,bad,,fail,HDG-001
+page,head-skip-late.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,head-skip-late.pdf,bad,,fail,UA-14-003
+uacheck,head-skip-late.pdf,bad,,fail,numbered-headings-do-not-skip-level
+verapdf,head-skip-late.pdf,bad,,fail,7.4.2-1
+horn,head-skip-rolemap.pdf,bad,,silent,
+outloud,head-skip-rolemap.pdf,bad,,fail,HDG-001
+page,head-skip-rolemap.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,head-skip-rolemap.pdf,bad,,fail,UA-14-003
+uacheck,head-skip-rolemap.pdf,bad,,fail,numbered-headings-do-not-skip-level
+verapdf,head-skip-rolemap.pdf,bad,,fail,7.4.2-1
+horn,head-skip.pdf,bad,,fail,14-003
+outloud,head-skip.pdf,bad,,fail,HDG-001
+page,head-skip.pdf,bad,,fail,ISO 14289-1:2014:7.4.2:1
+pdfa11y,head-skip.pdf,bad,,fail,UA-14-003
+uacheck,head-skip.pdf,bad,,fail,numbered-headings-do-not-skip-level
+verapdf,head-skip.pdf,bad,,fail,7.4.2-1
+horn,head-two-h.pdf,bad,,fail,14-006
+outloud,head-two-h.pdf,bad,,fail,HDG-005
+page,head-two-h.pdf,bad,,fail,ISO 14289-1:2014:7.4.4:1
+pdfa11y,head-two-h.pdf,bad,,fail,UA-14-008
+uacheck,head-two-h.pdf,bad,,fail,one-generic-heading-per-parent
+verapdf,head-two-h.pdf,bad,,fail,7.4.4-1
+horn,lang-actualtext.pdf,bad,,fail,11-002
+outloud,lang-actualtext.pdf,bad,,silent,
+page,lang-actualtext.pdf,bad,,fail,ISO 14289-1:2014:7.2:21
+pdfa11y,lang-actualtext.pdf,bad,,fail,UA-11-004
+uacheck,lang-actualtext.pdf,bad,,fail,actualtext-declares-language
+verapdf,lang-actualtext.pdf,bad,,fail,7.2-21
+horn,lang-alt.pdf,bad,,fail,11-002
+outloud,lang-alt.pdf,bad,,silent,
+page,lang-alt.pdf,bad,,fail,ISO 14289-1:2014:7.2:22
+pdfa11y,lang-alt.pdf,bad,,fail,UA-11-004
+uacheck,lang-alt.pdf,bad,,fail,alternative-text-declares-language
+verapdf,lang-alt.pdf,bad,,fail,7.2-22
+horn,lang-bad-code-mc.pdf,bad,,silent,
+outloud,lang-bad-code-mc.pdf,bad,,silent,
+page,lang-bad-code-mc.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,lang-bad-code-mc.pdf,bad,,silent,
+uacheck,lang-bad-code-mc.pdf,bad,,fail,document-language-well-formed
+verapdf,lang-bad-code-mc.pdf,bad,,fail,7.2-29
+horn,lang-bad-code.pdf,bad,,fail,11-001
+outloud,lang-bad-code.pdf,bad,,silent,
+page,lang-bad-code.pdf,bad,,fail,ISO 14289-1:2014:7.2:29
+pdfa11y,lang-bad-code.pdf,bad,,fail,UA-11-003
+uacheck,lang-bad-code.pdf,bad,,fail,document-language-well-formed
+verapdf,lang-bad-code.pdf,bad,,fail,7.2-29
+horn,lang-contents.pdf,bad,,fail,11-004
+outloud,lang-contents.pdf,bad,,silent,
+page,lang-contents.pdf,bad,,fail,ISO 14289-1:2014:7.2:24
+pdfa11y,lang-contents.pdf,bad,,fail,UA-11-005
+uacheck,lang-contents.pdf,bad,,fail,annotation-text-declares-language
+verapdf,lang-contents.pdf,bad,,fail,7.2-24
+horn,lang-expansion.pdf,bad,,fail,11-002
+outloud,lang-expansion.pdf,bad,,silent,
+page,lang-expansion.pdf,bad,,fail,ISO 14289-1:2014:7.2:23
+pdfa11y,lang-expansion.pdf,bad,,fail,UA-11-002 UA-11-004
+uacheck,lang-expansion.pdf,bad,,fail,expansion-text-declares-language
+verapdf,lang-expansion.pdf,bad,,fail,7.2-23
+horn,lang-outline.pdf,bad,,fail,11-003
+outloud,lang-outline.pdf,bad,,silent,
+page,lang-outline.pdf,bad,,fail,ISO 14289-1:2014:7.2:2
+pdfa11y,lang-outline.pdf,bad,,fail,UA-11-006
+uacheck,lang-outline.pdf,bad,,fail,outline-text-declares-language
+verapdf,lang-outline.pdf,bad,,fail,7.2-2
+horn,lang-text-two.pdf,bad,,silent,
+outloud,lang-text-two.pdf,bad,,silent,
+page,lang-text-two.pdf,bad,,fail,ISO 14289-1:2014:7.2:34
+pdfa11y,lang-text-two.pdf,bad,,fail,UA-11-002
+uacheck,lang-text-two.pdf,bad,,fail,text-runs-declare-their-language
+verapdf,lang-text-two.pdf,bad,,fail,7.2-34
+horn,lang-text.pdf,bad,,silent,
+outloud,lang-text.pdf,bad,,silent,
+page,lang-text.pdf,bad,,fail,ISO 14289-1:2014:7.2:34
+pdfa11y,lang-text.pdf,bad,,fail,UA-11-002
+uacheck,lang-text.pdf,bad,,fail,text-runs-declare-their-language
+verapdf,lang-text.pdf,bad,,fail,7.2-34
+horn,lang-title.pdf,bad,,fail,11-006
+outloud,lang-title.pdf,bad,,silent,
+page,lang-title.pdf,bad,,fail,ISO 14289-1:2014:7.2:33
+pdfa11y,lang-title.pdf,bad,,fail,UA-11-007
+uacheck,lang-title.pdf,bad,,fail,metadata-text-declares-language
+verapdf,lang-title.pdf,bad,,fail,7.2-33
+horn,lang-tu.pdf,bad,,fail,11-005
+outloud,lang-tu.pdf,bad,,silent,
+page,lang-tu.pdf,bad,,fail,ISO 14289-1:2014:7.2:25
+pdfa11y,lang-tu.pdf,bad,,fail,UA-11-009
+uacheck,lang-tu.pdf,bad,,fail,form-field-text-declares-language
+verapdf,lang-tu.pdf,bad,,fail,7.2-25
+horn,link-alt-not-contents.pdf,bad,,fail,28-012
+outloud,link-alt-not-contents.pdf,bad,,silent,
+page,link-alt-not-contents.pdf,bad,,fail,ISO 14289-1:2014:7.18.5:2
+pdfa11y,link-alt-not-contents.pdf,bad,,fail,UA-28-001
+uacheck,link-alt-not-contents.pdf,bad,,fail,link-annotation-contents
+verapdf,link-alt-not-contents.pdf,bad,,fail,7.18.5-2
+horn,link-in-p.pdf,bad,,fail,28-011
+outloud,link-in-p.pdf,bad,,fail,LNK-001
+page,link-in-p.pdf,bad,,fail,ISO 14289-1:2014:7.18.5:1
+pdfa11y,link-in-p.pdf,bad,,fail,UA-28-013
+uacheck,link-in-p.pdf,bad,,fail,link-annotation-tagged-link
+verapdf,link-in-p.pdf,bad,,fail,7.18.5-1
+horn,link-no-contents-two.pdf,bad,,fail,28-012
+outloud,link-no-contents-two.pdf,bad,,fail,LNK-002
+page,link-no-contents-two.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2 ISO 14289-1:2014:7.18.5:2
+pdfa11y,link-no-contents-two.pdf,bad,,fail,UA-28-001 UA-28-025
+uacheck,link-no-contents-two.pdf,bad,,fail,link-annotation-contents
+verapdf,link-no-contents-two.pdf,bad,,fail,7.18.1-2 7.18.5-2
+horn,link-no-contents.pdf,bad,,fail,28-012
+outloud,link-no-contents.pdf,bad,,fail,LNK-002
+page,link-no-contents.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:2 ISO 14289-1:2014:7.18.5:2
+pdfa11y,link-no-contents.pdf,bad,,fail,UA-28-001 UA-28-025
+uacheck,link-no-contents.pdf,bad,,fail,link-annotation-contents
+verapdf,link-no-contents.pdf,bad,,fail,7.18.1-2 7.18.5-2
+horn,link-untagged.pdf,bad,,fail,28-011
+outloud,link-untagged.pdf,bad,,fail,LNK-001
+page,link-untagged.pdf,bad,,fail,ISO 14289-1:2014:7.18.5:1
+pdfa11y,link-untagged.pdf,bad,,fail,UA-28-004 UA-28-013
+uacheck,link-untagged.pdf,bad,,fail,link-annotation-tagged-link
+verapdf,link-untagged.pdf,bad,,fail,7.18.5-1
+horn,list-lbody-in-l.pdf,bad,,fail,09-005
+outloud,list-lbody-in-l.pdf,bad,,fail,LST-003
+page,list-lbody-in-l.pdf,bad,,fail,ISO 14289-1:2014:7.2:18 ISO 14289-1:2014:7.2:19
+pdfa11y,list-lbody-in-l.pdf,bad,,fail,UA-16-004
+uacheck,list-lbody-in-l.pdf,bad,,fail,lbody-element-placement
+verapdf,list-lbody-in-l.pdf,bad,,fail,7.2-18 7.2-19
+horn,list-li-outside.pdf,bad,,fail,09-005
+outloud,list-li-outside.pdf,bad,,fail,LST-001
+page,list-li-outside.pdf,bad,,fail,ISO 14289-1:2014:7.2:17
+pdfa11y,list-li-outside.pdf,bad,,fail,UA-16-004
+uacheck,list-li-outside.pdf,bad,,fail,li-element-placement
+verapdf,list-li-outside.pdf,bad,,fail,7.2-17
+horn,list-p-in-l.pdf,bad,,fail,09-005
+outloud,list-p-in-l.pdf,bad,,fail,LST-003
+page,list-p-in-l.pdf,bad,,fail,ISO 14289-1:2014:7.2:19
+pdfa11y,list-p-in-l.pdf,bad,,fail,UA-16-004
+uacheck,list-p-in-l.pdf,bad,,advice,p-element-placement
+verapdf,list-p-in-l.pdf,bad,,fail,7.2-19
+horn,list-p-in-li-two.pdf,bad,,fail,09-005
+outloud,list-p-in-li-two.pdf,bad,,advice,LST-002
+page,list-p-in-li-two.pdf,bad,,fail,ISO 14289-1:2014:7.2:20
+pdfa11y,list-p-in-li-two.pdf,bad,,fail,UA-16-004
+uacheck,list-p-in-li-two.pdf,bad,,fail,li-element-placement
+verapdf,list-p-in-li-two.pdf,bad,,fail,7.2-20
+horn,list-p-in-li.pdf,bad,,fail,09-005
+outloud,list-p-in-li.pdf,bad,,advice,LST-002
+page,list-p-in-li.pdf,bad,,fail,ISO 14289-1:2014:7.2:20
+pdfa11y,list-p-in-li.pdf,bad,,fail,UA-16-004
+uacheck,list-p-in-li.pdf,bad,,fail,li-element-placement
+verapdf,list-p-in-li.pdf,bad,,fail,7.2-20
+horn,media-no-alt.pdf,bad,,fail,28-015
+outloud,media-no-alt.pdf,bad,,silent,
+page,media-no-alt.pdf,bad,,fail,ISO 14289-1:2014:7.18.6.2:2
+pdfa11y,media-no-alt.pdf,bad,,silent,
+uacheck,media-no-alt.pdf,bad,,fail,media-clip-has-alt-text
+verapdf,media-no-alt.pdf,bad,,fail,7.18.6.2-2
+horn,media-no-ct.pdf,bad,,fail,28-014
+outloud,media-no-ct.pdf,bad,,silent,
+page,media-no-ct.pdf,bad,,fail,ISO 14289-1:2014:7.18.6.2:1
+pdfa11y,media-no-ct.pdf,bad,,fail,UA-28-022
+uacheck,media-no-ct.pdf,bad,,fail,media-clip-has-content-type
+verapdf,media-no-ct.pdf,bad,,fail,7.18.6.2-1
+horn,note-duplicate-id.pdf,bad,,fail,19-004
+outloud,note-duplicate-id.pdf,bad,,fail,NOTE-004
+page,note-duplicate-id.pdf,bad,,fail,ISO 14289-1:2014:7.9:2
+pdfa11y,note-duplicate-id.pdf,bad,,fail,UA-19-003
+uacheck,note-duplicate-id.pdf,bad,,fail,note-ids-unique
+verapdf,note-duplicate-id.pdf,bad,,fail,7.9-2
+horn,note-no-id-role.pdf,bad,,silent,
+outloud,note-no-id-role.pdf,bad,,fail,NOTE-001
+page,note-no-id-role.pdf,bad,,fail,ISO 14289-1:2014:7.9:1
+pdfa11y,note-no-id-role.pdf,bad,,silent,
+uacheck,note-no-id-role.pdf,bad,,fail,note-id
+verapdf,note-no-id-role.pdf,bad,,fail,7.9-1
+horn,note-no-id-two.pdf,bad,,fail,19-003
+outloud,note-no-id-two.pdf,bad,,fail,NOTE-001
+page,note-no-id-two.pdf,bad,,fail,ISO 14289-1:2014:7.9:1
+pdfa11y,note-no-id-two.pdf,bad,,fail,UA-19-001
+uacheck,note-no-id-two.pdf,bad,,fail,note-id
+verapdf,note-no-id-two.pdf,bad,,fail,7.9-1
+horn,note-no-id.pdf,bad,,fail,19-003
+outloud,note-no-id.pdf,bad,,fail,NOTE-001
+page,note-no-id.pdf,bad,,fail,ISO 14289-1:2014:7.9:1
+pdfa11y,note-no-id.pdf,bad,,fail,UA-19-001
+uacheck,note-no-id.pdf,bad,,fail,note-id
+verapdf,note-no-id.pdf,bad,,fail,7.9-1
+horn,oc-as.pdf,bad,,fail,20-003
+outloud,oc-as.pdf,bad,,fail,DOC-030
+page,oc-as.pdf,bad,,fail,ISO 14289-1:2014:7.10:2
+pdfa11y,oc-as.pdf,bad,,fail,UA-20-002
+uacheck,oc-as.pdf,bad,,fail,optional-content-declares-no-usage-state
+verapdf,oc-as.pdf,bad,,fail,7.10-2
+horn,oc-config-empty-name.pdf,bad,,fail,20-001
+outloud,oc-config-empty-name.pdf,bad,,fail,DOC-030
+page,oc-config-empty-name.pdf,bad,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,oc-config-empty-name.pdf,bad,,fail,UA-20-003
+uacheck,oc-config-empty-name.pdf,bad,,fail,optional-content-configuration-name
+verapdf,oc-config-empty-name.pdf,bad,,fail,7.10-1
+horn,oc-config-no-name.pdf,bad,,fail,20-001
+outloud,oc-config-no-name.pdf,bad,,fail,DOC-030
+page,oc-config-no-name.pdf,bad,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,oc-config-no-name.pdf,bad,,fail,UA-20-003
+uacheck,oc-config-no-name.pdf,bad,,fail,optional-content-configuration-name
+verapdf,oc-config-no-name.pdf,bad,,fail,7.10-1
+horn,oc-default-no-name.pdf,bad,,fail,20-002
+outloud,oc-default-no-name.pdf,bad,,fail,DOC-030
+page,oc-default-no-name.pdf,bad,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,oc-default-no-name.pdf,bad,,fail,UA-20-003
+uacheck,oc-default-no-name.pdf,bad,,fail,optional-content-configuration-name
+verapdf,oc-default-no-name.pdf,bad,,fail,7.10-1
+horn,ok-annot-alt.pdf,good,,silent,
+outloud,ok-annot-alt.pdf,good,,silent,
+page,ok-annot-alt.pdf,good,,silent,
+pdfa11y,ok-annot-alt.pdf,good,,silent,
+uacheck,ok-annot-alt.pdf,good,,silent,
+verapdf,ok-annot-alt.pdf,good,,silent,
+horn,ok-annot-hidden.pdf,good,,fail,28-002
+outloud,ok-annot-hidden.pdf,good,,silent,
+page,ok-annot-hidden.pdf,good,,silent,
+pdfa11y,ok-annot-hidden.pdf,good,,silent,
+uacheck,ok-annot-hidden.pdf,good,,silent,
+verapdf,ok-annot-hidden.pdf,good,,silent,
+horn,ok-annot-outside-cropbox.pdf,good,,fail,28-002
+outloud,ok-annot-outside-cropbox.pdf,good,,fail,LNK-002 LNK-006
+page,ok-annot-outside-cropbox.pdf,good,,silent,
+pdfa11y,ok-annot-outside-cropbox.pdf,good,,fail,UA-28-004
+uacheck,ok-annot-outside-cropbox.pdf,good,,advice,tagged-content-stays-on-page
+verapdf,ok-annot-outside-cropbox.pdf,good,,silent,
+horn,ok-annot-popup-bare.pdf,good,,silent,
+outloud,ok-annot-popup-bare.pdf,good,,silent,
+page,ok-annot-popup-bare.pdf,good,,fail,ISO 14289-1:2014:7.18.1:1 ISO 14289-1:2014:7.18.1:2
+pdfa11y,ok-annot-popup-bare.pdf,good,,fail,UA-28-025
+uacheck,ok-annot-popup-bare.pdf,good,,advice,annot-element-placement
+verapdf,ok-annot-popup-bare.pdf,good,,fail,7.18.1-1 7.18.1-2
+horn,ok-artifact-in-form.pdf,good,,silent,
+outloud,ok-artifact-in-form.pdf,good,,silent,
+page,ok-artifact-in-form.pdf,good,,silent,
+pdfa11y,ok-artifact-in-form.pdf,good,,silent,
+uacheck,ok-artifact-in-form.pdf,good,,silent,
+verapdf,ok-artifact-in-form.pdf,good,,silent,
+horn,ok-clip-and-state.pdf,good,,silent,
+outloud,ok-clip-and-state.pdf,good,,silent,
+page,ok-clip-and-state.pdf,good,,silent,
+pdfa11y,ok-clip-and-state.pdf,good,,silent,
+uacheck,ok-clip-and-state.pdf,good,,silent,
+verapdf,ok-clip-and-state.pdf,good,,silent,
+horn,ok-element-over-pages.pdf,good,,silent,
+outloud,ok-element-over-pages.pdf,good,,silent,
+page,ok-element-over-pages.pdf,good,,silent,
+pdfa11y,ok-element-over-pages.pdf,good,,silent,
+uacheck,ok-element-over-pages.pdf,good,,silent,
+verapdf,ok-element-over-pages.pdf,good,,silent,
+horn,ok-empty-elements.pdf,good,,silent,
+outloud,ok-empty-elements.pdf,good,,advice,TAG-020
+page,ok-empty-elements.pdf,good,,silent,
+pdfa11y,ok-empty-elements.pdf,good,,silent,
+uacheck,ok-empty-elements.pdf,good,,advice,tagged-text-not-only-whitespace
+verapdf,ok-empty-elements.pdf,good,,silent,
+horn,ok-fig-actualtext.pdf,good,,silent,
+outloud,ok-fig-actualtext.pdf,good,,silent,
+page,ok-fig-actualtext.pdf,good,,silent,
+pdfa11y,ok-fig-actualtext.pdf,good,,silent,
+uacheck,ok-fig-actualtext.pdf,good,,silent,
+verapdf,ok-fig-actualtext.pdf,good,,silent,
+horn,ok-fig-with-caption.pdf,good,,silent,
+outloud,ok-fig-with-caption.pdf,good,,silent,
+page,ok-fig-with-caption.pdf,good,,silent,
+pdfa11y,ok-fig-with-caption.pdf,good,,silent,
+uacheck,ok-fig-with-caption.pdf,good,,silent,
+verapdf,ok-fig-with-caption.pdf,good,,silent,
+horn,ok-file-external.pdf,good,,silent,
+outloud,ok-file-external.pdf,good,,silent,
+page,ok-file-external.pdf,good,,silent,
+pdfa11y,ok-file-external.pdf,good,,silent,
+uacheck,ok-file-external.pdf,good,,silent,
+verapdf,ok-file-external.pdf,good,,silent,
+horn,ok-file-no-desc.pdf,good,,silent,
+outloud,ok-file-no-desc.pdf,good,,silent,
+page,ok-file-no-desc.pdf,good,,silent,
+pdfa11y,ok-file-no-desc.pdf,good,,silent,
+uacheck,ok-file-no-desc.pdf,good,,silent,
+verapdf,ok-file-no-desc.pdf,good,,silent,
+horn,ok-font-cidset-complete.pdf,good,,silent,
+outloud,ok-font-cidset-complete.pdf,good,,silent,
+page,ok-font-cidset-complete.pdf,good,,silent,
+pdfa11y,ok-font-cidset-complete.pdf,good,,silent,
+uacheck,ok-font-cidset-complete.pdf,good,,silent,
+verapdf,ok-font-cidset-complete.pdf,good,,silent,
+horn,ok-font-differences.pdf,good,,silent,
+outloud,ok-font-differences.pdf,good,,silent,
+page,ok-font-differences.pdf,good,,silent,
+pdfa11y,ok-font-differences.pdf,good,,silent,
+uacheck,ok-font-differences.pdf,good,,silent,
+verapdf,ok-font-differences.pdf,good,,silent,
+horn,ok-font-macroman.pdf,good,,silent,
+outloud,ok-font-macroman.pdf,good,,silent,
+page,ok-font-macroman.pdf,good,,silent,
+pdfa11y,ok-font-macroman.pdf,good,,silent,
+uacheck,ok-font-macroman.pdf,good,,silent,
+verapdf,ok-font-macroman.pdf,good,,silent,
+horn,ok-font-mode3.pdf,good,,silent,
+outloud,ok-font-mode3.pdf,good,,fail,TXT-001
+page,ok-font-mode3.pdf,good,,silent,
+pdfa11y,ok-font-mode3.pdf,good,,fail,UA-09-001
+uacheck,ok-font-mode3.pdf,good,,silent,
+verapdf,ok-font-mode3.pdf,good,,silent,
+horn,ok-font-no-tounicode-t1.pdf,good,,silent,
+outloud,ok-font-no-tounicode-t1.pdf,good,,silent,
+page,ok-font-no-tounicode-t1.pdf,good,,fail,ISO 14289-1:2014:7.21.7:1
+pdfa11y,ok-font-no-tounicode-t1.pdf,good,,fail,UA-10-001
+uacheck,ok-font-no-tounicode-t1.pdf,good,,silent,
+verapdf,ok-font-no-tounicode-t1.pdf,good,,silent,
+horn,ok-font-no-tounicode-tt.pdf,good,,silent,
+outloud,ok-font-no-tounicode-tt.pdf,good,,silent,
+page,ok-font-no-tounicode-tt.pdf,good,,silent,
+pdfa11y,ok-font-no-tounicode-tt.pdf,good,,silent,
+uacheck,ok-font-no-tounicode-tt.pdf,good,,silent,
+verapdf,ok-font-no-tounicode-tt.pdf,good,,silent,
+horn,ok-font-supplement-higher.pdf,good,,silent,
+outloud,ok-font-supplement-higher.pdf,good,,silent,
+page,ok-font-supplement-higher.pdf,good,,fail,ISO 14289-1:2014:7.21.3.1:1
+pdfa11y,ok-font-supplement-higher.pdf,good,,silent,
+uacheck,ok-font-supplement-higher.pdf,good,,silent,
+verapdf,ok-font-supplement-higher.pdf,good,,fail,7.21.3.1-1
+horn,ok-font-symbolic-one-cmap.pdf,good,,silent,
+outloud,ok-font-symbolic-one-cmap.pdf,good,,silent,
+page,ok-font-symbolic-one-cmap.pdf,good,,silent,
+pdfa11y,ok-font-symbolic-one-cmap.pdf,good,,silent,
+uacheck,ok-font-symbolic-one-cmap.pdf,good,,silent,
+verapdf,ok-font-symbolic-one-cmap.pdf,good,,silent,
+horn,ok-font-unused.pdf,good,,fail,31-009
+outloud,ok-font-unused.pdf,good,,silent,
+page,ok-font-unused.pdf,good,,silent,
+pdfa11y,ok-font-unused.pdf,good,,silent,
+uacheck,ok-font-unused.pdf,good,,silent,
+verapdf,ok-font-unused.pdf,good,,silent,
+horn,ok-font-usecmap-listed.pdf,good,,silent,
+outloud,ok-font-usecmap-listed.pdf,good,,silent,
+page,ok-font-usecmap-listed.pdf,good,,silent,
+pdfa11y,ok-font-usecmap-listed.pdf,good,,silent,
+uacheck,ok-font-usecmap-listed.pdf,good,,silent,
+verapdf,ok-font-usecmap-listed.pdf,good,,silent,
+horn,ok-font-width-rounded.pdf,good,,silent,
+outloud,ok-font-width-rounded.pdf,good,,silent,
+page,ok-font-width-rounded.pdf,good,,silent,
+pdfa11y,ok-font-width-rounded.pdf,good,,silent,
+uacheck,ok-font-width-rounded.pdf,good,,silent,
+verapdf,ok-font-width-rounded.pdf,good,,silent,
+horn,ok-form-content-twice.pdf,good,,silent,
+outloud,ok-form-content-twice.pdf,good,,silent,
+page,ok-form-content-twice.pdf,good,,silent,
+pdfa11y,ok-form-content-twice.pdf,good,,silent,
+uacheck,ok-form-content-twice.pdf,good,,advice,figure-bounding-box
+verapdf,ok-form-content-twice.pdf,good,,silent,
+horn,ok-form-role-attribute.pdf,good,,silent,
+outloud,ok-form-role-attribute.pdf,good,,silent,
+page,ok-form-role-attribute.pdf,good,,silent,
+pdfa11y,ok-form-role-attribute.pdf,good,,silent,
+uacheck,ok-form-role-attribute.pdf,good,,advice,form-element-placement
+verapdf,ok-form-role-attribute.pdf,good,,silent,
+horn,ok-form-text-in-p.pdf,good,,silent,
+outloud,ok-form-text-in-p.pdf,good,,silent,
+page,ok-form-text-in-p.pdf,good,,silent,
+pdfa11y,ok-form-text-in-p.pdf,good,,silent,
+uacheck,ok-form-text-in-p.pdf,good,,silent,
+verapdf,ok-form-text-in-p.pdf,good,,silent,
+horn,ok-head-ends-low.pdf,good,,advice,14-002
+outloud,ok-head-ends-low.pdf,good,,silent,
+page,ok-head-ends-low.pdf,good,,silent,
+pdfa11y,ok-head-ends-low.pdf,good,,silent,
+uacheck,ok-head-ends-low.pdf,good,,silent,
+verapdf,ok-head-ends-low.pdf,good,,silent,
+horn,ok-head-many-h1.pdf,good,,silent,
+outloud,ok-head-many-h1.pdf,good,,silent,
+page,ok-head-many-h1.pdf,good,,silent,
+pdfa11y,ok-head-many-h1.pdf,good,,silent,
+uacheck,ok-head-many-h1.pdf,good,,silent,
+verapdf,ok-head-many-h1.pdf,good,,silent,
+horn,ok-head-none.pdf,good,,silent,
+outloud,ok-head-none.pdf,good,,silent,
+page,ok-head-none.pdf,good,,silent,
+pdfa11y,ok-head-none.pdf,good,,silent,
+uacheck,ok-head-none.pdf,good,,advice,headings-present
+verapdf,ok-head-none.pdf,good,,silent,
+horn,ok-head-sequence.pdf,good,,silent,
+outloud,ok-head-sequence.pdf,good,,silent,
+page,ok-head-sequence.pdf,good,,silent,
+pdfa11y,ok-head-sequence.pdf,good,,silent,
+uacheck,ok-head-sequence.pdf,good,,silent,
+verapdf,ok-head-sequence.pdf,good,,silent,
+horn,ok-header-1.4.pdf,good,,silent,
+outloud,ok-header-1.4.pdf,good,,silent,
+page,ok-header-1.4.pdf,good,,silent,
+pdfa11y,ok-header-1.4.pdf,good,,silent,
+uacheck,ok-header-1.4.pdf,good,,silent,
+verapdf,ok-header-1.4.pdf,good,,silent,
+horn,ok-info-title-differs.pdf,good,,silent,
+outloud,ok-info-title-differs.pdf,good,,advice,DOC-015
+page,ok-info-title-differs.pdf,good,,silent,
+pdfa11y,ok-info-title-differs.pdf,good,,advice,UA-06-005
+uacheck,ok-info-title-differs.pdf,good,,silent,
+verapdf,ok-info-title-differs.pdf,good,,silent,
+horn,ok-invisible-text-artifact.pdf,good,,silent,
+outloud,ok-invisible-text-artifact.pdf,good,,silent,
+page,ok-invisible-text-artifact.pdf,good,,silent,
+pdfa11y,ok-invisible-text-artifact.pdf,good,,silent,
+uacheck,ok-invisible-text-artifact.pdf,good,,silent,
+verapdf,ok-invisible-text-artifact.pdf,good,,silent,
+horn,ok-lang-on-document.pdf,good,,silent,
+outloud,ok-lang-on-document.pdf,good,,silent,
+page,ok-lang-on-document.pdf,good,,silent,
+pdfa11y,ok-lang-on-document.pdf,good,,silent,
+uacheck,ok-lang-on-document.pdf,good,,silent,
+verapdf,ok-lang-on-document.pdf,good,,silent,
+horn,ok-lang-on-text.pdf,good,,silent,
+outloud,ok-lang-on-text.pdf,good,,silent,
+page,ok-lang-on-text.pdf,good,,silent,
+pdfa11y,ok-lang-on-text.pdf,good,,fail,UA-11-002
+uacheck,ok-lang-on-text.pdf,good,,silent,
+verapdf,ok-lang-on-text.pdf,good,,silent,
+horn,ok-lang-subtags.pdf,good,,silent,
+outloud,ok-lang-subtags.pdf,good,,silent,
+page,ok-lang-subtags.pdf,good,,silent,
+pdfa11y,ok-lang-subtags.pdf,good,,silent,
+uacheck,ok-lang-subtags.pdf,good,,silent,
+verapdf,ok-lang-subtags.pdf,good,,silent,
+horn,ok-link-around-figure.pdf,good,,silent,
+outloud,ok-link-around-figure.pdf,good,,fail,LNK-003
+page,ok-link-around-figure.pdf,good,,silent,
+pdfa11y,ok-link-around-figure.pdf,good,,silent,
+uacheck,ok-link-around-figure.pdf,good,,advice,figure-bounding-box
+verapdf,ok-link-around-figure.pdf,good,,silent,
+horn,ok-link-two-annots.pdf,good,,silent,
+outloud,ok-link-two-annots.pdf,good,,silent,
+page,ok-link-two-annots.pdf,good,,silent,
+pdfa11y,ok-link-two-annots.pdf,good,,silent,
+uacheck,ok-link-two-annots.pdf,good,,silent,
+verapdf,ok-link-two-annots.pdf,good,,silent,
+horn,ok-list-label-only.pdf,good,,silent,
+outloud,ok-list-label-only.pdf,good,,advice,LST-002
+page,ok-list-label-only.pdf,good,,silent,
+pdfa11y,ok-list-label-only.pdf,good,,silent,
+uacheck,ok-list-label-only.pdf,good,,advice,list-item-one-body
+verapdf,ok-list-label-only.pdf,good,,silent,
+horn,ok-list-no-label.pdf,good,,silent,
+outloud,ok-list-no-label.pdf,good,,silent,
+page,ok-list-no-label.pdf,good,,silent,
+pdfa11y,ok-list-no-label.pdf,good,,silent,
+uacheck,ok-list-no-label.pdf,good,,silent,
+verapdf,ok-list-no-label.pdf,good,,silent,
+horn,ok-mcid-gaps.pdf,good,,silent,
+outloud,ok-mcid-gaps.pdf,good,,silent,
+page,ok-mcid-gaps.pdf,good,,silent,
+pdfa11y,ok-mcid-gaps.pdf,good,,silent,
+uacheck,ok-mcid-gaps.pdf,good,,silent,
+verapdf,ok-mcid-gaps.pdf,good,,silent,
+horn,ok-nested-artifacts.pdf,good,,silent,
+outloud,ok-nested-artifacts.pdf,good,,silent,
+page,ok-nested-artifacts.pdf,good,,silent,
+pdfa11y,ok-nested-artifacts.pdf,good,,silent,
+uacheck,ok-nested-artifacts.pdf,good,,silent,
+verapdf,ok-nested-artifacts.pdf,good,,silent,
+horn,ok-nesting-deep.pdf,good,,silent,
+outloud,ok-nesting-deep.pdf,good,,silent,
+page,ok-nesting-deep.pdf,good,,silent,
+pdfa11y,ok-nesting-deep.pdf,good,,advice,UA-16-003
+uacheck,ok-nesting-deep.pdf,good,,advice,figure-bounding-box
+verapdf,ok-nesting-deep.pdf,good,,silent,
+horn,ok-no-catalog-lang.pdf,good,,silent,
+outloud,ok-no-catalog-lang.pdf,good,,fail,DOC-013
+page,ok-no-catalog-lang.pdf,good,,silent,
+pdfa11y,ok-no-catalog-lang.pdf,good,,advice,UA-11-001
+uacheck,ok-no-catalog-lang.pdf,good,,silent,
+verapdf,ok-no-catalog-lang.pdf,good,,silent,
+horn,ok-no-info-suspects-false.pdf,good,,silent,
+outloud,ok-no-info-suspects-false.pdf,good,,silent,
+page,ok-no-info-suspects-false.pdf,good,,silent,
+pdfa11y,ok-no-info-suspects-false.pdf,good,,silent,
+uacheck,ok-no-info-suspects-false.pdf,good,,silent,
+verapdf,ok-no-info-suspects-false.pdf,good,,silent,
+horn,ok-note-inside.pdf,good,,silent,
+outloud,ok-note-inside.pdf,good,,silent,
+page,ok-note-inside.pdf,good,,silent,
+pdfa11y,ok-note-inside.pdf,good,,advice,UA-16-003
+uacheck,ok-note-inside.pdf,good,,advice,l-element-placement note-sits-beside-paragraph
+verapdf,ok-note-inside.pdf,good,,silent,
+horn,ok-oc-empty-configs.pdf,good,,fail,20-002
+outloud,ok-oc-empty-configs.pdf,good,,fail,DOC-030
+page,ok-oc-empty-configs.pdf,good,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,ok-oc-empty-configs.pdf,good,,fail,UA-20-003
+uacheck,ok-oc-empty-configs.pdf,good,,silent,
+verapdf,ok-oc-empty-configs.pdf,good,,fail,7.10-1
+horn,ok-oc-no-name.pdf,good,,fail,20-002
+outloud,ok-oc-no-name.pdf,good,,fail,DOC-030
+page,ok-oc-no-name.pdf,good,,fail,ISO 14289-1:2014:7.10:1
+pdfa11y,ok-oc-no-name.pdf,good,,fail,UA-20-003
+uacheck,ok-oc-no-name.pdf,good,,silent,
+verapdf,ok-oc-no-name.pdf,good,,fail,7.10-1
+horn,ok-role-case.pdf,good,,fail,09-004
+outloud,ok-role-case.pdf,good,,silent,
+page,ok-role-case.pdf,good,,silent,
+pdfa11y,ok-role-case.pdf,good,,silent,
+uacheck,ok-role-case.pdf,good,,silent,
+verapdf,ok-role-case.pdf,good,,silent,
+horn,ok-role-long-chain.pdf,good,,silent,
+outloud,ok-role-long-chain.pdf,good,,silent,
+page,ok-role-long-chain.pdf,good,,silent,
+pdfa11y,ok-role-long-chain.pdf,good,,silent,
+uacheck,ok-role-long-chain.pdf,good,,silent,
+verapdf,ok-role-long-chain.pdf,good,,silent,
+horn,ok-ruby-no-rp.pdf,good,,silent,
+outloud,ok-ruby-no-rp.pdf,good,,silent,
+page,ok-ruby-no-rp.pdf,good,,silent,
+pdfa11y,ok-ruby-no-rp.pdf,good,,silent,
+uacheck,ok-ruby-no-rp.pdf,good,,silent,
+verapdf,ok-ruby-no-rp.pdf,good,,silent,
+horn,ok-scanned-page.pdf,good,,silent,
+outloud,ok-scanned-page.pdf,good,,silent,
+page,ok-scanned-page.pdf,good,,silent,
+pdfa11y,ok-scanned-page.pdf,good,,silent,
+uacheck,ok-scanned-page.pdf,good,,silent,
+verapdf,ok-scanned-page.pdf,good,,silent,
+horn,ok-table-caption-last.pdf,good,,silent,
+outloud,ok-table-caption-last.pdf,good,,silent,
+page,ok-table-caption-last.pdf,good,,silent,
+pdfa11y,ok-table-caption-last.pdf,good,,silent,
+uacheck,ok-table-caption-last.pdf,good,,silent,
+verapdf,ok-table-caption-last.pdf,good,,silent,
+horn,ok-table-empty-cells.pdf,good,,silent,
+outloud,ok-table-empty-cells.pdf,good,,silent,
+page,ok-table-empty-cells.pdf,good,,silent,
+pdfa11y,ok-table-empty-cells.pdf,good,,silent,
+uacheck,ok-table-empty-cells.pdf,good,,silent,
+verapdf,ok-table-empty-cells.pdf,good,,silent,
+horn,ok-table-headers-ids.pdf,good,,silent,
+outloud,ok-table-headers-ids.pdf,good,,silent,
+page,ok-table-headers-ids.pdf,good,,silent,
+pdfa11y,ok-table-headers-ids.pdf,good,,fail,UA-15-005
+uacheck,ok-table-headers-ids.pdf,good,,silent,
+verapdf,ok-table-headers-ids.pdf,good,,silent,
+horn,ok-table-no-headers.pdf,good,,fail,15-x01
+outloud,ok-table-no-headers.pdf,good,,fail,TBL-001
+page,ok-table-no-headers.pdf,good,,silent,
+pdfa11y,ok-table-no-headers.pdf,good,,silent,
+uacheck,ok-table-no-headers.pdf,good,,advice,table-header-and-data-cells
+verapdf,ok-table-no-headers.pdf,good,,silent,
+horn,ok-table-scope-array.pdf,good,,silent,
+outloud,ok-table-scope-array.pdf,good,,silent,
+page,ok-table-scope-array.pdf,good,,silent,
+pdfa11y,ok-table-scope-array.pdf,good,,silent,
+uacheck,ok-table-scope-array.pdf,good,,silent,
+verapdf,ok-table-scope-array.pdf,good,,silent,
+horn,ok-table-scope-classmap.pdf,good,,fail,15-003
+outloud,ok-table-scope-classmap.pdf,good,,fail,TBL-002
+page,ok-table-scope-classmap.pdf,good,,fail,ISO 14289-1:2014:7.5:1
+pdfa11y,ok-table-scope-classmap.pdf,good,,silent,
+uacheck,ok-table-scope-classmap.pdf,good,,silent,
+verapdf,ok-table-scope-classmap.pdf,good,,silent,
+horn,ok-table-spans.pdf,good,,silent,
+outloud,ok-table-spans.pdf,good,,fail,TBL-010
+page,ok-table-spans.pdf,good,,silent,
+pdfa11y,ok-table-spans.pdf,good,,silent,
+uacheck,ok-table-spans.pdf,good,,silent,
+verapdf,ok-table-spans.pdf,good,,silent,
+horn,ok-tag-name-differs.pdf,good,,silent,
+outloud,ok-tag-name-differs.pdf,good,,silent,
+page,ok-tag-name-differs.pdf,good,,silent,
+pdfa11y,ok-tag-name-differs.pdf,good,,silent,
+uacheck,ok-tag-name-differs.pdf,good,,silent,
+verapdf,ok-tag-name-differs.pdf,good,,silent,
+horn,ok-widget-alt.pdf,good,,silent,
+outloud,ok-widget-alt.pdf,good,,fail,FRM-001
+page,ok-widget-alt.pdf,good,,silent,
+pdfa11y,ok-widget-alt.pdf,good,,fail,UA-28-003
+uacheck,ok-widget-alt.pdf,good,,silent,
+verapdf,ok-widget-alt.pdf,good,,silent,
+horn,ok-widget-hidden.pdf,good,,silent,
+outloud,ok-widget-hidden.pdf,good,,silent,
+page,ok-widget-hidden.pdf,good,,silent,
+pdfa11y,ok-widget-hidden.pdf,good,,silent,
+uacheck,ok-widget-hidden.pdf,good,,advice,form-element-placement
+verapdf,ok-widget-hidden.pdf,good,,silent,
+horn,printermark-tagged.pdf,bad,,fail,28-017
+outloud,printermark-tagged.pdf,bad,,silent,
+page,printermark-tagged.pdf,bad,,fail,ISO 14289-1:2014:7.18.8:1
+pdfa11y,printermark-tagged.pdf,bad,,fail,UA-28-006
+uacheck,printermark-tagged.pdf,bad,,fail,printermark-annotation-not-tagged
+verapdf,printermark-tagged.pdf,bad,,fail,7.18.8-1
+horn,role-chain-open.pdf,bad,,fail,02-001
+outloud,role-chain-open.pdf,bad,,fail,TAG-010
+page,role-chain-open.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,role-chain-open.pdf,bad,,fail,UA-31-008
+uacheck,role-chain-open.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,role-chain-open.pdf,bad,,fail,7.1-5
+horn,role-circular.pdf,bad,,fail,02-003
+outloud,role-circular.pdf,bad,,fail,TAG-011
+page,role-circular.pdf,bad,,fail,ISO 14289-1:2014:7.1:6
+pdfa11y,role-circular.pdf,bad,,fail,UA-31-009 UA-31-010
+uacheck,role-circular.pdf,bad,,fail,custom-roles-reach-standard-type role-map-no-loop
+verapdf,role-circular.pdf,bad,,fail,7.1-6
+horn,role-h7-unmapped.pdf,bad,,fail,02-001
+outloud,role-h7-unmapped.pdf,bad,,fail,TAG-010
+page,role-h7-unmapped.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,role-h7-unmapped.pdf,bad,,fail,UA-31-008
+uacheck,role-h7-unmapped.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,role-h7-unmapped.pdf,bad,,fail,7.1-5
+horn,role-pdf2-type.pdf,bad,,silent,
+outloud,role-pdf2-type.pdf,bad,,fail,TAG-010
+page,role-pdf2-type.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,role-pdf2-type.pdf,bad,,silent,
+uacheck,role-pdf2-type.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,role-pdf2-type.pdf,bad,,fail,7.1-5
+horn,role-standard-remapped.pdf,bad,,fail,02-004
+outloud,role-standard-remapped.pdf,bad,,fail,TAG-012
+page,role-standard-remapped.pdf,bad,,fail,ISO 14289-1:2014:7.1:7
+pdfa11y,role-standard-remapped.pdf,bad,,silent,
+uacheck,role-standard-remapped.pdf,bad,,fail,standard-roles-not-remapped
+verapdf,role-standard-remapped.pdf,bad,,fail,7.1-7
+horn,role-unmapped-two.pdf,bad,,fail,02-001
+outloud,role-unmapped-two.pdf,bad,,fail,TAG-010
+page,role-unmapped-two.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,role-unmapped-two.pdf,bad,,fail,UA-31-008
+uacheck,role-unmapped-two.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,role-unmapped-two.pdf,bad,,fail,7.1-5
+horn,role-unmapped.pdf,bad,,fail,02-001
+outloud,role-unmapped.pdf,bad,,fail,TAG-010
+page,role-unmapped.pdf,bad,,fail,ISO 14289-1:2014:7.1:5
+pdfa11y,role-unmapped.pdf,bad,,fail,UA-31-008
+uacheck,role-unmapped.pdf,bad,,fail,custom-roles-reach-standard-type
+verapdf,role-unmapped.pdf,bad,,fail,7.1-5
+horn,ruby-no-rt.pdf,bad,,fail,09-007
+outloud,ruby-no-rt.pdf,bad,,silent,
+page,ruby-no-rt.pdf,bad,,silent,
+pdfa11y,ruby-no-rt.pdf,bad,,silent,
+uacheck,ruby-no-rt.pdf,bad,,fail,ruby-element-placement
+verapdf,ruby-no-rt.pdf,bad,,silent,
+horn,ruby-rb-outside.pdf,bad,,fail,09-007
+outloud,ruby-rb-outside.pdf,bad,,silent,
+page,ruby-rb-outside.pdf,bad,,silent,
+pdfa11y,ruby-rb-outside.pdf,bad,,silent,
+uacheck,ruby-rb-outside.pdf,bad,,fail,rb-element-placement
+verapdf,ruby-rb-outside.pdf,bad,,silent,
+horn,security-bit10.pdf,bad,,fail,26-002
+outloud,security-bit10.pdf,bad,,fail,DOC-020
+page,security-bit10.pdf,bad,,fail,ISO 14289-1:2014:7.16:1
+pdfa11y,security-bit10.pdf,bad,,fail,UA-26-001
+uacheck,security-bit10.pdf,bad,,fail,encryption-allows-accessibility
+verapdf,security-bit10.pdf,bad,,fail,7.16-1
+horn,table-caption-middle.pdf,bad,,fail,09-004
+outloud,table-caption-middle.pdf,bad,,fail,TBL-005
+page,table-caption-middle.pdf,bad,,fail,ISO 14289-1:2014:7.2:16
+pdfa11y,table-caption-middle.pdf,bad,,fail,UA-15-008
+uacheck,table-caption-middle.pdf,bad,,fail,caption-element-placement
+verapdf,table-caption-middle.pdf,bad,,fail,7.2-16
+horn,table-headers-dangling.pdf,bad,,silent,
+outloud,table-headers-dangling.pdf,bad,,silent,
+page,table-headers-dangling.pdf,bad,,fail,ISO 14289-1:2014:7.5:2
+pdfa11y,table-headers-dangling.pdf,bad,,silent,
+uacheck,table-headers-dangling.pdf,bad,,fail,table-header-association
+verapdf,table-headers-dangling.pdf,bad,,fail,7.5-2
+horn,table-no-scope-two.pdf,bad,,fail,15-003
+outloud,table-no-scope-two.pdf,bad,,fail,TBL-002
+page,table-no-scope-two.pdf,bad,,fail,ISO 14289-1:2014:7.5:1
+pdfa11y,table-no-scope-two.pdf,bad,,fail,UA-15-005
+uacheck,table-no-scope-two.pdf,bad,,fail,table-header-association
+verapdf,table-no-scope-two.pdf,bad,,fail,7.5-1
+horn,table-no-scope.pdf,bad,,fail,15-003
+outloud,table-no-scope.pdf,bad,,fail,TBL-002
+page,table-no-scope.pdf,bad,,fail,ISO 14289-1:2014:7.5:1
+pdfa11y,table-no-scope.pdf,bad,,fail,UA-15-005
+uacheck,table-no-scope.pdf,bad,,fail,table-header-association
+verapdf,table-no-scope.pdf,bad,,fail,7.5-1
+horn,table-p-in-tbody.pdf,bad,,fail,09-004
+outloud,table-p-in-tbody.pdf,bad,,fail,TBL-005
+page,table-p-in-tbody.pdf,bad,,fail,ISO 14289-1:2014:7.2:37
+pdfa11y,table-p-in-tbody.pdf,bad,,fail,UA-15-008
+uacheck,table-p-in-tbody.pdf,bad,,fail,tbody-element-placement
+verapdf,table-p-in-tbody.pdf,bad,,fail,7.2-37
+horn,table-p-in-tr.pdf,bad,,silent,
+outloud,table-p-in-tr.pdf,bad,,fail,TBL-004 TBL-010
+page,table-p-in-tr.pdf,bad,,fail,ISO 14289-1:2014:7.2:10 ISO 14289-1:2014:7.2:43
+pdfa11y,table-p-in-tr.pdf,bad,,fail,UA-15-004 UA-15-006
+uacheck,table-p-in-tr.pdf,bad,,fail,tr-element-placement
+verapdf,table-p-in-tr.pdf,bad,,fail,7.2-10 7.2-43
+horn,table-td-in-table.pdf,bad,,fail,09-004 15-x04
+outloud,table-td-in-table.pdf,bad,,fail,TBL-003 TBL-004 TBL-005
+page,table-td-in-table.pdf,bad,,fail,ISO 14289-1:2014:7.2:3 ISO 14289-1:2014:7.2:43 ISO 14289-1:2014:7.2:9
+pdfa11y,table-td-in-table.pdf,bad,,fail,UA-15-006 UA-15-008
+uacheck,table-td-in-table.pdf,bad,,fail,td-element-placement
+verapdf,table-td-in-table.pdf,bad,,fail,7.2-3 7.2-43 7.2-9
+horn,table-th-in-thead.pdf,bad,,fail,09-004
+outloud,table-th-in-thead.pdf,bad,,fail,TBL-003 TBL-005
+page,table-th-in-thead.pdf,bad,,fail,ISO 14289-1:2014:7.2:36 ISO 14289-1:2014:7.2:8
+pdfa11y,table-th-in-thead.pdf,bad,,fail,UA-15-008
+uacheck,table-th-in-thead.pdf,bad,,fail,th-element-placement
+verapdf,table-th-in-thead.pdf,bad,,fail,7.2-36 7.2-8
+horn,table-thead-no-tbody.pdf,bad,,fail,09-004
+outloud,table-thead-no-tbody.pdf,bad,,fail,TBL-005
+page,table-thead-no-tbody.pdf,bad,,fail,ISO 14289-1:2014:7.2:14
+pdfa11y,table-thead-no-tbody.pdf,bad,,fail,UA-15-009
+uacheck,table-thead-no-tbody.pdf,bad,,fail,tr-element-placement
+verapdf,table-thead-no-tbody.pdf,bad,,fail,7.2-14
+horn,table-tr-outside.pdf,bad,,fail,09-004
+outloud,table-tr-outside.pdf,bad,,fail,TBL-003
+page,table-tr-outside.pdf,bad,,fail,ISO 14289-1:2014:7.2:4
+pdfa11y,table-tr-outside.pdf,bad,,fail,UA-15-008
+uacheck,table-tr-outside.pdf,bad,,fail,tr-element-placement
+verapdf,table-tr-outside.pdf,bad,,fail,7.2-4
+horn,table-two-thead.pdf,bad,,fail,09-004
+outloud,table-two-thead.pdf,bad,,fail,TBL-005
+page,table-two-thead.pdf,bad,,fail,ISO 14289-1:2014:7.2:11
+pdfa11y,table-two-thead.pdf,bad,,fail,UA-15-009
+uacheck,table-two-thead.pdf,bad,,fail,thead-element-placement
+verapdf,table-two-thead.pdf,bad,,fail,7.2-11
+horn,tabs-missing.pdf,bad,,fail,28-008
+outloud,tabs-missing.pdf,bad,,fail,LNK-005
+page,tabs-missing.pdf,bad,,fail,ISO 14289-1:2014:7.18.3:1
+pdfa11y,tabs-missing.pdf,bad,,fail,UA-08-001
+uacheck,tabs-missing.pdf,bad,,fail,page-tab-order-follows-structure
+verapdf,tabs-missing.pdf,bad,,fail,7.18.3-1
+horn,tabs-r.pdf,bad,,fail,28-009
+outloud,tabs-r.pdf,bad,,fail,LNK-005
+page,tabs-r.pdf,bad,,fail,ISO 14289-1:2014:7.18.3:1
+pdfa11y,tabs-r.pdf,bad,,fail,UA-08-001
+uacheck,tabs-r.pdf,bad,,fail,page-tab-order-follows-structure
+verapdf,tabs-r.pdf,bad,,fail,7.18.3-1
+horn,tag-artifact-in-tagged-form.pdf,bad,,silent,
+outloud,tag-artifact-in-tagged-form.pdf,bad,,fail,TAG-004
+page,tag-artifact-in-tagged-form.pdf,bad,,fail,ISO 14289-1:2014:7.1:1
+pdfa11y,tag-artifact-in-tagged-form.pdf,bad,,silent,
+uacheck,tag-artifact-in-tagged-form.pdf,bad,,fail,tagged-content-not-artifact
+verapdf,tag-artifact-in-tagged-form.pdf,bad,,fail,7.1-1 7.1-2
+horn,tag-artifact-in-tagged.pdf,bad,,silent,
+outloud,tag-artifact-in-tagged.pdf,bad,,fail,TAG-004
+page,tag-artifact-in-tagged.pdf,bad,,fail,ISO 14289-1:2014:7.1:1
+pdfa11y,tag-artifact-in-tagged.pdf,bad,,fail,UA-14-010
+uacheck,tag-artifact-in-tagged.pdf,bad,,fail,tagged-content-not-artifact
+verapdf,tag-artifact-in-tagged.pdf,bad,,fail,7.1-1 7.1-2
+horn,tag-form-unmarked.pdf,bad,,silent,
+outloud,tag-form-unmarked.pdf,bad,,fail,TXT-011
+page,tag-form-unmarked.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-form-unmarked.pdf,bad,,silent,
+uacheck,tag-form-unmarked.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-form-unmarked.pdf,bad,,fail,7.1-3
+horn,tag-image-unmarked.pdf,bad,,silent,
+outloud,tag-image-unmarked.pdf,bad,,fail,TAG-001
+page,tag-image-unmarked.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-image-unmarked.pdf,bad,,fail,UA-14-001
+uacheck,tag-image-unmarked.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-image-unmarked.pdf,bad,,fail,7.1-3
+horn,tag-inline-image-unmarked.pdf,bad,,silent,
+outloud,tag-inline-image-unmarked.pdf,bad,,silent,
+page,tag-inline-image-unmarked.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-inline-image-unmarked.pdf,bad,,fail,UA-14-001
+uacheck,tag-inline-image-unmarked.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-inline-image-unmarked.pdf,bad,,fail,7.1-3
+horn,tag-orphan-mcid.pdf,bad,,silent,
+outloud,tag-orphan-mcid.pdf,bad,,silent,
+page,tag-orphan-mcid.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-orphan-mcid.pdf,bad,,fail,UA-02-003
+uacheck,tag-orphan-mcid.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-orphan-mcid.pdf,bad,,fail,7.1-3
+horn,tag-path-unmarked.pdf,bad,,silent,
+outloud,tag-path-unmarked.pdf,bad,,advice,TAG-001
+page,tag-path-unmarked.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-path-unmarked.pdf,bad,,silent,
+uacheck,tag-path-unmarked.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-path-unmarked.pdf,bad,,fail,7.1-3
+horn,tag-plain-bmc.pdf,bad,,fail,01-005
+outloud,tag-plain-bmc.pdf,bad,,fail,TAG-001
+page,tag-plain-bmc.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-plain-bmc.pdf,bad,,silent,
+uacheck,tag-plain-bmc.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-plain-bmc.pdf,bad,,fail,7.1-3
+horn,tag-shading-unmarked.pdf,bad,,silent,
+outloud,tag-shading-unmarked.pdf,bad,,silent,
+page,tag-shading-unmarked.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-shading-unmarked.pdf,bad,,silent,
+uacheck,tag-shading-unmarked.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-shading-unmarked.pdf,bad,,fail,7.1-3
+horn,tag-tagged-in-artifact.pdf,bad,,fail,01-004
+outloud,tag-tagged-in-artifact.pdf,bad,,fail,TAG-004
+page,tag-tagged-in-artifact.pdf,bad,,fail,ISO 14289-1:2014:7.1:2
+pdfa11y,tag-tagged-in-artifact.pdf,bad,,fail,UA-14-010
+uacheck,tag-tagged-in-artifact.pdf,bad,,fail,artifact-content-not-tagged
+verapdf,tag-tagged-in-artifact.pdf,bad,,fail,7.1-2
+horn,tag-text-unmarked-two.pdf,bad,,fail,01-005
+outloud,tag-text-unmarked-two.pdf,bad,,fail,TAG-001
+page,tag-text-unmarked-two.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-text-unmarked-two.pdf,bad,,fail,UA-14-001
+uacheck,tag-text-unmarked-two.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-text-unmarked-two.pdf,bad,,fail,7.1-3
+horn,tag-text-unmarked.pdf,bad,,fail,01-005
+outloud,tag-text-unmarked.pdf,bad,,fail,TAG-001
+page,tag-text-unmarked.pdf,bad,,fail,ISO 14289-1:2014:7.1:3
+pdfa11y,tag-text-unmarked.pdf,bad,,fail,UA-14-001
+uacheck,tag-text-unmarked.pdf,bad,,fail,content-tagged-or-artifact
+verapdf,tag-text-unmarked.pdf,bad,,fail,7.1-3
+horn,toc-p-inside.pdf,bad,,fail,09-006
+outloud,toc-p-inside.pdf,bad,,silent,
+page,toc-p-inside.pdf,bad,,fail,ISO 14289-1:2014:7.2:27
+pdfa11y,toc-p-inside.pdf,bad,,fail,UA-27-002
+uacheck,toc-p-inside.pdf,bad,,fail,toc-element-placement
+verapdf,toc-p-inside.pdf,bad,,fail,7.2-27
+horn,toc-toci-outside.pdf,bad,,fail,09-006
+outloud,toc-toci-outside.pdf,bad,,silent,
+page,toc-toci-outside.pdf,bad,,fail,ISO 14289-1:2014:7.2:26
+pdfa11y,toc-toci-outside.pdf,bad,,fail,UA-27-002
+uacheck,toc-toci-outside.pdf,bad,,fail,toci-element-placement
+verapdf,toc-toci-outside.pdf,bad,,fail,7.2-26
+horn,warichu-no-wt.pdf,bad,,fail,09-008
+outloud,warichu-no-wt.pdf,bad,,silent,
+page,warichu-no-wt.pdf,bad,,silent,
+pdfa11y,warichu-no-wt.pdf,bad,,silent,
+uacheck,warichu-no-wt.pdf,bad,,fail,warichu-element-placement
+verapdf,warichu-no-wt.pdf,bad,,silent,
+horn,widget-in-p.pdf,bad,,fail,28-010
+outloud,widget-in-p.pdf,bad,,fail,FRM-003
+page,widget-in-p.pdf,bad,,fail,ISO 14289-1:2014:7.18.4:1
+pdfa11y,widget-in-p.pdf,bad,,fail,UA-28-014
+uacheck,widget-in-p.pdf,bad,,fail,widget-annotation-tagged-form
+verapdf,widget-in-p.pdf,bad,,fail,7.18.4-1
+horn,widget-no-tu-parent.pdf,bad,,fail,28-005
+outloud,widget-no-tu-parent.pdf,bad,,fail,FRM-001
+page,widget-no-tu-parent.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,widget-no-tu-parent.pdf,bad,,fail,UA-28-003 UA-28-026
+uacheck,widget-no-tu-parent.pdf,bad,,fail,form-field-alternative-description
+verapdf,widget-no-tu-parent.pdf,bad,,fail,7.18.1-3
+horn,widget-no-tu-two.pdf,bad,,fail,28-005
+outloud,widget-no-tu-two.pdf,bad,,fail,FRM-001
+page,widget-no-tu-two.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,widget-no-tu-two.pdf,bad,,fail,UA-28-003 UA-28-026
+uacheck,widget-no-tu-two.pdf,bad,,fail,form-field-alternative-description
+verapdf,widget-no-tu-two.pdf,bad,,fail,7.18.1-3
+horn,widget-no-tu.pdf,bad,,fail,28-005
+outloud,widget-no-tu.pdf,bad,,fail,FRM-001
+page,widget-no-tu.pdf,bad,,fail,ISO 14289-1:2014:7.18.1:3
+pdfa11y,widget-no-tu.pdf,bad,,fail,UA-28-003 UA-28-026
+uacheck,widget-no-tu.pdf,bad,,fail,form-field-alternative-description
+verapdf,widget-no-tu.pdf,bad,,fail,7.18.1-3
+horn,widget-untagged.pdf,bad,,fail,28-010
+outloud,widget-untagged.pdf,bad,,fail,FRM-003
+page,widget-untagged.pdf,bad,,fail,ISO 14289-1:2014:7.18.4:1
+pdfa11y,widget-untagged.pdf,bad,,fail,UA-28-004 UA-28-007 UA-28-014
+uacheck,widget-untagged.pdf,bad,,fail,widget-annotation-tagged-form
+verapdf,widget-untagged.pdf,bad,,fail,7.18.4-1
+horn,xfa-dynamic.pdf,bad,,fail,25-001
+outloud,xfa-dynamic.pdf,bad,,silent,
+page,xfa-dynamic.pdf,bad,,fail,ISO 14289-1:2014:7.15:1
+pdfa11y,xfa-dynamic.pdf,bad,,fail,UA-28-028
+uacheck,xfa-dynamic.pdf,bad,,fail,form-not-dynamic-xfa
+verapdf,xfa-dynamic.pdf,bad,,fail,7.15-1
+horn,xobject-mcid-twice.pdf,bad,,fail,30-002
+outloud,xobject-mcid-twice.pdf,bad,,silent,
+page,xobject-mcid-twice.pdf,bad,,fail,ISO 14289-1:2014:7.20:2
+pdfa11y,xobject-mcid-twice.pdf,bad,,silent,
+uacheck,xobject-mcid-twice.pdf,bad,,fail,no-reused-mcid-form-xobjects
+verapdf,xobject-mcid-twice.pdf,bad,,fail,7.20-2
+horn,xobject-reference.pdf,bad,,fail,30-001
+outloud,xobject-reference.pdf,bad,,fail,TAG-040
+page,xobject-reference.pdf,bad,,fail,ISO 14289-1:2014:7.20:1
+pdfa11y,xobject-reference.pdf,bad,,fail,UA-30-001
+uacheck,xobject-reference.pdf,bad,,fail,no-reference-xobjects
+verapdf,xobject-reference.pdf,bad,,fail,7.20-1
