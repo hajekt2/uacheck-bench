@@ -177,7 +177,7 @@ horn,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
 outloud,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
 page,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
 pdfa11y,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
-uacheck,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,advice,parent-tree-matches-pages
+uacheck,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,advice,parent-tree-matches-pages table-cells-read-in-order
 verapdf,PDFUA-Ref-2-02_Invoice-M04.pdf,bad,M04,silent,
 horn,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,13-004
 outloud,PDFUA-Ref-2-02_Invoice-M07.pdf,bad,M07,fail,FIG-001
@@ -225,7 +225,7 @@ horn,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
 page,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
 pdfa11y,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
-uacheck,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,advice,lines-read-top-down
 verapdf,PDFUA-Ref-2-03_AcademicAbstract-M05.pdf,bad,M05,silent,
 horn,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-03_AcademicAbstract-M06.pdf,bad,M06,silent,
@@ -267,7 +267,7 @@ horn,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
 page,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
 pdfa11y,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
-uacheck,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,advice,lines-read-top-down
 verapdf,PDFUA-Ref-2-04_Presentation-M05.pdf,bad,M05,silent,
 horn,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-04_Presentation-M06.pdf,bad,M06,silent,
@@ -381,7 +381,7 @@ horn,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
 page,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
 pdfa11y,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
-uacheck,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
+uacheck,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,advice,lines-read-top-down
 verapdf,PDFUA-Ref-2-06_Brochure-M05.pdf,bad,M05,silent,
 horn,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,
 outloud,PDFUA-Ref-2-06_Brochure-M06.pdf,bad,M06,silent,

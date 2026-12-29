@@ -51,9 +51,13 @@ def count(judged):
     return {name: dict(group) for name, group in sorted(total.items())}
 
 
-def reading_alarms(spec, answers, judged):
+def reading_alarms(spec, answers):
     """Healthy files on which a rule speaks that also reacted to a defect of this set."""
-    rules = {rule for row in judged if row["expect"] == "bad" and row["result"] in ("fail", "advice") for rule in row["rules"].split()}
+    rules = set()
+    for entry in spec["files"]:
+        if entry.get("expect") == "bad":
+            for part in ("failed", "advice"):
+                rules.update(grew(answers[entry["file"]].get(part, {}), answers[entry["base"]].get(part, {})))
     healthy = [entry["file"] for entry in spec["files"] if entry.get("expect") == "good"]
     said = lambda answer: set(answer.get("failed", {})) | set(answer.get("advice", {}))
     return {"files": len(healthy), "alarms": sum(bool(said(answers[file]) & rules) for file in healthy)}
@@ -85,7 +89,7 @@ def main():
                 "mb_max": round(max(row["mb"] for row in answers.values())),
             }
             if name.startswith("blind"):
-                summary["sets"][name][tool]["healthy"] = reading_alarms(spec, answers, judged)
+                summary["sets"][name][tool]["healthy"] = reading_alarms(spec, answers)
         if lines and not name.startswith("blind"):
             with open(args.results / f"{name}.csv", "w", newline="") as out:
                 writer = csv.DictWriter(out, lines[0].keys(), lineterminator="\n")

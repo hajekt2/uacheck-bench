@@ -501,13 +501,13 @@ horn,7.18.5-t01-pass-a.pdf,good,,silent,
 outloud,7.18.5-t01-pass-a.pdf,good,,advice,LNK-004 ORD-001
 page,7.18.5-t01-pass-a.pdf,good,,silent,
 pdfa11y,7.18.5-t01-pass-a.pdf,good,,silent,
-uacheck,7.18.5-t01-pass-a.pdf,good,,silent,
+uacheck,7.18.5-t01-pass-a.pdf,good,,advice,replacement-text-matches-page
 verapdf,7.18.5-t01-pass-a.pdf,good,,silent,
 horn,7.18.5-t01-pass-b.pdf,good,,silent,
 outloud,7.18.5-t01-pass-b.pdf,good,,fail,LNK-003
 page,7.18.5-t01-pass-b.pdf,good,,silent,
 pdfa11y,7.18.5-t01-pass-b.pdf,good,,silent,
-uacheck,7.18.5-t01-pass-b.pdf,good,,advice,headings-present
+uacheck,7.18.5-t01-pass-b.pdf,good,,advice,headings-present replacement-text-matches-page
 verapdf,7.18.5-t01-pass-b.pdf,good,,silent,
 horn,7.18.5-t02-fail-a.pdf,bad,,fail,28-012
 outloud,7.18.5-t02-fail-a.pdf,bad,,fail,LNK-002
@@ -813,19 +813,19 @@ horn,7.2-t21-pass-a.pdf,good,,silent,
 outloud,7.2-t21-pass-a.pdf,good,,fail,TAG-032
 page,7.2-t21-pass-a.pdf,good,,silent,
 pdfa11y,7.2-t21-pass-a.pdf,good,,silent,
-uacheck,7.2-t21-pass-a.pdf,good,,silent,
+uacheck,7.2-t21-pass-a.pdf,good,,advice,replacement-text-matches-page
 verapdf,7.2-t21-pass-a.pdf,good,,silent,
 horn,7.2-t21-pass-b.pdf,good,,silent,
 outloud,7.2-t21-pass-b.pdf,good,,fail,DOC-013 TAG-032
 page,7.2-t21-pass-b.pdf,good,,silent,
 pdfa11y,7.2-t21-pass-b.pdf,good,,fail,UA-11-007
-uacheck,7.2-t21-pass-b.pdf,good,,advice,list-item-one-body
+uacheck,7.2-t21-pass-b.pdf,good,,advice,list-item-one-body replacement-text-matches-page
 verapdf,7.2-t21-pass-b.pdf,good,,silent,
 horn,7.2-t21-pass-c.pdf,good,,silent,
 outloud,7.2-t21-pass-c.pdf,good,,fail,DOC-013 TAG-032
 page,7.2-t21-pass-c.pdf,good,,silent,
 pdfa11y,7.2-t21-pass-c.pdf,good,,fail,UA-11-007
-uacheck,7.2-t21-pass-c.pdf,good,,advice,headings-present list-item-one-body
+uacheck,7.2-t21-pass-c.pdf,good,,advice,headings-present list-item-one-body replacement-text-matches-page
 verapdf,7.2-t21-pass-c.pdf,good,,silent,
 horn,7.2-t22-fail-a.pdf,bad,,fail,11-002 11-003
 outloud,7.2-t22-fail-a.pdf,bad,,fail,DOC-013
@@ -1119,7 +1119,7 @@ horn,7.2-t30-pass-b.pdf,good,,silent,
 outloud,7.2-t30-pass-b.pdf,good,,fail,DOC-013
 page,7.2-t30-pass-b.pdf,good,,silent,
 pdfa11y,7.2-t30-pass-b.pdf,good,,fail,UA-11-007
-uacheck,7.2-t30-pass-b.pdf,good,,advice,headings-present list-item-one-body
+uacheck,7.2-t30-pass-b.pdf,good,,advice,headings-present list-item-one-body replacement-text-matches-page
 verapdf,7.2-t30-pass-b.pdf,good,,silent,
 horn,7.2-t31-fail-a.pdf,bad,,fail,11-001 11-003
 outloud,7.2-t31-fail-a.pdf,bad,,fail,DOC-013
@@ -1251,7 +1251,7 @@ horn,7.2-t43-fail-c.pdf,bad,,fail,15-x04
 outloud,7.2-t43-fail-c.pdf,bad,,fail,TBL-004 TBL-010
 page,7.2-t43-fail-c.pdf,bad,,fail,ISO 14289-1:2014:7.2:43
 pdfa11y,7.2-t43-fail-c.pdf,bad,,fail,UA-15-006
-uacheck,7.2-t43-fail-c.pdf,bad,,advice,table-rows-regular
+uacheck,7.2-t43-fail-c.pdf,bad,,advice,table-cells-read-in-order table-rows-regular
 verapdf,7.2-t43-fail-c.pdf,bad,,fail,7.2-43
 horn,7.20-t01-fail-a.pdf,bad,,fail,30-001
 outloud,7.20-t01-fail-a.pdf,bad,,fail,TAG-040

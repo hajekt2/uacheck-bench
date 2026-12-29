@@ -71,14 +71,16 @@ def main():
     summary = json.loads((RESULTS / "summary.json").read_text())
     halves = json.loads((RESULTS / "blind.json").read_text())["sets"]
     sets, tools = summary["sets"], list(VERSIONS)
-    kinds = [name for name in halves["blind-b"]["uacheck"]["groups"] if name != "good"]
-    seen = lambda half: {tool: noticed(halves[half][tool]["groups"], kinds) for tool in tools}
+    kinds = lambda half: [name for name in halves[half]["uacheck"]["groups"] if name != "good"]
+    seen = lambda half: {tool: noticed(halves[half][tool]["groups"], kinds(half)) for tool in tools}
     alarm = lambda half: {tool: (halves[half][tool]["healthy"]["alarms"], halves[half][tool]["healthy"]["files"]) for tool in tools}
-    unseen, alarms = seen("blind-b"), alarm("blind-b")
+    total = lambda parts: {tool: tuple(map(sum, zip(*(part[tool] for part in parts)))) for tool in tools}
+    unseen, wronged = seen("blind3-b"), alarm("blind3-b")
+    news = total([{tool: noticed(halves[half][tool]["groups"], ("good",)) for tool in tools} for half in ("blind2-a", "blind2-b")])
     mutants = {tool: noticed(sets["mutants"][tool]["groups"], SEMANTIC) for tool in tools}
-    chart("broken-for-readers", "Documents that look fine but read wrong", "Text that a screen reader reads in the wrong order, twice, or not at all.", [
-        ("Blind set, half B: broken files noticed", "More is better. Made without access to any checker, and first used after the last change to uacheck.", bars(unseen), unseen["uacheck"][1]),
-        ("Blind set, half B: healthy files with a false alarm", "Less is better.", bars(alarms, False), alarms["uacheck"][1]),
+    chart("broken-for-readers", "Documents that look fine but read wrong", "Text that a screen reader reads in the wrong order, with the wrong voice, or not at all.", [
+        ("Blind set 3, half B: broken files noticed", "More is better. Made without access to any checker, and first used after the last change to uacheck.", bars(unseen), unseen["uacheck"][1]),
+        ("Blind set 3, half B: healthy files with an alarm", "Less is better. Five of these files really have content without a tag.", bars(wronged, False), wronged["uacheck"][1]),
         ("PDFa11yMut: broken files noticed", "More is better. A published set of an independent study.", bars(mutants), mutants["uacheck"][1])])
     caught = {tool: failed(sets["conformance"][tool]["groups"], "bad") for tool in tools}
     wrong = {tool: failed(sets["conformance"][tool]["groups"], "good") for tool in tools}
@@ -89,7 +91,7 @@ def main():
         ("PDF/UA Reference Suite: good files failed", "Less is better. Example documents of the PDF Association.", bars(suite, False), 10)])
     seconds = summary["speed"]["seconds"]
     panels = []
-    for cores, heading in (("1", "1 core"), ("8", "8 cores")):
+    for cores, heading in (("1", "1 core"), ("4", "4 cores")):
         values = {tool: seconds[tool][cores]["median"] for tool in tools}
         order = sorted(values, key=values.get)
         panels.append((heading, "Seconds for 100 real documents with 1066 pages. Less is better.", [(tool, values[tool], f"{values[tool]:.1f} s") for tool in order], max(values.values())))
@@ -97,10 +99,14 @@ def main():
 
     cell = lambda pair: f"{pair[0]} / {pair[1]}"
     table(["", *map(label, tools)], [
-        ["**Blind set, half B**: broken files noticed", *(cell(unseen[tool]) for tool in tools)],
-        ["Blind set, half B: healthy files with a false alarm", *(cell(alarms[tool]) for tool in tools)],
-        ["Blind set, half A: broken files noticed", *(cell(seen("blind-a")[tool]) for tool in tools)],
-        ["Blind set, half A: healthy files with a false alarm", *(cell(alarm("blind-a")[tool]) for tool in tools)],
+        ["**Blind set 3, half B**: broken files noticed", *(cell(unseen[tool]) for tool in tools)],
+        ["Blind set 3, half B: healthy files with an alarm", *(cell(wronged[tool]) for tool in tools)],
+        ["Blind set 3, half A: broken files noticed", *(cell(seen("blind3-a")[tool]) for tool in tools)],
+        ["Blind set 3, half A: healthy files with an alarm", *(cell(alarm("blind3-a")[tool]) for tool in tools)],
+        ["Blind set 2: broken files noticed", *(cell(total([seen("blind2-a"), seen("blind2-b")])[tool]) for tool in tools)],
+        ["Blind set 2: healthy files with a new warning", *(cell(news[tool]) for tool in tools)],
+        ["Blind set 1: broken files noticed", *(cell(total([seen("blind-a"), seen("blind-b")])[tool]) for tool in tools)],
+        ["Blind set 1: healthy files with an alarm", *(cell(total([alarm("blind-a"), alarm("blind-b")])[tool]) for tool in tools)],
         ["**PDFa11yMut**: files broken for readers noticed", *(cell(mutants[tool]) for tool in tools)],
         ["PDFa11yMut: files with a rule defect noticed", *(cell(noticed(sets["mutants"][tool]["groups"], ("M03", "M07", "M08", "M09", "M10"))) for tool in tools)],
         ["**veraPDF corpus**: broken files failed", *(cell(caught[tool]) for tool in tools)],
@@ -110,14 +116,18 @@ def main():
         ["uacheck's own set: good files failed", *(cell(failed(sets["uacheck-own"][tool]["groups"], "good")) for tool in tools)]])
     table(["", *map(label, tools)], [
         ["100 real files, 1 core", *(f"{seconds[tool]['1']['median']:.1f} s" for tool in tools)],
-        ["100 real files, 8 cores", *(f"{seconds[tool]['8']['median']:.1f} s" for tool in tools)],
+        ["100 real files, 4 cores", *(f"{seconds[tool]['4']['median']:.1f} s" for tool in tools)],
         ["One real file, median", *(f"{sets['real'][tool]['seconds_median']:.2f} s" for tool in tools)],
         ["One real file, slowest", *(f"{sets['real'][tool]['seconds_max']:.1f} s" for tool in tools)],
         ["Memory for one real file, median", *(f"{sets['real'][tool]['mb_median']} MB" for tool in tools)]])
-    names = {"a": "Blocks in the wrong order", "b": "Visible content missing from the tags", "c": "Two tags point at each other's content", "d": "Parts of one paragraph in the wrong order",
+    first = {"a": "Blocks in the wrong order", "b": "Visible content missing from the tags", "c": "Two tags point at each other's content", "d": "Parts of one paragraph in the wrong order",
              "e": "Same element read twice", "f": "Body text marked as decoration", "g": "False text alternative"}
-    both = lambda tool, kind: tuple(map(sum, zip(*(noticed(halves[half][tool]["groups"], (kind,)) for half in halves))))
-    table(["Blind set, both halves, by kind of defect", *map(label, tools)], [[names[kind], *(cell(both(tool, kind)) for tool in tools)] for kind in kinds])
+    second = {"language": "Wrong language", "headings": "Wrong heading structure", "blocks": "Blocks in the wrong order", "omission": "Visible content missing from the tags", "targets": "Two tags point at each other's content", "inline": "Parts of one paragraph in the wrong order",
+              "tables": "Table cells in the wrong place", "replacement": "Replacement text that says something else"}
+    third = second | {"alt": "False text alternative"}
+    for number, parts, names in ((3, ("blind3-a", "blind3-b"), third), (2, ("blind2-a", "blind2-b"), second), (1, ("blind-a", "blind-b"), first)):
+        lines = {kind: total([{tool: noticed(halves[half][tool]["groups"], (kind,)) for tool in tools} for half in parts]) for kind in names}
+        table([f"Blind set {number}, both halves, by kind of defect", *map(label, tools)], [[names[kind], *(cell(lines[kind][tool]) for tool in tools)] for kind in names])
 
 
 if __name__ == "__main__":
