@@ -1,6 +1,26 @@
 {
  "sets": {
   "conformance": {
+   "uacheck": {
+    "groups": {
+     "bad": {
+      "fail": 148,
+      "files": 156,
+      "advice": 8
+     },
+     "good": {
+      "silent": 53,
+      "files": 141,
+      "advice": 84,
+      "fail": 4
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.031,
+    "seconds_max": 3.19,
+    "mb_median": 20,
+    "mb_max": 334
+   },
    "verapdf": {
     "groups": {
      "bad": {
@@ -13,10 +33,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 1.075,
-    "seconds_max": 1.89,
-    "mb_median": 202,
-    "mb_max": 262
+    "seconds_median": 1.396,
+    "seconds_max": 2.27,
+    "mb_median": 192,
+    "mb_max": 238
    },
    "page": {
     "groups": {
@@ -31,8 +51,8 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.01,
-    "seconds_max": 0.07,
+    "seconds_median": 0.013,
+    "seconds_max": 0.09,
     "mb_median": 14,
     "mb_max": 14
    },
@@ -50,8 +70,8 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.011,
-    "seconds_max": 0.06,
+    "seconds_median": 0.015,
+    "seconds_max": 0.08,
     "mb_median": 14,
     "mb_max": 16
    },
@@ -71,10 +91,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.008,
-    "seconds_max": 0.02,
+    "seconds_median": 0.011,
+    "seconds_max": 0.07,
     "mb_median": 14,
-    "mb_max": 19
+    "mb_max": 18
    },
    "outloud": {
     "groups": {
@@ -92,33 +112,69 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.257,
-    "seconds_max": 0.37,
-    "mb_median": 82,
-    "mb_max": 87
-   },
-   "uacheck": {
-    "groups": {
-     "bad": {
-      "fail": 148,
-      "files": 156,
-      "advice": 8
-     },
-     "good": {
-      "silent": 55,
-      "files": 141,
-      "advice": 82,
-      "fail": 4
-     }
-    },
-    "no_result": 0,
-    "seconds_median": 0.034,
-    "seconds_max": 2.45,
-    "mb_median": 27,
-    "mb_max": 348
+    "seconds_median": 0.343,
+    "seconds_max": 0.66,
+    "mb_median": 75,
+    "mb_max": 80
    }
   },
   "mutants": {
+   "uacheck": {
+    "groups": {
+     "M01": {
+      "silent": 2,
+      "files": 8,
+      "advice": 4,
+      "fail": 2
+     },
+     "M02": {
+      "fail": 9,
+      "files": 9
+     },
+     "M03": {
+      "fail": 8,
+      "files": 8
+     },
+     "M04": {
+      "advice": 8,
+      "files": 8
+     },
+     "M05": {
+      "advice": 4,
+      "files": 7,
+      "silent": 3
+     },
+     "M06": {
+      "advice": 7,
+      "files": 7
+     },
+     "M07": {
+      "fail": 7,
+      "files": 7
+     },
+     "M08": {
+      "fail": 8,
+      "files": 8
+     },
+     "M09": {
+      "fail": 3,
+      "files": 3
+     },
+     "M10": {
+      "fail": 4,
+      "files": 4
+     },
+     "good": {
+      "silent": 18,
+      "files": 18
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.499,
+    "seconds_max": 2.82,
+    "mb_median": 122,
+    "mb_max": 494
+   },
    "verapdf": {
     "groups": {
      "M01": {
@@ -169,10 +225,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 1.752,
-    "seconds_max": 3.85,
-    "mb_median": 342,
-    "mb_max": 967
+    "seconds_median": 2.305,
+    "seconds_max": 5.19,
+    "mb_median": 349,
+    "mb_max": 1022
    },
    "page": {
     "groups": {
@@ -224,10 +280,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.071,
-    "seconds_max": 1.1,
-    "mb_median": 17,
-    "mb_max": 172
+    "seconds_median": 0.087,
+    "seconds_max": 1.33,
+    "mb_median": 16,
+    "mb_max": 174
    },
    "horn": {
     "groups": {
@@ -281,10 +337,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.105,
-    "seconds_max": 1.08,
-    "mb_median": 17,
-    "mb_max": 173
+    "seconds_median": 0.135,
+    "seconds_max": 1.41,
+    "mb_median": 16,
+    "mb_max": 176
    },
    "pdfa11y": {
     "groups": {
@@ -335,10 +391,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.057,
-    "seconds_max": 0.82,
+    "seconds_median": 0.073,
+    "seconds_max": 0.93,
     "mb_median": 21,
-    "mb_max": 87
+    "mb_max": 85
    },
    "outloud": {
     "groups": {
@@ -390,119 +446,77 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.495,
-    "seconds_max": 3.23,
-    "mb_median": 92,
-    "mb_max": 214
-   },
-   "uacheck": {
-    "groups": {
-     "M01": {
-      "silent": 2,
-      "files": 8,
-      "advice": 4,
-      "fail": 2
-     },
-     "M02": {
-      "fail": 9,
-      "files": 9
-     },
-     "M03": {
-      "fail": 8,
-      "files": 8
-     },
-     "M04": {
-      "advice": 8,
-      "files": 8
-     },
-     "M05": {
-      "advice": 1,
-      "files": 7,
-      "silent": 6
-     },
-     "M06": {
-      "advice": 7,
-      "files": 7
-     },
-     "M07": {
-      "fail": 7,
-      "files": 7
-     },
-     "M08": {
-      "fail": 8,
-      "files": 8
-     },
-     "M09": {
-      "fail": 3,
-      "files": 3
-     },
-     "M10": {
-      "fail": 4,
-      "files": 4
-     },
-     "good": {
-      "silent": 18,
-      "files": 18
-     }
-    },
-    "no_result": 0,
-    "seconds_median": 0.96,
-    "seconds_max": 5.15,
-    "mb_median": 234,
-    "mb_max": 546
+    "seconds_median": 0.689,
+    "seconds_max": 4.21,
+    "mb_median": 85,
+    "mb_max": 206
    }
   },
   "real": {
+   "uacheck": {
+    "groups": {},
+    "no_result": 0,
+    "seconds_median": 0.154,
+    "seconds_max": 6.3,
+    "mb_median": 61,
+    "mb_max": 542
+   },
    "verapdf": {
     "groups": {},
     "no_result": 0,
-    "seconds_median": 1.492,
-    "seconds_max": 8.57,
-    "mb_median": 343,
-    "mb_max": 1232
+    "seconds_median": 2.556,
+    "seconds_max": 12.65,
+    "mb_median": 230,
+    "mb_max": 1669
    },
    "page": {
     "groups": {},
     "no_result": 0,
     "seconds_median": 0.035,
-    "seconds_max": 1.92,
-    "mb_median": 53,
-    "mb_max": 171
+    "seconds_max": 2.16,
+    "mb_median": 52,
+    "mb_max": 172
    },
    "horn": {
     "groups": {},
     "no_result": 0,
-    "seconds_median": 0.069,
-    "seconds_max": 4.56,
-    "mb_median": 53,
-    "mb_max": 96
+    "seconds_median": 0.062,
+    "seconds_max": 4.76,
+    "mb_median": 52,
+    "mb_max": 101
    },
    "pdfa11y": {
     "groups": {},
     "no_result": 0,
-    "seconds_median": 0.043,
-    "seconds_max": 2.28,
-    "mb_median": 53,
-    "mb_max": 181
+    "seconds_median": 0.045,
+    "seconds_max": 2.91,
+    "mb_median": 52,
+    "mb_max": 180
    },
    "outloud": {
     "groups": {},
     "no_result": 0,
-    "seconds_median": 0.439,
-    "seconds_max": 16.13,
-    "mb_median": 88,
+    "seconds_median": 0.542,
+    "seconds_max": 20.9,
+    "mb_median": 90,
     "mb_max": 255
-   },
-   "uacheck": {
-    "groups": {},
-    "no_result": 0,
-    "seconds_median": 0.383,
-    "seconds_max": 13.0,
-    "mb_median": 116,
-    "mb_max": 536
    }
   },
   "reference": {
+   "uacheck": {
+    "groups": {
+     "good": {
+      "advice": 7,
+      "files": 10,
+      "silent": 3
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.344,
+    "seconds_max": 2.96,
+    "mb_median": 108,
+    "mb_max": 481
+   },
    "verapdf": {
     "groups": {
      "good": {
@@ -511,10 +525,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 1.672,
-    "seconds_max": 4.86,
-    "mb_median": 305,
-    "mb_max": 786
+    "seconds_median": 1.9,
+    "seconds_max": 4.34,
+    "mb_median": 307,
+    "mb_max": 790
    },
    "page": {
     "groups": {
@@ -525,10 +539,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.062,
-    "seconds_max": 1.26,
+    "seconds_median": 0.06,
+    "seconds_max": 1.15,
     "mb_median": 14,
-    "mb_max": 172
+    "mb_max": 171
    },
    "horn": {
     "groups": {
@@ -538,7 +552,7 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.063,
+    "seconds_median": 0.074,
     "seconds_max": 1.26,
     "mb_median": 14,
     "mb_max": 174
@@ -553,10 +567,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.035,
-    "seconds_max": 1.04,
+    "seconds_median": 0.038,
+    "seconds_max": 0.87,
     "mb_median": 18,
-    "mb_max": 86
+    "mb_max": 83
    },
    "outloud": {
     "groups": {
@@ -568,27 +582,33 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.449,
-    "seconds_max": 4.15,
-    "mb_median": 90,
-    "mb_max": 211
-   },
-   "uacheck": {
-    "groups": {
-     "good": {
-      "advice": 7,
-      "files": 10,
-      "silent": 3
-     }
-    },
-    "no_result": 0,
-    "seconds_median": 0.744,
-    "seconds_max": 5.01,
-    "mb_median": 161,
-    "mb_max": 542
+    "seconds_median": 0.459,
+    "seconds_max": 3.48,
+    "mb_median": 82,
+    "mb_max": 205
    }
   },
   "uacheck-own": {
+   "uacheck": {
+    "groups": {
+     "bad": {
+      "fail": 152,
+      "files": 154,
+      "silent": 1,
+      "advice": 1
+     },
+     "good": {
+      "advice": 21,
+      "files": 70,
+      "silent": 49
+     }
+    },
+    "no_result": 0,
+    "seconds_median": 0.039,
+    "seconds_max": 1.1,
+    "mb_median": 22,
+    "mb_max": 70
+   },
    "verapdf": {
     "groups": {
      "bad": {
@@ -603,10 +623,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 1.177,
-    "seconds_max": 2.04,
-    "mb_median": 208,
-    "mb_max": 235
+    "seconds_median": 1.748,
+    "seconds_max": 3.21,
+    "mb_median": 198,
+    "mb_max": 226
    },
    "page": {
     "groups": {
@@ -622,10 +642,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.01,
-    "seconds_max": 0.06,
-    "mb_median": 18,
-    "mb_max": 18
+    "seconds_median": 0.015,
+    "seconds_max": 0.08,
+    "mb_median": 17,
+    "mb_max": 17
    },
    "horn": {
     "groups": {
@@ -643,10 +663,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.014,
-    "seconds_max": 0.03,
-    "mb_median": 18,
-    "mb_max": 18
+    "seconds_median": 0.021,
+    "seconds_max": 0.06,
+    "mb_median": 17,
+    "mb_max": 17
    },
    "pdfa11y": {
     "groups": {
@@ -664,10 +684,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.009,
-    "seconds_max": 0.02,
-    "mb_median": 18,
-    "mb_max": 18
+    "seconds_median": 0.014,
+    "seconds_max": 0.04,
+    "mb_median": 17,
+    "mb_max": 17
    },
    "outloud": {
     "groups": {
@@ -685,30 +705,10 @@
      }
     },
     "no_result": 0,
-    "seconds_median": 0.279,
-    "seconds_max": 0.43,
-    "mb_median": 83,
-    "mb_max": 88
-   },
-   "uacheck": {
-    "groups": {
-     "bad": {
-      "fail": 152,
-      "files": 154,
-      "silent": 1,
-      "advice": 1
-     },
-     "good": {
-      "advice": 21,
-      "files": 70,
-      "silent": 49
-     }
-    },
-    "no_result": 0,
-    "seconds_median": 0.123,
-    "seconds_max": 0.14,
-    "mb_median": 69,
-    "mb_max": 79
+    "seconds_median": 0.401,
+    "seconds_max": 0.6,
+    "mb_median": 76,
+    "mb_max": 80
    }
   }
  },
@@ -716,76 +716,76 @@
   "set": "real",
   "files": 100,
   "seconds": {
+   "uacheck": {
+    "1": {
+     "median": 27.41,
+     "min": 27.372,
+     "max": 30.42
+    },
+    "4": {
+     "median": 14.09,
+     "min": 14.035,
+     "max": 14.264
+    }
+   },
    "verapdf": {
     "1": {
-     "median": 37.44,
-     "min": 35.529,
-     "max": 40.67
+     "median": 47.65,
+     "min": 47.414,
+     "max": 49.048
     },
-    "8": {
-     "median": 17.88,
-     "min": 17.621,
-     "max": 18.243
+    "4": {
+     "median": 28.54,
+     "min": 27.285,
+     "max": 29.175
     }
    },
    "page": {
     "1": {
-     "median": 5.38,
-     "min": 5.121,
-     "max": 5.718
+     "median": 6.77,
+     "min": 6.743,
+     "max": 6.915
     },
-    "8": {
-     "median": 1.91,
-     "min": 1.888,
-     "max": 2.102
+    "4": {
+     "median": 3.44,
+     "min": 3.425,
+     "max": 3.472
     }
    },
    "horn": {
     "1": {
-     "median": 9.27,
-     "min": 9.042,
-     "max": 10.051
+     "median": 11.12,
+     "min": 11.094,
+     "max": 11.151
     },
-    "8": {
-     "median": 13.46,
-     "min": 13.44,
-     "max": 14.878
+    "4": {
+     "median": 9.62,
+     "min": 9.5,
+     "max": 9.762
     }
    },
    "pdfa11y": {
     "1": {
-     "median": 7.39,
-     "min": 7.171,
-     "max": 8.201
+     "median": 9.47,
+     "min": 9.378,
+     "max": 9.492
     },
-    "8": {
-     "median": 6.56,
-     "min": 6.454,
-     "max": 6.71
+    "4": {
+     "median": 8.14,
+     "min": 8.005,
+     "max": 8.173
     }
    },
    "outloud": {
     "1": {
-     "median": 40.13,
-     "min": 40.04,
-     "max": 42.2
+     "median": 52.51,
+     "min": 51.869,
+     "max": 52.649
     },
-    "8": {
-     "median": 39.9,
-     "min": 39.796,
-     "max": 40.509
-    }
-   },
-   "uacheck": {
-    "1": {
-     "median": 76.78,
-     "min": 72.981,
-     "max": 79.261
-    },
-    "8": {
-     "median": 16.23,
-     "min": 15.802,
-     "max": 20.416
+    "4": {
+     "median": 52.32,
+     "min": 52.029,
+     "max": 52.456
     }
    }
   }

@@ -57,7 +57,7 @@ horn,base-manual.pdf,good,,silent,
 outloud,base-manual.pdf,good,,advice,NOTE-003
 page,base-manual.pdf,good,,silent,
 pdfa11y,base-manual.pdf,good,,advice,UA-16-003
-uacheck,base-manual.pdf,good,,advice,blocks-read-top-down note-element-placement note-label note-referring-link toc-entry-contains-one-link
+uacheck,base-manual.pdf,good,,advice,blocks-read-top-down lines-read-top-down note-element-placement note-label note-referring-link toc-entry-contains-one-link
 verapdf,base-manual.pdf,good,,silent,
 horn,base-mixed.pdf,good,,fail,09-007
 outloud,base-mixed.pdf,good,,advice,NOTE-003
