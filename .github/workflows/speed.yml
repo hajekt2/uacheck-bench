@@ -1,0 +1,28 @@
+# Measures speed on a computer that has no other work and that everybody can use.
+# The times are only comparable within one run, because the computers differ.
+name: Speed
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [docker/**, bench/**, .github/workflows/speed.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  speed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: lscpu | grep -E 'Model name|^CPU\(s\)|Thread'; free -g | head -2
+      - run: python3 fetch.py real
+      - run: ./run.sh speed
+      - run: cat out/speed.jsonl
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: speed
+          path: out

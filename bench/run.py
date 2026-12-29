@@ -1,7 +1,7 @@
 """Runs the checkers inside the container.
 
     python3 -m bench.run answers SET...   one process per file; writes /out/answers/<set>.jsonl
-    python3 -m bench.run speed SET        all files at once, on 1 and on 8 cores; writes /out/speed.jsonl
+    python3 -m bench.run speed SET        all files at once, on 1 and on 4 cores; writes /out/speed.jsonl
 """
 import json
 import os
@@ -67,10 +67,10 @@ def speed(name):
     folder = f"{FILES}/{name}"
     files = [f"{folder}/{file}" for file in sorted(os.listdir(folder))]
     cpus = sorted(os.sched_getaffinity(0))
-    if len(cpus) < 8:
-        raise SystemExit("needs 8 cores")
+    if len(cpus) < 4:
+        raise SystemExit("needs 4 cores")
     with open(f"{OUT}/speed.jsonl", "w") as log:
-        for cores in (1, 8):
+        for cores in (1, 4):
             os.sched_setaffinity(0, cpus[:cores])
             for repeat in range(REPEATS):
                 for tool, spec in TOOLS.items():
