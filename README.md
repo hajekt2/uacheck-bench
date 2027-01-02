@@ -7,6 +7,9 @@ This benchmark runs six of them on the same files, in one container, without a n
 in mind, check them with the steps below, and [open an issue](https://github.com/hajekt2/uacheck-bench/issues) if a tool is
 used or counted wrongly.
 
+To try uacheck on a public PDF, use the [free PDF/UA-1 validator at UA1.dev](https://ua1.dev/).
+For confidential files, [run uacheck locally](https://ua1.dev/uacheck). To reproduce the comparison, use the pinned versions below.
+
 ## Results
 
 Run on 29 December 2026.
